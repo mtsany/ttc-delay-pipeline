@@ -4,13 +4,13 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stages 1–2 of 6 (extract, load) are done.
+**Status:** Stages 1–3 of 6 (extract, load, transform) are done.
 
 | Stage | What | Status |
 |---|---|---|
 | 1 | Extract: download raw files from the City's portal, with no duplicate downloads | ✅ |
 | 2 | Load: raw files → DuckDB, with no duplicate loads | ✅ |
-| 3 | Transform: dbt staging + star schema + tests | ⏳ |
+| 3 | Transform: dbt staging + star schema + 33 data tests | ✅ |
 | 4 | Enrich: daily weather | ⏳ |
 | 5 | Orchestrate: Airflow in Docker; CI with GitHub Actions | ⏳ |
 | 6 | Cloud (BigQuery) + dashboard | ⏳ |
@@ -23,6 +23,9 @@ Requires [uv](https://docs.astral.sh/uv/).
 uv sync
 uv run ttc-extract-subway   # download new/changed files  -> data/raw/subway/<date>/
 uv run ttc-load-subway      # load them into DuckDB        -> data/warehouse/ttc.duckdb
+cd dbt
+uv run dbt build            # seeds, models and data tests
+cd ..
 uv run pytest
 ```
 
@@ -73,6 +76,38 @@ columns:
 and each file loads in a single transaction, so a crash never leaves half a
 file behind. Every version of the since-2025 file is kept; staging selects
 the latest one.
+
+## How transformation works (dbt)
+
+```
+raw.subway_delays (text, all versions)
+        │
+        ▼
+staging.stg_subway_delays   latest version of each file → drop 269 exact duplicates
+        │                   → cast types → standardize line / bound / station
+        ▼
+marts.fct_subway_delays ── dim_date
+  (1 row per incident)  ── dim_station
+                        ── dim_line         (seed)
+                        ── dim_delay_code   (seed + codes seen in data)
+```
+
+- **Line** is free text with ~120 spellings ("YU / BD", "B/D", bus routes
+  typed by mistake). The `line_code` macro maps them to 1/2/3/4, MULTI,
+  OTHER or UNKNOWN.
+- **Delay codes** missing from the TTC's published list (~4% of incidents)
+  are kept and flagged (`is_in_ttc_code_list`), not dropped.
+- **Tests**: unique and not-null keys, relationships from the fact table to
+  every dimension, valid values for direction and line, non-negative
+  minutes, no missing months, plus warning-level checks on unknown codes and
+  on the source's weekday column.
+
+### Known limitations
+
+- Station names are only lightly cleaned (case, spacing, the "STATION"
+  suffix): 2,170 distinct names remain, though the top 80 cover 94% of
+  incidents. Next step: a station alias seed, e.g. "SCARB CTR" →
+  "SCARBOROUGH CENTRE".
 
 See [`docs/data_notes.md`](docs/data_notes.md) for what the data looks like
 and the cleaning it needs.

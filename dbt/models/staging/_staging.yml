@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: stg_subway_delays
+    description: >
+      Typed, de-duplicated subway delay incidents from the newest version of
+      each source file. Grain: one row per incident.
+    columns:
+      - name: delay_id
+        description: md5 of all source columns. Stable across reloads.
+        data_tests: [unique, not_null]
+      - name: delay_date
+        data_tests: [not_null]
+      - name: delay_at
+        description: Date + time of the incident (local time).
+        data_tests: [not_null]
+      - name: station_name
+        description: Station text after light clean-up (see normalize_station macro).
+        data_tests: [not_null]
+      - name: delay_code
+        data_tests: [not_null]
+      - name: min_delay
+        description: Minutes of delay to service. 0 = incident with no delay.
+        data_tests: [not_null, non_negative]
+      - name: min_gap
+        description: Minutes between trains.
+        data_tests: [not_null, non_negative]
+      - name: bound
+        description: Direction (N/S/E/W). NULL when blank or invalid.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["N", "S", "E", "W"]
+      - name: line_code
+        description: Standardized line (see line_code macro).
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["1", "2", "3", "4", "MULTI", "OTHER", "UNKNOWN"]
+
+  - name: stg_delay_codes
+    description: TTC's delay code lookup (seed from the City's Code Descriptions file).
+    columns:
+      - name: delay_code
+        data_tests: [unique, not_null]

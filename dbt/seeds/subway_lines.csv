@@ -1,0 +1,8 @@
+line_code,line_name,is_subway_line
+1,Line 1 Yonge-University,true
+2,Line 2 Bloor-Danforth,true
+3,Line 3 Scarborough (closed 2023),true
+4,Line 4 Sheppard,true
+MULTI,Multiple lines,false
+OTHER,Not a subway line (e.g. bus route entered by mistake),false
+UNKNOWN,Not recorded,false

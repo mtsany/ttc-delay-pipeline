@@ -1,0 +1,26 @@
+name: ttc
+version: "1.0.0"
+profile: ttc
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+clean-targets: ["target", "dbt_packages", "logs"]
+
+models:
+  ttc:
+    staging:
+      +schema: staging
+      +materialized: view      # cheap, always reflects raw
+    marts:
+      +schema: marts
+      +materialized: table     # what dashboards query
+
+seeds:
+  ttc:
+    +schema: seeds
+    delay_codes:
+      +column_types: {code: varchar, description: varchar}
+    subway_lines:
+      +column_types: {line_code: varchar, line_name: varchar, is_subway_line: boolean}

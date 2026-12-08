@@ -47,9 +47,11 @@ downloaded version and finds new rows itself (incremental loading).
 - [x] All files 2014–2024 have the same 10 columns and types. 2017–2021 are split into **monthly sheets** (60 sheets in total, names like `Jan18`, `March '20`), so the loader reads every sheet.
 - [x] since 2025: `Min Delay == 0` in 66% of rows and `Vehicle == 0` in 40%. Treat 0-minute rows as incidents with no delay (keep them, but flag them).
 - [ ] Same counts for 2014–2024.
-- [ ] Station name variants (e.g. `BLOOR STATION` vs `BLOOR-YONGE`), plus a mapping table.
-- [ ] Delay codes missing from the code-descriptions file.
+- [x] Station: 2,245 raw spellings, or 2,170 after light clean-up; the top 80 cover 94% of rows. Alias mapping is future work.
+- [x] Codes: 10,411 rows (3.8%) use 99 codes not in the TTC list (e.g. `SUL`, `MRO`, `MRTO`). Kept and flagged. One 2017 row has no code at all (labelled `NO CODE`).
 - [x] since 2025: 66 exact duplicate rows (ignoring `_id`). Dedupe in staging.
-- [ ] Duplicates in 2014–2024.
-- [ ] Map line combos (`YU/BD`, `YUS`) to standard lines.
-- [ ] Natural key: is (Date, Time, Station, Code, Vehicle, Min Delay) unique? If not, what is?
+- [x] Full history: 269 exact duplicate rows, removed in staging.
+- [x] Line: ~120 spellings, including bus routes typed by mistake. Mapped by the `line_code` macro: 1, 2, 3, 4, MULTI, OTHER, UNKNOWN.
+- [x] Key: after removing exact duplicates, rows are unique on all 10 columns, so `delay_id` = md5 of all 10.
+- [x] `Day` disagrees with the actual weekday in 63 rows (data entry errors; warning-level test).
+- [x] `Bound` has invalid values (`B`, `Y`, `0`, ...) in ~386 rows; set to NULL.

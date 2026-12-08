@@ -1,0 +1,9 @@
+# Run dbt from this folder (cd dbt) so the relative path below resolves.
+# Override with the TTC_DUCKDB_PATH environment variable if needed.
+ttc:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('TTC_DUCKDB_PATH', '../data/warehouse/ttc.duckdb') }}"
+      threads: 4

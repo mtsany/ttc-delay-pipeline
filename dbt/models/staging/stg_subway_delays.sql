@@ -1,0 +1,76 @@
+{#
+  One clean, typed row per subway delay incident.
+
+  Steps:
+  1. latest   - keep only the newest download of each file. The since-2025 file
+                is republished monthly; older versions stay in raw for audit.
+  2. deduped  - drop exact duplicate rows (269 in the full history).
+  3. final    - cast types and standardize free-text fields.
+#}
+
+with source as (
+
+    select * from {{ source('raw', 'subway_delays') }}
+
+),
+
+latest as (
+
+    select *
+    from source
+    qualify _file_version = max(_file_version) over (partition by _source_name)
+
+),
+
+deduped as (
+
+    select *
+    from latest
+    qualify row_number() over (
+        partition by date, time, day, station, code, min_delay, min_gap, bound, line, vehicle
+        order by _source_name, _sheet, _row_number
+    ) = 1
+
+),
+
+final as (
+
+    select
+        -- Rows are unique on all source columns after dedup, so hash them as the key.
+        md5(concat_ws('|', date, time, day, station, code, min_delay, min_gap,
+                      bound, line, vehicle))                          as delay_id,
+
+        cast(date as date)                                            as delay_date,
+        strptime(date || ' ' || time, '%Y-%m-%d %H:%M')               as delay_at,
+        upper(trim(day))                                              as reported_day,
+
+        station                                                       as station_raw,
+        {{ normalize_station('station') }}                            as station_name,
+
+        -- One 2017 row has no code; keep it under an explicit placeholder.
+        coalesce(nullif(upper(trim(code)), ''), 'NO CODE')            as delay_code,
+
+        cast(min_delay as integer)                                    as min_delay,
+        cast(min_gap as integer)                                      as min_gap,
+        cast(min_delay as integer) = 0                                as is_zero_delay,
+
+        -- N/S/E/W only; anything else (B, Y, 0, ...) is a data entry error.
+        case when upper(trim(bound)) in ('N', 'S', 'E', 'W')
+             then upper(trim(bound)) end                              as bound,
+
+        line                                                          as line_raw,
+        {{ line_code('line') }}                                       as line_code,
+
+        -- 0 means no train was involved / not recorded.
+        nullif(cast(vehicle as integer), 0)                           as vehicle_number,
+
+        _source_name,
+        _file_version,
+        _sheet,
+        _row_number
+
+    from deduped
+
+)
+
+select * from final

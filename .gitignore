@@ -4,3 +4,7 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 data/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml

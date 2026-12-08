@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: fct_subway_delays
+    description: Star-schema fact table. One row per subway delay incident.
+    columns:
+      - name: delay_id
+        data_tests: [unique, not_null]
+      - name: delay_date
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_day}
+      - name: station_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_station'), field: station_key}
+      - name: line_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_line'), field: line_code}
+      - name: delay_code
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_delay_code'), field: delay_code}
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+
+  - name: dim_station
+    columns:
+      - name: station_key
+        data_tests: [unique, not_null]
+
+  - name: dim_delay_code
+    columns:
+      - name: delay_code
+        data_tests: [unique, not_null]
+
+  - name: dim_line
+    columns:
+      - name: line_code
+        data_tests: [unique, not_null]
