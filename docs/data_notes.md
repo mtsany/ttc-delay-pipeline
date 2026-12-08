@@ -37,14 +37,14 @@ downloaded version and finds new rows itself (incremental loading).
 | Code | text | text | join to code descriptions |
 | Min Delay | int | int | 0 is common; see below |
 | Min Gap | int | int | |
-| Bound | text | text | blank in some rows |
+| Bound | text | text | blank in 28% of rows (75,837 of 273,049) |
 | Line | text | text | messy: `YU`, `BD`, `SHP`, plus combos like `YU/BD`, `YUS/BD` |
 | Vehicle | int | int | 0 appears to mean "no vehicle / unknown" |
 | _id | n/a | int | added by the portal's datastore, not stable between refreshes. **Never use as a key.** |
 
 ## To check
 
-- [ ] Do the 2014–2022 files have the same 10 columns and types?
+- [x] All files 2014–2024 have the same 10 columns and types. 2017–2021 are split into **monthly sheets** (60 sheets in total, names like `Jan18`, `March '20`), so the loader reads every sheet.
 - [x] since 2025: `Min Delay == 0` in 66% of rows and `Vehicle == 0` in 40%. Treat 0-minute rows as incidents with no delay (keep them, but flag them).
 - [ ] Same counts for 2014–2024.
 - [ ] Station name variants (e.g. `BLOOR STATION` vs `BLOOR-YONGE`), plus a mapping table.

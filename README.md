@@ -4,12 +4,12 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stage 1 of 6 (extraction) is done.
+**Status:** Stages 1–2 of 6 (extract, load) are done.
 
 | Stage | What | Status |
 |---|---|---|
 | 1 | Extract: download raw files from the City's portal, with no duplicate downloads | ✅ |
-| 2 | Load: raw files → DuckDB | ⏳ |
+| 2 | Load: raw files → DuckDB, with no duplicate loads | ✅ |
 | 3 | Transform: dbt staging + star schema + tests | ⏳ |
 | 4 | Enrich: daily weather | ⏳ |
 | 5 | Orchestrate: Airflow in Docker; CI with GitHub Actions | ⏳ |
@@ -21,7 +21,8 @@ Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
-uv run ttc-extract-subway          # or: uv run python -m ttc_delay_pipeline.extract.subway
+uv run ttc-extract-subway   # download new/changed files  -> data/raw/subway/<date>/
+uv run ttc-load-subway      # load them into DuckDB        -> data/warehouse/ttc.duckdb
 uv run pytest
 ```
 
@@ -54,6 +55,24 @@ otherwise              → keep file, record in manifest
 - **Two-step change detection.** The portal's `last_modified` date avoids downloading unchanged files. A content hash catches files whose date changed while the bytes didn't.
 - **Crash-safe writes.** Downloads go to `.part` files and the manifest is written via a temp file, so an interrupted run never leaves a file that looks complete.
 - **Offline tests.** Tests use a saved API response (`tests/fixtures/`) and a fake HTTP session, so they are fast and don't depend on the portal being up.
+
+## How loading works
+
+`raw.subway_delays` holds every row from every downloaded file version
+(273,049 rows as of Dec 2026, covering Jan 2014 to Oct 2026), with these
+columns:
+
+- The 10 source columns, **all stored as text**. Casting happens in dbt
+  staging, so one bad value can never break the load; it gets caught by a
+  test instead.
+- Metadata: `_source_file`, `_source_name`, `_file_version` (the download
+  date), `_sheet`, `_row_number` and `_loaded_at`. Every row can be traced
+  back to its file and row.
+
+`raw.load_log` records each file's hash. Files already loaded are skipped,
+and each file loads in a single transaction, so a crash never leaves half a
+file behind. Every version of the since-2025 file is kept; staging selects
+the latest one.
 
 See [`docs/data_notes.md`](docs/data_notes.md) for what the data looks like
 and the cleaning it needs.

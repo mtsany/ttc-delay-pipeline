@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "duckdb>=1.4",
     "openpyxl>=3.1.5",
     "pandas>=3.1.1",
     "requests>=2.34.2",
@@ -15,6 +16,7 @@ dependencies = [
 
 [project.scripts]
 ttc-extract-subway = "ttc_delay_pipeline.extract.subway:main"
+ttc-load-subway = "ttc_delay_pipeline.load.subway:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
