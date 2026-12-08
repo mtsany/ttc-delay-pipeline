@@ -1,5 +1,7 @@
 # TTC Delay Pipeline
 
+![CI](https://github.com/mtsany/ttc-delay-pipeline/actions/workflows/ci.yml/badge.svg)
+
 A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
@@ -12,7 +14,8 @@ every version, loads them into a warehouse, and models them for analysis.
 | 2 | Load: raw files → DuckDB, with no duplicate loads | ✅ |
 | 3 | Transform: dbt staging + star schema + data tests | ✅ |
 | 4 | Enrich: daily Toronto weather (Open-Meteo) | ✅ |
-| 5 | Orchestrate: Airflow in Docker; CI with GitHub Actions | ⏳ |
+| 5a | CI: GitHub Actions runs lint, tests and a dbt parse on every push | ✅ |
+| 5b | Orchestrate: Airflow in Docker, monthly schedule | ⏳ |
 | 6 | Cloud (BigQuery) + dashboard | ⏳ |
 
 ## Quick start
@@ -116,6 +119,23 @@ downloaded again only when newer days exist (the archive runs about 5 days
 behind). `dim_weather` sorts each day into Heavy snow / Snow / Heavy rain /
 Rain / Dry, using thresholds documented in the model. `agg_daily_delays` keeps
 days with zero incidents, so per-day averages by weather type are fair.
+
+## First findings (Jan 2014 – Oct 2026)
+
+| Day type | Days | Avg incidents/day | Avg delay minutes/day |
+|---|---|---|---|
+| Heavy snow (≥ 5 cm) | 61 | 66.3 | **285.7** |
+| Snow | 329 | 62.9 | 169.3 |
+| Heavy rain (≥ 10 mm) | 283 | 61.1 | 164.0 |
+| Rain | 978 | 58.5 | 143.4 |
+| Dry | 3,036 | 57.2 | 142.6 |
+
+On heavy-snow days, total delay minutes are about **2× a dry day**, while
+the number of incidents is only ~16% higher, so each incident lasts longer.
+In winter (Dec–Feb), extreme-cold days (low ≤ −15 °C) average 35% more
+delay minutes than other winter days. These are correlations, not causes:
+heavy-snow days are few (61), and the numbers don't adjust for the
+upward trend in delays since 2019.
 
 ### Known limitations
 
