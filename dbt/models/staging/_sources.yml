@@ -2,10 +2,12 @@ version: 2
 
 sources:
   - name: raw
-    description: Raw tables written by the Python loader (ttc-load-subway). All columns are text.
+    description: Raw tables written by the Python loaders (ttc-load-subway, ttc-load-weather).
     schema: raw
     tables:
       - name: subway_delays
         description: Every row of every downloaded file version, plus source metadata.
+      - name: weather_daily
+        description: Daily Toronto weather from Open-Meteo, every downloaded file version.
       - name: load_log
         description: One row per loaded file (path, sha256, row count).

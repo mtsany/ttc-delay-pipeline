@@ -4,14 +4,14 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stages 1–3 of 6 (extract, load, transform) are done.
+**Status:** Stages 1–4 of 6 (extract, load, transform, weather) are done.
 
 | Stage | What | Status |
 |---|---|---|
 | 1 | Extract: download raw files from the City's portal, with no duplicate downloads | ✅ |
 | 2 | Load: raw files → DuckDB, with no duplicate loads | ✅ |
-| 3 | Transform: dbt staging + star schema + 33 data tests | ✅ |
-| 4 | Enrich: daily weather | ⏳ |
+| 3 | Transform: dbt staging + star schema + data tests | ✅ |
+| 4 | Enrich: daily Toronto weather (Open-Meteo) | ✅ |
 | 5 | Orchestrate: Airflow in Docker; CI with GitHub Actions | ⏳ |
 | 6 | Cloud (BigQuery) + dashboard | ⏳ |
 
@@ -22,7 +22,9 @@ Requires [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync
 uv run ttc-extract-subway   # download new/changed files  -> data/raw/subway/<date>/
-uv run ttc-load-subway      # load them into DuckDB        -> data/warehouse/ttc.duckdb
+uv run ttc-extract-weather  # daily weather, by year       -> data/raw/weather/<date>/
+uv run ttc-load-subway      # load into DuckDB             -> data/warehouse/ttc.duckdb
+uv run ttc-load-weather
 cd dbt
 uv run dbt build            # seeds, models and data tests
 cd ..
@@ -90,6 +92,9 @@ marts.fct_subway_delays ── dim_date
   (1 row per incident)  ── dim_station
                         ── dim_line         (seed)
                         ── dim_delay_code   (seed + codes seen in data)
+                        ── dim_weather      (joined on date)
+
+marts.agg_daily_delays    one row per day: incidents, delay minutes, weather
 ```
 
 - **Line** is free text with ~120 spellings ("YU / BD", "B/D", bus routes
@@ -102,6 +107,16 @@ marts.fct_subway_delays ── dim_date
   minutes, no missing months, plus warning-level checks on unknown codes and
   on the source's weekday column.
 
+## Weather (Stage 4)
+
+`ttc-extract-weather` requests one calendar year at a time from the
+Open-Meteo historical archive for downtown Toronto and saves the JSON
+unchanged. Finished years are downloaded once. The current year is
+downloaded again only when newer days exist (the archive runs about 5 days
+behind). `dim_weather` sorts each day into Heavy snow / Snow / Heavy rain /
+Rain / Dry, using thresholds documented in the model. `agg_daily_delays` keeps
+days with zero incidents, so per-day averages by weather type are fair.
+
 ### Known limitations
 
 - Station names are only lightly cleaned (case, spacing, the "STATION"
@@ -112,8 +127,12 @@ marts.fct_subway_delays ── dim_date
 See [`docs/data_notes.md`](docs/data_notes.md) for what the data looks like
 and the cleaning it needs.
 
-## Data source
+## Data sources
 
-City of Toronto Open Data, [TTC Subway Delay Data](https://open.toronto.ca/dataset/ttc-subway-delay-data/),
-used under the Open Government Licence – Toronto. Raw data is not committed
-to this repo.
+- City of Toronto Open Data, [TTC Subway Delay Data](https://open.toronto.ca/dataset/ttc-subway-delay-data/),
+  used under the Open Government Licence – Toronto.
+- Weather: [Open-Meteo](https://open-meteo.com/) historical weather API (ERA5
+  reanalysis), CC BY 4.0. Generated using Copernicus Climate Change Service
+  information.
+
+Raw data is not committed to this repo.

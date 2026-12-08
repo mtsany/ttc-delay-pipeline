@@ -55,3 +55,11 @@ downloaded version and finds new rows itself (incremental loading).
 - [x] Key: after removing exact duplicates, rows are unique on all 10 columns, so `delay_id` = md5 of all 10.
 - [x] `Day` disagrees with the actual weekday in 63 rows (data entry errors; warning-level test).
 - [x] `Bound` has invalid values (`B`, `Y`, `0`, ...) in ~386 rows; set to NULL.
+
+## Weather (Open-Meteo archive)
+
+- One point: downtown Toronto (43.6532, -79.3832), local time zone, daily values.
+- Variables: max/min temperature (°C), precipitation and rain (mm), snowfall (cm), max wind (km/h).
+  Mean temperature = (max + min) / 2, computed in dbt.
+- The archive runs about 5 days behind, so the latest few delay days have no weather yet (expected; the coverage test allows for it).
+- Missing values come back as JSON `null` and are stored as NULL (never 0).

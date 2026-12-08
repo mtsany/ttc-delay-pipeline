@@ -44,3 +44,13 @@ models:
     columns:
       - name: delay_code
         data_tests: [unique, not_null]
+
+  - name: stg_weather_daily
+    description: "Daily Toronto weather, newest file version per day. Grain: one row per day."
+    columns:
+      - name: weather_date
+        data_tests: [unique, not_null]
+      - name: snowfall_cm
+        data_tests: [non_negative]
+      - name: precipitation_mm
+        data_tests: [non_negative]

@@ -26,7 +26,6 @@ Design:
 from __future__ import annotations
 
 import argparse
-import hashlib
 import logging
 import sys
 from datetime import date
@@ -34,6 +33,8 @@ from pathlib import Path
 
 import duckdb
 import pandas as pd
+
+from ttc_delay_pipeline.load.common import LOAD_LOG_DDL, loaded_hashes, record_load, sha256_of
 
 log = logging.getLogger(__name__)
 
@@ -75,13 +76,6 @@ CREATE TABLE IF NOT EXISTS raw.subway_delays (
     _row_number   INTEGER,     -- 1-based row within the sheet/file
     _loaded_at    TIMESTAMP
 );
-
-CREATE TABLE IF NOT EXISTS raw.load_log (
-    source_file VARCHAR PRIMARY KEY,
-    sha256      VARCHAR,
-    row_count   INTEGER,
-    loaded_at   TIMESTAMP
-);
 """
 
 
@@ -98,14 +92,6 @@ def find_raw_files(data_dir: Path) -> list[Path]:
 def file_version(path: Path) -> date:
     """The dated folder a file sits in, e.g. raw/subway/2026-12-08/x.csv -> 2026-12-08."""
     return date.fromisoformat(path.parent.name)
-
-
-def sha256_of(path: Path) -> str:
-    sha = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            sha.update(chunk)
-    return sha.hexdigest()
 
 
 # ------------------------------------------------------------------- read --
@@ -173,10 +159,7 @@ def load_file(con: duckdb.DuckDBPyConnection, path: Path, data_dir: Path, sha: s
             """
         )
         con.unregister("incoming")
-        con.execute(
-            "INSERT OR REPLACE INTO raw.load_log VALUES (?, ?, ?, current_timestamp)",
-            [rel, sha, len(df)],
-        )
+        record_load(con, rel, sha, len(df))
         con.execute("COMMIT")
     except Exception:
         con.execute("ROLLBACK")
@@ -189,8 +172,9 @@ def run(data_dir: Path, db_path: Path) -> dict[str, int]:
     db_path.parent.mkdir(parents=True, exist_ok=True)
     loaded: dict[str, int] = {}
     with duckdb.connect(str(db_path)) as con:
+        con.execute(LOAD_LOG_DDL)
         con.execute(DDL)
-        already = dict(con.execute("SELECT source_file, sha256 FROM raw.load_log").fetchall())
+        already = loaded_hashes(con)
 
         for path in find_raw_files(data_dir):
             rel = path.relative_to(data_dir).as_posix()
