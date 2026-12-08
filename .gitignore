@@ -8,3 +8,6 @@ dbt/target/
 dbt/logs/
 dbt/dbt_packages/
 dbt/.user.yml
+airflow/logs/
+airflow/config/
+airflow/plugins/

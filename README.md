@@ -6,7 +6,7 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stages 1–4 of 6 (extract, load, transform, weather) are done.
+**Status:** Stages 1–5 of 6 are done. The pipeline runs daily in Airflow.
 
 | Stage | What | Status |
 |---|---|---|
@@ -15,7 +15,7 @@ every version, loads them into a warehouse, and models them for analysis.
 | 3 | Transform: dbt staging + star schema + data tests | ✅ |
 | 4 | Enrich: daily Toronto weather (Open-Meteo) | ✅ |
 | 5a | CI: GitHub Actions runs lint, tests and a dbt parse on every push | ✅ |
-| 5b | Orchestrate: Airflow in Docker, monthly schedule | ⏳ |
+| 5b | Orchestrate: Airflow 3.4 in Docker, daily schedule | ✅ |
 | 6 | Cloud (BigQuery) + dashboard | ⏳ |
 
 ## Quick start
@@ -119,6 +119,38 @@ downloaded again only when newer days exist (the archive runs about 5 days
 behind). `dim_weather` sorts each day into Heavy snow / Snow / Heavy rain /
 Rain / Dry, using thresholds documented in the model. `agg_daily_delays` keeps
 days with zero incidents, so per-day averages by weather type are fair.
+
+## Orchestration (Airflow)
+
+```
+extract_subway ─┐
+                ├─> load_subway ─> load_weather ─> dbt_build      daily at 7:00 Toronto time
+extract_weather ┘
+```
+
+```bash
+cd airflow
+docker compose up -d --build   # first start ~5 min; then http://localhost:8080 (airflow / airflow)
+docker compose down            # stop
+```
+
+In the UI, unpause `ttc_delay_pipeline` (new DAGs start paused), then press
+▶ to trigger a run.
+
+- **Trimmed official setup.** Based on Airflow 3.4.0's docker-compose, using
+  LocalExecutor instead of Celery: 5 containers instead of 8, which suits one
+  laptop. For local use only, not production.
+- **Separate Python environment.** The pipeline's packages (pandas, DuckDB,
+  dbt) are installed from `uv.lock` into their own virtual environment inside
+  the image, so dbt's and Airflow's dependency pins never clash. The repo is
+  mounted into the container, so code changes need no rebuild; a rebuild is
+  only needed when `uv.lock` changes.
+- **Daily is cheap.** Every step is idempotent, so a run with nothing new
+  finishes in seconds.
+- **Sequential loads.** The two extract tasks run in parallel; the loads
+  run one at a time because DuckDB allows a single writer.
+- **No retry on `dbt_build`.** A failed data test means bad data, which a
+  retry won't fix. The run fails visibly instead.
 
 ## First findings (Jan 2014 – Oct 2026)
 

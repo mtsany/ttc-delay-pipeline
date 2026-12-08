@@ -1,0 +1,8 @@
+.git
+.venv
+data
+dbt/target
+dbt/logs
+airflow/logs
+airflow/config
+**/__pycache__
