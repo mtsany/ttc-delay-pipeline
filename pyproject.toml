@@ -1,7 +1,7 @@
 [project]
 name = "ttc-delay-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "Batch pipeline for TTC subway delay data"
 readme = "README.md"
 authors = [
     { name = "Muhammad Tsany", email = "irfantsany2@gmail.com" }
@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-ttc-delay-pipeline = "ttc_delay_pipeline:main"
+ttc-extract-subway = "ttc_delay_pipeline.extract.subway:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
@@ -27,3 +27,13 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

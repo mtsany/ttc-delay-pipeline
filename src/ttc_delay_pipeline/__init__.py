@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from ttc-delay-pipeline!")
+"""TTC subway delay pipeline."""
