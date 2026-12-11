@@ -5,12 +5,12 @@
 #}
 {% macro line_code(col) -%}
     {%- set l = "upper(trim(" ~ col ~ "))" -%}
-    {%- set yu = "cast(regexp_matches(" ~ l ~ ", '(^|[^A-Z])YUS?([^A-Z]|$)|YONGE|LINE ?1|^Y/') as int)" -%}
-    {%- set bd = "cast(regexp_matches(" ~ l ~ ", 'BD|B/D|/DB|BLOOR|DANFORT|LINE ?2') as int)" -%}
-    {%- set shp = "cast(regexp_matches(" ~ l ~ ", 'SHP|SHEP') as int)" -%}
+    {%- set yu = "cast(" ~ regex_contains(l, '(^|[^A-Z])YUS?([^A-Z]|$)|YONGE|LINE ?1|^Y/') ~ " as int)" -%}
+    {%- set bd = "cast(" ~ regex_contains(l, 'BD|B/D|/DB|BLOOR|DANFORT|LINE ?2') ~ " as int)" -%}
+    {%- set shp = "cast(" ~ regex_contains(l, 'SHP|SHEP') ~ " as int)" -%}
     case
         when {{ col }} is null or trim({{ col }}) = '' then 'UNKNOWN'
-        when regexp_matches({{ l }}, '^[0-9]') then 'OTHER'
+        when {{ regex_contains(l, '^[0-9]') }} then 'OTHER'
         when {{ yu }} + {{ bd }} + {{ shp }} > 1 then 'MULTI'
         when {{ yu }} = 1 then '1'
         when {{ bd }} = 1 then '2'

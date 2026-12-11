@@ -17,7 +17,7 @@ Design:
 - Idempotent. A file whose hash is already in raw.load_log is skipped, so
   running the loader twice doesn't duplicate rows.
 - Every version is kept. The since-2025 file is replaced on the portal each
-  month; each download is loaded with its folder date as _file_version, and
+  month; each download is loaded with its download date (folder name) as _downloaded_on, and
   the staging layer picks the latest version of each file.
 - One transaction per file: if a file fails halfway, none of its rows stay
   behind, and the next run loads it again cleanly.
@@ -34,7 +34,13 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
-from ttc_delay_pipeline.load.common import LOAD_LOG_DDL, loaded_hashes, record_load, sha256_of
+from ttc_delay_pipeline.load.common import (
+    LOAD_LOG_DDL,
+    loaded_hashes,
+    record_load,
+    rename_legacy_columns,
+    sha256_of,
+)
 
 log = logging.getLogger(__name__)
 
@@ -71,7 +77,7 @@ CREATE TABLE IF NOT EXISTS raw.subway_delays (
     vehicle       VARCHAR,
     _source_file  VARCHAR,     -- e.g. raw/subway/2026-12-08/ttc-subway-delay-2024.xlsx
     _source_name  VARCHAR,     -- file name, stable across versions
-    _file_version DATE,        -- download date (the dated folder)
+    _downloaded_on DATE,        -- download date (the dated folder)
     _sheet        VARCHAR,     -- Excel sheet name, NULL for CSV
     _row_number   INTEGER,     -- 1-based row within the sheet/file
     _loaded_at    TIMESTAMP
@@ -142,7 +148,7 @@ def load_file(con: duckdb.DuckDBPyConnection, path: Path, data_dir: Path, sha: s
     df = read_file(path)
     df["_source_file"] = rel
     df["_source_name"] = path.name
-    df["_file_version"] = file_version(path)
+    df["_downloaded_on"] = file_version(path)
 
     con.execute("BEGIN TRANSACTION")
     try:
@@ -153,7 +159,7 @@ def load_file(con: duckdb.DuckDBPyConnection, path: Path, data_dir: Path, sha: s
             """
             INSERT INTO raw.subway_delays
             SELECT date, time, day, station, code, min_delay, min_gap, bound, line, vehicle,
-                   _source_file, _source_name, _file_version, _sheet, _row_number,
+                   _source_file, _source_name, _downloaded_on, _sheet, _row_number,
                    current_timestamp
             FROM incoming
             """
@@ -173,6 +179,9 @@ def run(data_dir: Path, db_path: Path) -> dict[str, int]:
     loaded: dict[str, int] = {}
     with duckdb.connect(str(db_path)) as con:
         con.execute(LOAD_LOG_DDL)
+        rename_legacy_columns(
+            con, "raw.subway_delays"
+        )  # old databases: _file_version -> _downloaded_on
         con.execute(DDL)
         already = loaded_hashes(con)
 

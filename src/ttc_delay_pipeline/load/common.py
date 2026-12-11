@@ -37,3 +37,19 @@ def record_load(con: duckdb.DuckDBPyConnection, rel: str, sha: str, rows: int) -
         "INSERT OR REPLACE INTO raw.load_log VALUES (?, ?, ?, current_timestamp)",
         [rel, sha, rows],
     )
+
+
+def rename_legacy_columns(con: duckdb.DuckDBPyConnection, table: str) -> None:
+    """One-time migration for databases created before the column rename.
+
+    `_file_version` became `_downloaded_on` because BigQuery rejects column
+    names that start with `_FILE_`. Does nothing if already renamed.
+    """
+    schema, name = table.split(".")
+    old = con.execute(
+        "SELECT count(*) FROM information_schema.columns "
+        "WHERE table_schema = ? AND table_name = ? AND column_name = '_file_version'",
+        [schema, name],
+    ).fetchone()[0]
+    if old:
+        con.execute(f"ALTER TABLE {table} RENAME COLUMN _file_version TO _downloaded_on")

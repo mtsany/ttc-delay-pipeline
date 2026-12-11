@@ -23,7 +23,13 @@ models:
 seeds:
   ttc:
     +schema: seeds
+    # BigQuery calls text "string"; DuckDB calls it "varchar".
     delay_codes:
-      +column_types: {code: varchar, description: varchar}
+      +column_types:
+        code: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        description: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
     subway_lines:
-      +column_types: {line_code: varchar, line_name: varchar, is_subway_line: boolean}
+      +column_types:
+        line_code: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        line_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        is_subway_line: boolean

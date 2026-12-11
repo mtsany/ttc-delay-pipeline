@@ -4,4 +4,4 @@
 
 select delay_id, delay_date, reported_day
 from {{ ref('stg_subway_delays') }}
-where reported_day <> upper(strftime(delay_date, '%A'))
+where reported_day <> upper({{ format_date('delay_date', '%A') }})

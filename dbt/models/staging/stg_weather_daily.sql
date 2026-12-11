@@ -14,7 +14,8 @@ latest as (
 
     select *
     from source
-    qualify row_number() over (partition by date order by _file_version desc) = 1
+    where true
+    qualify row_number() over (partition by date order by _downloaded_on desc) = 1
 
 )
 
@@ -27,5 +28,5 @@ select
     rain_sum                                               as rain_mm,
     snowfall_sum                                           as snowfall_cm,
     wind_speed_10m_max                                     as wind_max_kmh,
-    _file_version
+    _downloaded_on
 from latest

@@ -4,17 +4,17 @@
   they are kept and flagged rather than dropped.
 #}
 
-with used as (
+with all_codes as (
 
-    select distinct delay_code from {{ ref('stg_subway_delays') }}
+    select delay_code from {{ ref('stg_delay_codes') }}
+    union all
+    select delay_code from {{ ref('stg_subway_delays') }}
 
 ),
 
-all_codes as (
+distinct_codes as (
 
-    select delay_code from {{ ref('stg_delay_codes') }}
-    union
-    select delay_code from used
+    select distinct delay_code from all_codes
 
 )
 
@@ -22,5 +22,6 @@ select
     a.delay_code,
     coalesce(c.description, 'Unknown (not in TTC code list)') as description,
     c.delay_code is not null                                   as is_in_ttc_code_list
-from all_codes a
-left join {{ ref('stg_delay_codes') }} c using (delay_code)
+from distinct_codes a
+left join {{ ref('stg_delay_codes') }} c
+    on c.delay_code = a.delay_code

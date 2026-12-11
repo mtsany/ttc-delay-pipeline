@@ -6,7 +6,7 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stages 1–5 of 6 are done. The pipeline runs daily in Airflow.
+**Status:** Stages 1–5 are done, and Stage 6 (BigQuery) is in progress. The pipeline runs daily in Airflow.
 
 | Stage | What | Status |
 |---|---|---|
@@ -16,7 +16,8 @@ every version, loads them into a warehouse, and models them for analysis.
 | 4 | Enrich: daily Toronto weather (Open-Meteo) | ✅ |
 | 5a | CI: GitHub Actions runs lint, tests and a dbt parse on every push | ✅ |
 | 5b | Orchestrate: Airflow 3.4 in Docker, daily schedule | ✅ |
-| 6 | Cloud (BigQuery) + dashboard | ⏳ |
+| 6a | Cloud: the same dbt models run on BigQuery (free sandbox) | ✅ |
+| 6b | Dashboard: Looker Studio on BigQuery | ⏳ |
 
 ## Quick start
 
@@ -73,7 +74,7 @@ columns:
 - The 10 source columns, **all stored as text**. Casting happens in dbt
   staging, so one bad value can never break the load; it gets caught by a
   test instead.
-- Metadata: `_source_file`, `_source_name`, `_file_version` (the download
+- Metadata: `_source_file`, `_source_name`, `_downloaded_on` (the download
   date), `_sheet`, `_row_number` and `_loaded_at`. Every row can be traced
   back to its file and row.
 
@@ -151,6 +152,31 @@ In the UI, unpause `ttc_delay_pipeline` (new DAGs start paused), then press
   run one at a time because DuckDB allows a single writer.
 - **No retry on `dbt_build`.** A failed data test means bad data, which a
   retry won't fix. The run fails visibly instead.
+
+## BigQuery (Stage 6)
+
+The dbt project runs on two engines: DuckDB on the laptop (default) and
+Google BigQuery in the cloud.
+
+```bash
+gcloud auth application-default login   # one-time login, no key files
+uv run ttc-publish-bigquery              # copy raw tables -> BigQuery dataset `raw`
+cd dbt
+uv run dbt build --target bigquery       # build staging / marts / seeds in BigQuery
+```
+
+- **Same models, two engines.** The few SQL functions that differ between
+  DuckDB and BigQuery (regex, date parsing, date spine, hashing) live in
+  `dbt/macros/cross_db.sql`. Each macro writes the right SQL for the current
+  target, so the models themselves contain no engine-specific code.
+- **Built for the free sandbox.** No credit card is needed. Uploads are
+  batch load jobs that replace whole tables (free, and no INSERT/UPDATE/DELETE,
+  which the sandbox doesn't allow).
+- **Saving storage.** The sandbox's storage cap is lifetime, and deleting data
+  doesn't free it up. So each table stores a fingerprint (row count + last
+  load time), and an unchanged table is never uploaded again.
+- **Expiry.** Sandbox tables expire after 60 days; rebuilding weekly keeps
+  them fresh.
 
 ## First findings (Jan 2014 – Oct 2026)
 

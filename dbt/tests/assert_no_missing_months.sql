@@ -3,19 +3,20 @@
 
 with months as (
 
-    select distinct date_trunc('month', delay_date) as month
+    select distinct cast({{ dbt.date_trunc('month', 'delay_date') }} as date) as month_start
     from {{ ref('fct_subway_delays') }}
 
 ),
 
-expected as (
+summary as (
 
-    select unnest(range(min(month), max(month) + interval 1 month, interval 1 month)) as month
+    select
+        count(*)                                                           as months_with_data,
+        {{ dbt.datediff('min(month_start)', 'max(month_start)', 'month') }} + 1 as months_expected
     from months
 
 )
 
-select e.month
-from expected e
-left join months m using (month)
-where m.month is null
+select *
+from summary
+where months_with_data <> months_expected

@@ -5,7 +5,7 @@ import duckdb
 import pandas as pd
 import pytest
 
-from ttc_delay_pipeline.load.subway import find_raw_files, read_file, run
+from ttc_delay_pipeline.load.subway import DDL, find_raw_files, read_file, run
 
 HEADER = [
     "Date",
@@ -81,7 +81,7 @@ def test_loads_all_rows_with_metadata(data_dir):
     assert sum(loaded.values()) == 9
     rows = count(
         db,
-        "SELECT _source_name, _file_version, count(*) FROM raw.subway_delays "
+        "SELECT _source_name, _downloaded_on, count(*) FROM raw.subway_delays "
         "GROUP BY ALL ORDER BY 1",
     )
     assert rows == [
@@ -109,7 +109,7 @@ def test_new_file_version_is_added_alongside_the_old_one(data_dir):
     assert loaded == {"raw/subway/2027-01-02/ttc-subway-delay-data-since-2025.csv": 5}
     versions = count(
         db,
-        "SELECT _file_version, count(*) FROM raw.subway_delays "
+        "SELECT _downloaded_on, count(*) FROM raw.subway_delays "
         "WHERE _source_name LIKE '%since-2025%' GROUP BY 1 ORDER BY 1",
     )
     assert [n for _, n in versions] == [4, 5]  # both versions kept; staging picks the latest
@@ -125,3 +125,16 @@ def test_failed_file_leaves_no_rows_behind(data_dir):
     assert count(
         db, "SELECT count(*) FROM raw.subway_delays WHERE _source_name = 'broken.csv'"
     ) == [(0,)]
+
+
+def test_old_column_name_is_migrated(data_dir):
+    """Databases created before the rename get _file_version -> _downloaded_on."""
+    db = data_dir / "warehouse" / "ttc.duckdb"
+    db.parent.mkdir(parents=True)
+    with duckdb.connect(str(db)) as con:
+        con.execute(DDL.replace("_downloaded_on", "_file_version"))  # the old schema
+
+    run(data_dir, db)  # the loader migrates before loading
+
+    cols = [r[0] for r in count(db, "DESCRIBE raw.subway_delays")]
+    assert "_downloaded_on" in cols and "_file_version" not in cols

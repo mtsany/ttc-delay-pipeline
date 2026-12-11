@@ -6,10 +6,10 @@
 #}
 {% macro normalize_station(col) -%}
     nullif(
-        regexp_replace(
-            regexp_replace(upper(trim({{ col }})), '\s+', ' ', 'g'),
-            '\s+(STATION|STATIO|STN|STA)\.?$', ''
-        ),
+        {{ regex_replace_all(
+            regex_replace_all("upper(trim(" ~ col ~ "))", '\\s+', ' '),
+            '\\s+(STATION|STATIO|STN|STA)\\.?$', ''
+        ) }},
         ''
     )
 {%- endmacro %}

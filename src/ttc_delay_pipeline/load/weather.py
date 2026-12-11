@@ -26,7 +26,13 @@ import duckdb
 import pandas as pd
 
 from ttc_delay_pipeline.extract.weather import DAILY_VARIABLES
-from ttc_delay_pipeline.load.common import LOAD_LOG_DDL, loaded_hashes, record_load, sha256_of
+from ttc_delay_pipeline.load.common import (
+    LOAD_LOG_DDL,
+    loaded_hashes,
+    record_load,
+    rename_legacy_columns,
+    sha256_of,
+)
 
 log = logging.getLogger(__name__)
 
@@ -46,7 +52,7 @@ CREATE TABLE IF NOT EXISTS raw.weather_daily (
     latitude           DOUBLE,
     longitude          DOUBLE,
     _source_file       VARCHAR,
-    _file_version      DATE,
+    _downloaded_on      DATE,
     _loaded_at         TIMESTAMP
 );
 """
@@ -79,7 +85,7 @@ def load_file(con: duckdb.DuckDBPyConnection, path: Path, data_dir: Path, sha: s
     rel = path.relative_to(data_dir).as_posix()
     df = read_file(path)
     df["_source_file"] = rel
-    df["_file_version"] = date.fromisoformat(path.parent.name)
+    df["_downloaded_on"] = date.fromisoformat(path.parent.name)
 
     con.execute("BEGIN TRANSACTION")
     try:
@@ -88,7 +94,7 @@ def load_file(con: duckdb.DuckDBPyConnection, path: Path, data_dir: Path, sha: s
         cols = ", ".join(["date", *DAILY_VARIABLES, "latitude", "longitude"])
         con.execute(
             f"INSERT INTO raw.weather_daily "
-            f"SELECT {cols}, _source_file, _file_version, current_timestamp FROM incoming"
+            f"SELECT {cols}, _source_file, _downloaded_on, current_timestamp FROM incoming"
         )
         con.unregister("incoming")
         record_load(con, rel, sha, len(df))
@@ -104,6 +110,9 @@ def run(data_dir: Path, db_path: Path) -> dict[str, int]:
     loaded: dict[str, int] = {}
     with duckdb.connect(str(db_path)) as con:
         con.execute(LOAD_LOG_DDL)
+        rename_legacy_columns(
+            con, "raw.weather_daily"
+        )  # old databases: _file_version -> _downloaded_on
         con.execute(DDL)
         already = loaded_hashes(con)
         for path in find_raw_files(data_dir):

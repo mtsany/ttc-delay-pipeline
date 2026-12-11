@@ -1,5 +1,8 @@
-# Run dbt from this folder (cd dbt) so the relative path below resolves.
-# Override with the TTC_DUCKDB_PATH environment variable if needed.
+# Run dbt from this folder (cd dbt).
+#   dev (default): local DuckDB file. Override the path with TTC_DUCKDB_PATH.
+#   bigquery:      Google BigQuery, logged in via `gcloud auth application-default login`.
+#                  Project and location come from TTC_GCP_PROJECT / TTC_BQ_LOCATION.
+#                  Run with: dbt build --target bigquery
 ttc:
   target: dev
   outputs:
@@ -7,3 +10,13 @@ ttc:
       type: duckdb
       path: "{{ env_var('TTC_DUCKDB_PATH', '../data/warehouse/ttc.duckdb') }}"
       threads: 4
+
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('TTC_GCP_PROJECT', 'ttc-delay-pipeline') }}"
+      dataset: marts          # default dataset; models use staging / marts / seeds
+      location: "{{ env_var('TTC_BQ_LOCATION', 'US') }}"
+      threads: 4
+      job_execution_timeout_seconds: 300
+      priority: interactive

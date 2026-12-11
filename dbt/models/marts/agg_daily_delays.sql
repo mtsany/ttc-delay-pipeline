@@ -16,7 +16,7 @@ daily as (
     select
         delay_date                                   as date_day,
         count(*)                                     as incidents,
-        count(*) filter (where not is_zero_delay)    as incidents_with_delay,
+        sum(case when is_zero_delay then 0 else 1 end) as incidents_with_delay,
         sum(min_delay)                               as delay_minutes
     from {{ ref('fct_subway_delays') }}
     group by delay_date
@@ -40,6 +40,6 @@ select
     w.is_extreme_heat
 from {{ ref('dim_date') }} d
 cross join bounds b
-left join daily x using (date_day)
-left join {{ ref('dim_weather') }} w using (date_day)
+left join daily x on x.date_day = d.date_day
+left join {{ ref('dim_weather') }} w on w.date_day = d.date_day
 where d.date_day between b.first_day and b.last_day

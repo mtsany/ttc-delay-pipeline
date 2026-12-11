@@ -18,7 +18,8 @@ latest as (
 
     select *
     from source
-    qualify _file_version = max(_file_version) over (partition by _source_name)
+    where true  -- BigQuery wants a WHERE next to QUALIFY
+    qualify _downloaded_on = max(_downloaded_on) over (partition by _source_name)
 
 ),
 
@@ -26,6 +27,7 @@ deduped as (
 
     select *
     from latest
+    where true
     qualify row_number() over (
         partition by date, time, day, station, code, min_delay, min_gap, bound, line, vehicle
         order by _source_name, _sheet, _row_number
@@ -37,11 +39,11 @@ final as (
 
     select
         -- Rows are unique on all source columns after dedup, so hash them as the key.
-        md5(concat_ws('|', date, time, day, station, code, min_delay, min_gap,
-                      bound, line, vehicle))                          as delay_id,
+        {{ row_hash(['date', 'time', 'day', 'station', 'code', 'min_delay', 'min_gap',
+                     'bound', 'line', 'vehicle']) }}                  as delay_id,
 
         cast(date as date)                                            as delay_date,
-        strptime(date || ' ' || time, '%Y-%m-%d %H:%M')               as delay_at,
+        {{ parse_local_datetime('date', 'time') }}                    as delay_at,
         upper(trim(day))                                              as reported_day,
 
         station                                                       as station_raw,
@@ -65,7 +67,7 @@ final as (
         nullif(cast(vehicle as integer), 0)                           as vehicle_number,
 
         _source_name,
-        _file_version,
+        _downloaded_on,
         _sheet,
         _row_number
 
