@@ -65,3 +65,14 @@ models:
     columns:
       - name: date_day
         data_tests: [unique, not_null]
+
+  - name: rpt_incidents
+    description: >
+      Reporting view for the dashboard. One row per incident, joined to every
+      dimension. Stores no data; must have exactly as many rows as the fact table.
+    data_tests:
+      - row_count_matches:
+          arguments: {compare_model: ref('fct_subway_delays')}
+    columns:
+      - name: delay_id
+        data_tests: [unique, not_null]
