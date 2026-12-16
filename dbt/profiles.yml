@@ -17,6 +17,6 @@ ttc:
       project: "{{ env_var('TTC_GCP_PROJECT', 'ttc-delay-pipeline') }}"
       dataset: marts          # default dataset; models use staging / marts / seeds
       location: "{{ env_var('TTC_BQ_LOCATION', 'US') }}"
-      threads: 4
+      threads: 48
       job_execution_timeout_seconds: 300
       priority: interactive

@@ -11,10 +11,8 @@
 
 x-airflow-common:
   &airflow-common
-  build:
-    context: ..
-    dockerfile: airflow/Dockerfile
   image: ttc-airflow:latest
+  pull_policy: never        # built locally by airflow-init; never look for it online
   environment:
     &airflow-common-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
@@ -104,6 +102,10 @@ services:
 
   airflow-init:                       # one-off: migrate the database and create the login
     <<: *airflow-common
+    build:                            # the only service that builds the image
+      context: ..
+      dockerfile: airflow/Dockerfile
+    pull_policy: build
     entrypoint: /bin/bash
     command:
       - -c

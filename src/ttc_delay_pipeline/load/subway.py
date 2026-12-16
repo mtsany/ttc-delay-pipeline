@@ -129,7 +129,7 @@ def read_file(path: Path) -> pd.DataFrame:
     else:
         # Sheets are read by position, never by name: names vary by year
         # ("Jan18", "March '20", "Subway", ...).
-        parts = list(pd.read_excel(path, sheet_name=None).items())
+        parts = list(pd.read_excel(path, sheet_name=None, engine="calamine").items())
 
     frames = []
     for sheet, df in parts:
