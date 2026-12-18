@@ -1,0 +1,2246 @@
+station_raw,station_name,location_type,match_method
+KENNEDY BD STATION,Kennedy,station,exact_no_line_tag
+FINCH STATION,Finch,station,exact
+KIPLING STATION,Kipling,station,exact
+BLOOR STATION,Bloor-Yonge,station,exact
+EGLINTON STATION,Eglinton,station,exact
+WARDEN STATION,Warden,station,exact
+WILSON STATION,Wilson,station,exact
+SHEPPARD WEST STATION,Sheppard West,station,exact
+YONGE BD STATION,Bloor-Yonge,station,exact
+VICTORIA PARK STATION,Victoria Park,station,exact
+KEELE STATION,Keele,station,exact
+ISLINGTON STATION,Islington,station,exact
+UNION STATION,Union,station,exact
+COXWELL STATION,Coxwell,station,exact
+VAUGHAN MC STATION,Vaughan Metropolitan Centre,station,exact
+DUNDAS STATION,TMU,station,exact
+YONGE UNIVERSITY LINE,,line_wide,line_keyword
+ST GEORGE YUS STATION,St George,station,exact_no_line_tag
+DAVISVILLE STATION,Davisville,station,exact
+ST CLAIR WEST STATION,St Clair West,station,exact
+ST GEORGE BD STATION,St George,station,exact_no_line_tag
+YORK MILLS STATION,York Mills,station,exact
+ST CLAIR STATION,St Clair,station,exact
+LAWRENCE STATION,Lawrence,station,exact
+WELLESLEY STATION,Wellesley,station,exact
+COLLEGE STATION,College,station,exact
+SHEPPARD STATION,Sheppard-Yonge,station,exact
+DUNDAS WEST STATION,Dundas West,station,exact
+GREENWOOD STATION,Greenwood,station,exact
+JANE STATION,Jane,station,exact
+BROADVIEW STATION,Broadview,station,exact
+QUEEN STATION,Queen,station,exact
+MAIN STREET STATION,Main Street,station,exact
+OSSINGTON STATION,Ossington,station,exact
+SPADINA BD STATION,Spadina,station,exact_no_line_tag
+BATHURST STATION,Bathurst,station,exact
+BLOOR DANFORTH SUBWAY,,line_wide,line_keyword
+PAPE STATION,Pape,station,exact
+WOODBINE STATION,Woodbine,station,exact
+ROSEDALE STATION,Rosedale,station,exact
+DON MILLS STATION,Don Mills,station,exact
+ROYAL YORK STATION,Royal York,station,exact
+DONLANDS STATION,Donlands,station,exact
+EGLINTON WEST STATION,Cedarvale,station,exact
+CHRISTIE STATION,Christie,station,exact
+SHERBOURNE STATION,Sherbourne,station,exact
+OLD MILL STATION,Old Mill,station,exact
+LAWRENCE WEST STATION,Lawrence West,station,exact
+SPADINA YUS STATION,Spadina,station,exact_no_line_tag
+KING STATION,King,station,exact
+DUFFERIN STATION,Dufferin,station,exact
+YORKDALE STATION,Yorkdale,station,exact
+DUPONT STATION,Dupont,station,exact
+NORTH YORK CTR STATION,North York Centre,station,exact
+YONGE-UNIVERSITY AND B,,line_wide,line_keyword
+BAY STATION,Bay,station,exact
+QUEEN'S PARK STATION,Queen's Park,station,exact
+SHEPPARD-YONGE STATION,Sheppard-Yonge,station,exact
+MCCOWAN STATION,McCowan,station,exact
+CHESTER STATION,Chester,station,exact
+ST PATRICK STATION,St Patrick,station,exact
+SUMMERHILL STATION,Summerhill,station,exact
+CASTLE FRANK STATION,Castle Frank,station,exact
+ST ANDREW STATION,St Andrew,station,exact
+HIGH PARK STATION,High Park,station,exact
+MUSEUM STATION,Museum,station,exact
+OSGOODE STATION,Osgoode,station,exact
+GLENCAIRN STATION,Glencairn,station,exact
+LANSDOWNE STATION,Lansdowne,station,exact
+RUNNYMEDE STATION,Runnymede,station,exact
+KENNEDY SRT STATION,Kennedy,station,exact_no_line_tag
+LESLIE STATION,Leslie,station,exact
+FINCH WEST STATION,Finch West,station,exact
+YONGE SHP STATION,Sheppard-Yonge,station,exact
+BAYVIEW STATION,Bayview,station,exact
+VMC STATION,Vaughan Metropolitan Centre,station,exact
+YUS/BD/SHEPPARD SUBWAY,,line_wide,line_keyword
+HIGHWAY 407 STATION,Highway 407,station,exact
+PIONEER VILLAGE STATIO,Pioneer Village,station,exact
+DOWNSVIEW PARK STATION,Downsview Park,station,exact
+LAWRENCE EAST STATION,Lawrence East,station,exact
+GREENWOOD YARD,,facility,facility_keyword
+BESSARION STATION,Bessarion,station,exact
+TORONTO TRANSIT COMMIS,,facility,facility_keyword
+YORK UNIVERSITY STATIO,York University,station,exact
+TMU STATION,TMU,station,exact
+SCARB CTR STATION,Scarborough Centre,station,exact
+MIDLAND STATION,Midland,station,exact
+SCARBOROUGH CTR STATIO,Scarborough Centre,station,exact
+ELLESMERE STATION,Ellesmere,station,exact
+WILSON YARD,,facility,facility_keyword
+KENNEDY SRT STATION TO,Kennedy,between_stations,segment_first_station
+CEDARVALE YU STATION,Cedarvale,station,exact_no_line_tag
+SCARBOROUGH RAPID TRAN,,line_wide,line_keyword
+DAVISVILLE YARD,,facility,facility_keyword
+WILSON HOSTLER,,facility,facility_keyword
+MCCOWAN STATION TO KEN,McCowan,between_stations,segment_first_station
+YONGE UNIVERSITY SUBWA,,line_wide,line_keyword
+GREENWOOD WYE,,facility,facility_keyword
+ST GEORGE YU STATION,St George,station,exact_no_line_tag
+BLOOR DANFORTH LINE,,line_wide,line_keyword
+WILSON CARHOUSE,,facility,facility_keyword
+GREENWOOD CARHOUSE,,facility,facility_keyword
+SRT LINE,,line_wide,line_keyword
+KEELE YARD,,facility,facility_keyword
+KENNEDY STATION,Kennedy,station,exact
+MCCOWAN YARD,,facility,facility_keyword
+UNION STATION TO KING,Union,between_stations,segment_first_station
+SPADINA STATION,Spadina,station,exact
+UNION STATION TO ST AN,Union,between_stations,segment_first_station
+DAVISVILLE HOSTLER,,facility,facility_keyword
+YONGE/UNIVERSITY AND B,,line_wide,line_keyword
+GREENWOOD PORTAL,,facility,facility_keyword
+FINCH STATION PLATFORM,Finch,station,exact
+SPADINA YU STATION,Spadina,station,exact_no_line_tag
+YONGE UNIVERSITY AND B,,line_wide,line_keyword
+LINE 2 BLOOR DANFORTH,,line_wide,line_keyword
+YONGE-UNIVERSITY SUBWA,,line_wide,line_keyword
+KENNEDY BD STATION - P,Kennedy,station,exact_no_line_tag
+KIPLING STATION - PLAT,Kipling,station,exact
+KENNEDY SRT TO LAWRENC,Kennedy,between_stations,segment_first_station
+DAVISVILLE BUILD UP,,facility,facility_keyword
+LINE 1 - YONGE-UNIVERS,,line_wide,line_keyword
+EGLINTON STATION (MIGR,Eglinton,station,exact
+FINCH STATION (PLATFOR,Finch,station,exact
+EGLINTON STATION (APPR,Eglinton,station,exact
+DAVISVILLE CARHOUSE,,facility,facility_keyword
+LINE 1 YONGE UNIVERSIT,,line_wide,line_keyword
+YONGE-UNIVERSITY LINE,,line_wide,line_keyword
+KENNEDY BD STATION PLA,Kennedy,station,exact_no_line_tag
+DANFORTH DIVISION,,facility,facility_keyword
+YONGE STATION,Bloor-Yonge,station,exact
+WARDEN STATION (APPROA,Warden,station,exact
+YONGE SHEP STATION,Sheppard-Yonge,station,exact
+KIPLING STATION (PLATF,Kipling,station,exact
+KENNEDY BD STATION (PL,Kennedy,station,exact_no_line_tag
+YONGE UNIVERSITY SPADI,,line_wide,line_keyword
+LINE 2 - BLOOR DANFORT,,line_wide,line_keyword
+BLOOR DANFORTH LINE 2,,line_wide,line_keyword
+FINCH STATION - PLATFO,Finch,station,exact
+KIPLING STATION PLATFO,Kipling,station,exact
+YU/DB/SHEPPARD SUBWAY,,line_wide,line_keyword
+VMC STATION (PLATFORM,Vaughan Metropolitan Centre,station,exact
+GREENWOOD SHOP,,facility,facility_keyword
+YUS/BD/SEPPARD SUBWAY,,line_wide,line_keyword
+GUNN BUILDING,,facility,facility_keyword
+UNION STATION (TOWARDS,Union,station,exact
+SHEPPARD LINE,,line_wide,line_keyword
+LINE 1 YONGE-UNIVERSIT,,line_wide,line_keyword
+LINE 1 - YONGE UNIVERS,,line_wide,line_keyword
+TRANSIT CONTROL CENTRE,,facility,facility_keyword
+UNION TO ST ANDREW,Union,between_stations,segment_first_station
+LINE 2 - BLOOR-DANFORT,,line_wide,line_keyword
+KIPLING STATION (APPRO,Kipling,station,exact
+UNION STATION TOWARDS,Union,station,exact
+NORTH YORK CENTRE STAT,North York Centre,station,exact
+LAWRENCE EAST TO KENNE,Lawrence East,between_stations,segment_first_station
+ST GEORGE STATION,St George,station,exact
+BLOOR-DANFORTH LINE,,line_wide,line_keyword
+LINE 3 - SCARBOROUGH R,,line_wide,line_keyword
+DAVISVILLE BUILD-UP,,facility,facility_keyword
+VMC STATION PLATFORM 2,Vaughan Metropolitan Centre,station,exact
+MCBRIEN BUILDING,,facility,facility_keyword
+YONGE AND BLOOR,Bloor-Yonge,station,exact
+UNION STATION (TO KING,Union,between_stations,segment_first_station
+UNION TO KING STATIONS,Union,between_stations,segment_first_station
+BLOOR-DANFORTH SUBWAY,,line_wide,line_keyword
+YONGE-UNIVERSITY & BLO,,line_wide,line_keyword
+GREENWOOD SHOPS,,facility,facility_keyword
+LINE 1- YONGE UNIVERSI,,line_wide,line_keyword
+LINE 2 BLOOR-DANFORTH,,line_wide,line_keyword
+BLOOR-DANFORTH LINE 2,,line_wide,line_keyword
+KENNEDY BD STATION (AP,Kennedy,station,exact_no_line_tag
+LINE 1,,line_wide,line_keyword
+EGLINTON MIGRATION,,facility,facility_keyword
+KENNEDY SRT TO LAWREN,Kennedy,between_stations,segment_first_station
+ST. GEORGE STATION,St George,station,exact
+UNION TO KING,Union,between_stations,segment_first_station
+SYSTEM WIDE,,line_wide,line_keyword
+VMC STATION PLATFORM 1,Vaughan Metropolitan Centre,station,exact
+ISLINGTON STATION (APP,Islington,station,exact
+DAVISVILLE BUILDUP,,facility,facility_keyword
+VMC STATION - PLATFORM,Vaughan Metropolitan Centre,station,exact
+UNION TO ST ANDREW STA,Union,between_stations,segment_first_station
+YORK MILLS STATION (AP,York Mills,station,exact
+EGLINTON (MIGRATION),Eglinton,station,exact
+LINE 3 SCARBOROUGH SRT,,line_wide,line_keyword
+FINCH TO EGLINTON STAT,Finch,between_stations,segment_first_station
+SHEPPARD WEST TO WILSO,Sheppard West,between_stations,segment_first_station
+OSSINGTON CENTRE TRACK,,facility,facility_keyword
+YONGE-UNIVERSITY-SPADI,,line_wide,line_keyword
+BAY LOWER,Bay,station,exact
+TRANSIT CONTROL,,facility,facility_keyword
+UNION STATION (TO ST A,Union,between_stations,segment_first_station
+TRACK LEVEL ACTIVITY,,facility,facility_keyword
+WARDEN STATION (LEAVIN,Warden,station,exact
+VICTORIA PARK TO KENNE,Victoria Park,between_stations,segment_first_station
+LAWRENCE TO ST CLAIR S,Lawrence,between_stations,segment_first_station
+KIPLING STATION (ENTER,Kipling,station,exact
+MCCOWAN CARHOUSE,,facility,facility_keyword
+WILSON STATION (APPROA,Wilson,station,exact
+YONGE-UNIVERSITY/BLOOR,,line_wide,line_keyword
+WILSON DIVISION,,facility,facility_keyword
+LINE 2 - BLOOR - DANFO,,line_wide,line_keyword
+WILSON SOUTH HOSTLER,,facility,facility_keyword
+UNION STATION - ST AND,Union,station,exact
+UNION TO KING STATION,Union,between_stations,segment_first_station
+ST. CLAIR STATION,St Clair,station,exact
+LINE 2,,line_wide,line_keyword
+GREENWOOD COMPLEX,,facility,facility_keyword
+DON MILLS STATION (LEA,Don Mills,station,exact
+ST CLAIR STATION TO SH,St Clair,between_stations,segment_first_station
+INGLIS BUILDING,,facility,facility_keyword
+QUEENS PARK STATION,Queen's Park,station,exact
+LINE 1 - YONGE - UNIVE,,line_wide,line_keyword
+ST. ANDREW STATION,St Andrew,station,exact
+UNION STATION TO ST. A,Union,between_stations,segment_first_station
+DON MILLS STATION (APP,Don Mills,station,exact
+SYSTEMWIDE,,line_wide,line_keyword
+FINCH STATION (APPROAC,Finch,station,exact
+FINCH STATION TO EGLIN,Finch,between_stations,segment_first_station
+YONGE/UNIVERSITY/SPADI,,line_wide,line_keyword
+ST. CLAIR WEST STATION,St Clair West,station,exact
+EGLINTON MIGRATION POI,,facility,facility_keyword
+KEELE STATION (LEAVING,Keele,station,exact
+YONGE- UNIVERSITY AND,,line_wide,line_keyword
+LINE 2- BLOOR DANFORTH,,line_wide,line_keyword
+SHEPPARD WEST MIGRATIO,,unknown,unmatched
+KENNEDY TO LAWRENCE EA,Kennedy,between_stations,segment_first_station
+ST GEORGE TO BROADVIEW,St George,between_stations,segment_first_station
+SHEPPARD WEST TO ST CL,Sheppard West,between_stations,segment_first_station
+OLD MILL STATION (ENTE,Old Mill,station,exact
+CHRISTIE STATION (APPR,Christie,station,exact
+YORK MILLS TO ST CLAIR,York Mills,between_stations,segment_first_station
+YONGE/UNIVERSITY LINE,,line_wide,line_keyword
+ST GEORGE BD STATION (,St George,station,exact_no_line_tag
+DAVISVILLE STATION (AP,Davisville,station,exact
+GREENWOOD CAR HOUSE,,facility,facility_keyword
+EGLINTON TO BLOOR STAT,Eglinton,between_stations,segment_first_station
+FINCH STATION - PLAT 1,Finch,station,exact
+VMC STATION - PLAT 1,Vaughan Metropolitan Centre,station,exact
+KIPLING STATION (LEAVI,Kipling,station,exact
+OSGOODE POCKET,,facility,facility_keyword
+BROADVIEW CENTRE TRACK,,facility,facility_keyword
+NORTH YORK CENTRE,North York Centre,station,exact
+VAUGHAN MC STATION PLA,Vaughan Metropolitan Centre,station,exact
+LINE 3 SCARBOROUGH,,line_wide,line_keyword
+WILSON GARAGE,,facility,facility_keyword
+KIPLING TO JANE STATIO,Kipling,between_stations,segment_first_station
+WOODBINE STATION (APPR,Woodbine,station,exact
+KENNEDY BD STATION- PL,Kennedy,station,exact_no_line_tag
+KEELE STATION (APPROAC,Keele,station,exact
+WOODBINE STATION (LEAV,Woodbine,station,exact
+LINE 1 YUS,,line_wide,line_keyword
+KENNEDY TO VICTORIA PA,Kennedy,between_stations,segment_first_station
+JANE TO OSSINGTON STAT,Jane,between_stations,segment_first_station
+EARLY ACCESS CLOSURE -,,unknown,unmatched
+KEELE TO HIGH PARK,Keele,between_stations,segment_first_station
+ST CLAIR TO LAWRENCE S,St Clair,between_stations,segment_first_station
+LINE 4,,line_wide,line_keyword
+VICTORIA PARK TO WARDE,Victoria Park,between_stations,segment_first_station
+YONGE- UNIVERSITY SUBW,,line_wide,line_keyword
+KING STATION TO SPADIN,King,between_stations,segment_first_station
+LINE 3 SRT,,line_wide,line_keyword
+SCARBOROUGH CENTRE STA,Scarborough Centre,station,exact
+DUPONT STATION (APPROA,Dupont,station,exact
+ROYAL YORK STATION (AP,Royal York,station,exact
+WARDEN TO KENNEDY,Warden,between_stations,segment_first_station
+ST CLAIR WEST TO UNION,St Clair West,between_stations,segment_first_station
+UNION STATION TO FINCH,Union,between_stations,segment_first_station
+UNION STATION - KING,Union,station,exact
+WOODBINE TO KENNEDY,Woodbine,between_stations,segment_first_station
+YONGE - UNIVERSITY AND,,line_wide,line_keyword
+KENNEDY BD STATION (LE,Kennedy,station,exact_no_line_tag
+ST CLAIR WEST TO ST AN,St Clair West,between_stations,segment_first_station
+YONGE UNIVESITY LINE,,line_wide,line_keyword
+PIONEER VILLAGE TO VAU,Pioneer Village,between_stations,segment_first_station
+VARIOUS LOCATIONS,,line_wide,line_keyword
+UNION STATION TOWARD S,Union,station,exact
+EGLINTON BUS TERMINAL,,facility,facility_keyword
+YUS,,unknown,unmatched
+KENNEDY TO MCCOWAN,Kennedy,between_stations,segment_first_station
+VMC STATION PLATFORM #,Vaughan Metropolitan Centre,station,exact
+BAY LOWER STATION,Bay,station,exact
+SHEPPARD WEST TO FINCH,Sheppard West,between_stations,segment_first_station
+KIPLING TO ISLINGTON,Kipling,between_stations,segment_first_station
+KIPLING STATION ( PLAT,Kipling,station,exact
+ST. PATRICK STATION,St Patrick,station,exact
+FINCH STATION- PLAT 1,Finch,station,exact
+LINE 3,,line_wide,line_keyword
+SHEPPARD WEST PORTAL,,facility,facility_keyword
+LAWRENCE STATION (APPR,Lawrence,station,exact
+FINCH TO SHEPPARD STAT,Finch,between_stations,segment_first_station
+SHEPPARD TO EGLINTON S,Sheppard-Yonge,between_stations,segment_first_station
+WILSON CAR HOUSE,,facility,facility_keyword
+CHESTER CENTRE TRACK,,facility,facility_keyword
+ISLINGTON STATION (LEA,Islington,station,exact
+SHEPPARD-YONGE TAIL TR,,unknown,unmatched
+VMC STATION - PLAT 2,Vaughan Metropolitan Centre,station,exact
+DUNDAS STATION E/S,TMU,station,exact
+KING TO UNION,King,between_stations,segment_first_station
+EGLINTON STATION TO CO,Eglinton,between_stations,segment_first_station
+SHEPPARD STATION TO EG,Sheppard-Yonge,between_stations,segment_first_station
+UNION STATION (ST ANDR,Union,station,exact
+DUNDAS WEST STATION -,Dundas West,station,exact
+DUNCAN SHOP,,facility,facility_keyword
+MAIN STATION,,unknown,unmatched
+FINCH STATION- PLATFOR,Finch,station,exact
+YONGE UNIVERSITY/BLOOR,,line_wide,line_keyword
+FINCH STATION ( PLATFO,Finch,station,exact
+WILSON TO SHEPPARD WES,Wilson,between_stations,segment_first_station
+KEELE STATION (ENTERIN,Keele,station,exact
+WARDEN STATION (ENTERI,Warden,station,exact
+DUNDAS WEST STATION (L,Dundas West,station,exact
+RUSSELL HILL EMERGENCY,,unknown,unmatched
+BROADVIEW STATION (LEA,Broadview,station,exact
+ISLINGTON STATION (ENT,Islington,station,exact
+KENNEDY SRT STATION (A,Kennedy,station,exact_no_line_tag
+TEDDINGTON EE,,unknown,unmatched
+VMC STATION PL 2,Vaughan Metropolitan Centre,station,exact
+ISLINGTON CENTRE TRACK,,facility,facility_keyword
+YONGE - UNIVERSITY LIN,,line_wide,line_keyword
+HIGH PARK TO KEELE,High Park,between_stations,segment_first_station
+FINCH STATION TO ST CL,Finch,between_stations,segment_first_station
+CHESTER STATION (APPRO,Chester,station,exact
+ST CLAIR WEST TO KING,St Clair West,between_stations,segment_first_station
+ST GEORGE TO WOODBINE,St George,between_stations,segment_first_station
+LINE 2 BLOOR - DANFORT,,line_wide,line_keyword
+QUEEN'S PARK STATION (,Queen's Park,station,exact
+QUEENS QUAY STATION,,unknown,unmatched
+SHEPPARD WYE,,facility,facility_keyword
+EGLINTON TO FINCH,Eglinton,between_stations,segment_first_station
+KIPLING STATION- PLATF,Kipling,station,exact
+MARKDALE EE,,unknown,unmatched
+DUNDAS STATION W/S,TMU,station,exact
+FINCH STATION - PLAT 2,Finch,station,exact
+LEASIDE STATION,,unknown,unmatched
+UNION STATION - NB TO,Union,between_stations,segment_first_station
+SHEPPARD STATION (APPR,Sheppard-Yonge,station,exact
+KIPLING STATION- PLAT,Kipling,station,exact
+YONGE / UNIVERSITY LIN,,line_wide,line_keyword
+LINE 2 BLOOR-DANFORTH:,,line_wide,line_keyword
+YORK MILLS CENTRE TRAC,,unknown,unmatched
+BLOOR TO EGLINTON,Bloor-Yonge,between_stations,segment_first_station
+DUNDAS WEST STATION (A,Dundas West,station,exact
+ST ANDREW TO ST GEORGE,St Andrew,between_stations,segment_first_station
+KIPLING TO KEELE,Kipling,between_stations,segment_first_station
+ST ANDREW STATION TO S,St Andrew,between_stations,segment_first_station
+ISLINGTON STATION ( AP,Islington,station,exact
+DUNDAS STATION (APPROA,TMU,station,exact
+KIPLING TO ISLINGTON S,Kipling,between_stations,segment_first_station
+BROADVIEW STATION TO W,Broadview,between_stations,segment_first_station
+DAVISVILLE STATION (BU,Davisville,station,exact
+HARVEY SHOP,,facility,facility_keyword
+BLOOR DANFORTH,,line_wide,line_keyword
+WILSON TRACK AND STRUC,,unknown,unmatched
+LYTTON EMERGENCY EXIT,,unknown,unmatched
+KIPLING STATION TO ISL,Kipling,between_stations,segment_first_station
+SPADINA TO ST ANDREW S,Spadina,between_stations,segment_first_station
+ST CLAIR TO YORK MILLS,St Clair,between_stations,segment_first_station
+OSSINGTON STATION - ST,Ossington,station,exact
+ASQUITH SUBSTATION,,unknown,unmatched
+LINE 1 - YONGE/UNIVERS,,line_wide,line_keyword
+KENNEDY SRT STATION (E,Kennedy,station,exact_no_line_tag
+CHRISTIE STATION (LEAV,Christie,station,exact
+KIPLING TO KENNEDY STA,Kipling,between_stations,segment_first_station
+SOUTH HOSTLER,,facility,facility_keyword
+VMC TO EGLINTON STATIO,Vaughan Metropolitan Centre,between_stations,segment_first_station
+RUNNYMEDE STATION (APP,Runnymede,station,exact
+KEELE STATION - KIPLIN,Keele,station,exact
+JANE STATION (ENTERING,Jane,station,exact
+LAWRENCE TO BLOOR STAT,Lawrence,between_stations,segment_first_station
+BLOOR STATION (ENTERIN,Bloor-Yonge,station,exact
+LINE 1 YONGE- UNIVERSI,,line_wide,line_keyword
+DONLANDS STATION - LEA,Donlands,station,exact
+OSSINGTON STATION (LEA,Ossington,station,exact
+ST CLAIR STATION (APPR,St Clair,station,exact
+UNION STATION (ENTERIN,Union,station,exact
+YORK MILLS STATION (LE,York Mills,station,exact
+JANE TO OSSINGTON,Jane,between_stations,segment_first_station
+JANE STATION TO OSSING,Jane,between_stations,segment_first_station
+EGLINTON STATION TO SH,Eglinton,between_stations,segment_first_station
+FINCH TO EGLINTON,Finch,between_stations,segment_first_station
+DONLANDS STATION (APPR,Donlands,station,exact
+CHANGE OVERS / GENERAL,,unknown,unmatched
+KENNEDY STATION TO KIP,Kennedy,between_stations,segment_first_station
+YONGE UNIVERSITY,,line_wide,line_keyword
+KIPLING STATION TO KEN,Kipling,between_stations,segment_first_station
+BROADVIEW TO WOODBINE,Broadview,between_stations,segment_first_station
+ST CLAIR STATION - UPP,St Clair,station,exact
+UNION STATION TOWARD K,Union,station,exact
+GLENCARIN STATION,,unknown,unmatched
+KIPLING STATION TO JAN,Kipling,between_stations,segment_first_station
+DAVISVILLE STATION - B,Davisville,station,exact
+DOWNSVIEW STATION,Sheppard West,station,exact
+WILSON NORTH HOSTLER,,facility,facility_keyword
+KIPLING STATION -PLAT,Kipling,station,exact
+WILSON HOSLTER,,unknown,unmatched
+EGLINTON STATION (LEAV,Eglinton,station,exact
+VAUGHAN MC STATION (PL,Vaughan Metropolitan Centre,station,exact
+TORONTO TRANSIT CONTRO,,unknown,unmatched
+FINCH WEST TO SHEPPARD,Finch West,between_stations,segment_first_station
+KENNEDY SRT STATION (L,Kennedy,station,exact_no_line_tag
+FINCH TO ST CLAIR STAT,Finch,between_stations,segment_first_station
+SHEPPARD WEST TO LAWRE,Sheppard West,between_stations,segment_first_station
+UNION STATION (UNIVERS,Union,station,exact
+WARDEN STATION ( APPRO,Warden,station,exact
+GREENWOOD STATION (APP,Greenwood,station,exact
+KIPLING TO ROYAL YORK,Kipling,between_stations,segment_first_station
+WILFRED EE,,unknown,unmatched
+WARDEN TO VICTORIA PAR,Warden,between_stations,segment_first_station
+LINE 1 YONGE - UNIVERS,,line_wide,line_keyword
+YONGE -UNIVERSITY AND,,line_wide,line_keyword
+FINCH STATION-PLATFORM,Finch,station,exact
+KING TO EGLINTON STATI,King,between_stations,segment_first_station
+GLENAYR EMERGENCY EXIT,,unknown,unmatched
+BLOOR-DANFORTH,,line_wide,line_keyword
+KIPLING STATION P2,Kipling,station,exact
+EGLINTON TO SHEPPARD S,Eglinton,between_stations,segment_first_station
+ST. GEORGE TO ST. ANDR,St George,between_stations,segment_first_station
+YONGE UNIVERSITY BLOOR,,line_wide,line_keyword
+MCCOWAN TO KENNEDY STA,McCowan,between_stations,segment_first_station
+VMC STATION P2,Vaughan Metropolitan Centre,station,exact
+QUEEN ALBERT,,unknown,unmatched
+CHESTER TO BROADVIEW,Chester,between_stations,segment_first_station
+EGLINTON TO LAWRENCE S,Eglinton,between_stations,segment_first_station
+DAVISVILLE CAR HOUSE,,facility,facility_keyword
+GREENWOOD STATION (LEA,Greenwood,station,exact
+CHESTER STATION (ENTER,Chester,station,exact
+EGLINTON TO COLLEGE ST,Eglinton,between_stations,segment_first_station
+KIPLING STATION (TAIL,Kipling,station,exact
+KIPLING STATION APPROA,Kipling,station,exact
+VARIOUS STATIONS,,line_wide,line_keyword
+BLOOR VIADUCT,,unknown,unmatched
+CHURCH EMERGENCY EXIT,,unknown,unmatched
+QUEEN STATION - EAST S,Queen,station,exact
+KENNEDY - LAWRENCE EAS,,unknown,unmatched
+QUEEN STATION - ALBERT,Queen,station,exact
+WOODBINE STATION (ENTE,Woodbine,station,exact
+OLD MILL STATION (APPR,Old Mill,station,exact
+CHRISTIE TO PAPE STATI,Christie,between_stations,segment_first_station
+BLOOR STATION (APPROAC,Bloor-Yonge,station,exact
+SUBWAY CLOSURE: ST GEO,,line_wide,line_keyword
+YONGE UNIVERSTY SUBWAY,,line_wide,line_keyword
+YONGE/UNIVERSITY SUBWA,,line_wide,line_keyword
+KENNEDY BD STATION ( P,Kennedy,station,exact_no_line_tag
+QUEEN'S QUAY STATION,,unknown,unmatched
+SHEPPARD SUBWAY LINE,,line_wide,line_keyword
+DUPONT TO ST CLAIR WES,Dupont,between_stations,segment_first_station
+YONGE-UNIVERSITY SPADI,,line_wide,line_keyword
+DAVISVILLE TO EGLINTON,Davisville,between_stations,segment_first_station
+ROYAL YORK STATION (LE,Royal York,station,exact
+VMC STATION PLATFROM 1,Vaughan Metropolitan Centre,station,exact
+BLOOR/DANFORTH LINE,,line_wide,line_keyword
+FINCH WEST TO LAWRENCE,Finch West,between_stations,segment_first_station
+VMC TO PIONEER VILLAGE,Vaughan Metropolitan Centre,between_stations,segment_first_station
+LINE 2 - BLOOR/DANFORT,,line_wide,line_keyword
+UNION CENTRE TRACK,,facility,facility_keyword
+YONGE AND SHEPPARD,Sheppard-Yonge,station,exact
+KENNEDY STATION TO LAW,Kennedy,between_stations,segment_first_station
+BLOOR TO SHEPPARD STAT,Bloor-Yonge,between_stations,segment_first_station
+ROSEDALE STATION (APPR,Rosedale,station,exact
+BLOOR SOUTH,,unknown,unmatched
+COLLEGE TO KING,College,between_stations,segment_first_station
+FINCH STATION P2,Finch,station,exact
+WOODBINE STATION TO KE,Woodbine,between_stations,segment_first_station
+WILSON YARD - NORTH HO,,facility,facility_keyword
+EGLINTON TO DAVISVILLE,Eglinton,between_stations,segment_first_station
+KENNEDY BD STATION (EN,Kennedy,station,exact_no_line_tag
+HIGH PARK TO KEELE STA,High Park,between_stations,segment_first_station
+KIPLING STATION (EXITI,Kipling,station,exact
+SUMMERHILL TO WELLESLE,Summerhill,between_stations,segment_first_station
+CEDARVALE STATION,Cedarvale,station,exact
+YONGE UNIVERSTIY SUBWA,,unknown,unmatched
+BD SUBWAY,,line_wide,line_keyword
+KIPLING TO JANE,Kipling,between_stations,segment_first_station
+UNION TO FINCH STATION,Union,between_stations,segment_first_station
+DON MILLS STATION - LE,Don Mills,station,exact
+SUBWAY OPS BUILDING,,facility,facility_keyword
+KING STATION (COMMERCE,King,station,exact
+KING COMMERCE COURT,,unknown,unmatched
+HWY 407 STATION,,unknown,unmatched
+YONGE/UNIVERSITY - BLO,,line_wide,line_keyword
+WOODBINE STATION (EXIT,Woodbine,station,exact
+KING STATION - COMMERC,King,station,exact
+QUEEN STATION (EAST SI,Queen,station,exact
+ST ANDREW STATION - ST,St Andrew,station,exact
+OSSINGTON STATION (APP,Ossington,station,exact
+MILL EMERGENCY EXIT,,unknown,unmatched
+ST ANDREW TO SPADINA,St Andrew,between_stations,segment_first_station
+LESLIE STATION (APPROA,Leslie,station,exact
+DUPONT STATION (LEAVIN,Dupont,station,exact
+MACDONALD CARTIER EE,,unknown,unmatched
+WILFRED EMERGENCY EXIT,,unknown,unmatched
+SHEPPARD YONGE STATION,Sheppard-Yonge,station,exact
+VARIOUS,,line_wide,line_keyword
+PAPE TO ST GEORGE,Pape,between_stations,segment_first_station
+UNKNOWN LOCATION,,unknown,unmatched
+WELLESLEY STATION - DU,Wellesley,station,exact
+WOODBINE TO KENNEDY ST,Woodbine,between_stations,segment_first_station
+EGLINTON STATION TO FI,Eglinton,between_stations,segment_first_station
+YONGE UNIVERSITY - BLO,,line_wide,line_keyword
+KENNEDY BD STATION PL,Kennedy,station,exact_no_line_tag
+WILSON TRAINING CENTRE,,unknown,unmatched
+UNION (TO ST ANDREW),Union,station,exact
+QUEEN STATION E/S,Queen,station,exact
+MC COWAN STATION,,unknown,unmatched
+VMC STATION- PLAT 1,Vaughan Metropolitan Centre,station,exact
+SPADINA BD STATON,,unknown,unmatched
+DAVISVILLE STATION BUI,Davisville,station,exact
+LINE 3 SCARBOROUGH RT,,line_wide,line_keyword
+KIPLING STATION - TAIL,Kipling,station,exact
+SUBWAY CLOSURE: EARLY,,line_wide,line_keyword
+UNION STATION - TO KIN,Union,between_stations,segment_first_station
+EA CLOSURE SHEPPARD WE,,unknown,unmatched
+ST. CLAIR STATION TO S,St Clair,between_stations,segment_first_station
+WILSON TO LAWRENCE WES,Wilson,between_stations,segment_first_station
+VMC STATION- PLATFORM,Vaughan Metropolitan Centre,station,exact
+SHERBOURNE STATION (EN,Sherbourne,station,exact
+JANE STATION (APPROACH,Jane,station,exact
+KIPLING TO KENNEDY,Kipling,between_stations,segment_first_station
+SRT LINE 3,,line_wide,line_keyword
+KENNEDY BD STATION -PL,Kennedy,station,exact_no_line_tag
+N/O DAVISVILLE TO N/O,,unknown,unmatched
+LINE 2 BD,,line_wide,line_keyword
+GREENWOOD TRACK AND ST,,unknown,unmatched
+ST GEORGE STATION TO W,St George,between_stations,segment_first_station
+QUEEN'S QUAY - UNION,,unknown,unmatched
+FINCH STATION (LEAVING,Finch,station,exact
+YU/BD,,unknown,unmatched
+KENNEDY TO MCCOWAN STA,Kennedy,between_stations,segment_first_station
+EGLINTON TO LAWRENCE,Eglinton,between_stations,segment_first_station
+KENNEDY TO KIPLING STA,Kennedy,between_stations,segment_first_station
+MIGRATION POINT,,facility,facility_keyword
+BROADVIEW TO ST GEORGE,Broadview,between_stations,segment_first_station
+YONGE-UNIVERSITY,,line_wide,line_keyword
+SHEPPARD TO ST CLAIR S,Sheppard-Yonge,between_stations,segment_first_station
+HIGH PARK AND LANSDOWN,,unknown,unmatched
+YORK MILLS CENTER TRAC,,unknown,unmatched
+DAVISVILLE,Davisville,station,exact
+KEELE STATION (EXITING,Keele,station,exact
+WARDEN,Warden,station,exact
+YORK MILLS,York Mills,station,exact
+EGLINTON,Eglinton,station,exact
+KENNEDY,Kennedy,station,exact
+SHEPPARD - YONGE STATI,Sheppard-Yonge,station,exact
+KIPLING TAIL 2,,unknown,unmatched
+DUNCAN BUILDING,,facility,facility_keyword
+FINCH TO LAWRENCE STAT,Finch,between_stations,segment_first_station
+GO PROTOCOL,,unknown,unmatched
+COXWELL STATION (LEAVI,Coxwell,station,exact
+ST CLAIR TO FINCH STAT,St Clair,between_stations,segment_first_station
+SPADINA YUS STATION (L,Spadina,station,exact_no_line_tag
+KEELE STATION ( APPROA,Keele,station,exact
+COXWELL STATION (APPRO,Coxwell,station,exact
+WILSON HOSTLER 2,,facility,facility_keyword
+BLOOR SATION,,unknown,unmatched
+MUSEUM STATION (APPROA,Museum,station,exact
+EGLINTON STATION (SOUT,Eglinton,station,exact
+YUS SUBWAY,,line_wide,line_keyword
+TORO ROAD EE,,unknown,unmatched
+ISLINGTON STATION- APP,Islington,station,exact
+ST ANDREW STATION TO U,St Andrew,between_stations,segment_first_station
+BLOOR - DANFORTH SUBWA,,line_wide,line_keyword
+COXWELL,Coxwell,station,exact
+LINE 3 - KENNEDY TO LA,,line_wide,line_keyword
+N/END YORK MILLS TO S/,,unknown,unmatched
+EGLINTON POCKET,,facility,facility_keyword
+KING STATION TO EGLINT,King,between_stations,segment_first_station
+KING TO ST GEORGE STAT,King,between_stations,segment_first_station
+VMC TO ST GEORGE STATI,Vaughan Metropolitan Centre,between_stations,segment_first_station
+KIPLING HUB,,unknown,unmatched
+KIPLING STATION-PLATFO,Kipling,station,exact
+BAYVIEW STATION (LEAVI,Bayview,station,exact
+UNION STATION ( TOWARD,Union,station,exact
+ST CLAIR WEST CENTRE T,,unknown,unmatched
+VMC PLATFORM 1,Vaughan Metropolitan Centre,station,exact
+DUPONT STATION TO SPAD,Dupont,between_stations,segment_first_station
+ST GEORGE STATION TO B,St George,between_stations,segment_first_station
+SUBWAY CLOSURE: LAWREN,,line_wide,line_keyword
+120 CARTWRIGHT AVE,,unknown,unmatched
+WARDEN STATION APPROAC,Warden,station,exact
+KEELE STATION - ST GEO,Keele,station,exact
+KIPLING STATION ( APPR,Kipling,station,exact
+KENNEDY BD STATION P2,Kennedy,station,exact_no_line_tag
+LAWRENCE WEST CENTRE T,,unknown,unmatched
+UNION TO FINCH,Union,between_stations,segment_first_station
+VAUGHAN METRO CENTRE S,,unknown,unmatched
+HIGH PARK STAITON,,unknown,unmatched
+BROADVIEW AND DANFORTH,,unknown,unmatched
+WILSON TO ST CLAIR WES,Wilson,between_stations,segment_first_station
+KENNEDY BD STATION ( A,Kennedy,station,exact_no_line_tag
+YORK MILLS SUBSTATION,,unknown,unmatched
+RUNNYMEDE STATION (LEA,Runnymede,station,exact
+KENNEDY STATION TO MCC,Kennedy,between_stations,segment_first_station
+DUNDAS STATION TO EGLI,TMU,between_stations,segment_first_station
+YONGE AND DUNDAS,,unknown,unmatched
+SHEPPARD TAIL,,unknown,unmatched
+YONGE BD STATION (LEAV,Bloor-Yonge,station,exact
+KENNEDY TAIL TRACK,,facility,facility_keyword
+SHEPPARD WEST - ST CLA,,unknown,unmatched
+NORTHBOUND TO LAWRENCE,,unknown,unmatched
+ST.GEORGE TO ST.ANDREW,St George,between_stations,segment_first_station
+MAC DONALD CARTIER EE,,unknown,unmatched
+DONLANDS STATION (ENTE,Donlands,station,exact
+EGLINTON TO YORK MILLS,Eglinton,between_stations,segment_first_station
+DUPONT STATION (EXITIN,Dupont,station,exact
+UNION STATION- TO KING,Union,between_stations,segment_first_station
+KENNEDY PLATFORM 2,Kennedy,station,exact
+BROADVIEW STATION (DEP,Broadview,station,exact
+YORKDALE STATION (APPR,Yorkdale,station,exact
+UNION,Union,station,exact
+BLOOR - DANFORTH LINE,,line_wide,line_keyword
+VICTORIA PARK STATION-,Victoria Park,station,exact
+YOUNG UNIVERSITY SPADI,,unknown,unmatched
+CEDARVALE YU STATION (,Cedarvale,station,exact_no_line_tag
+FINCH STATION- PLAT 2,Finch,station,exact
+UNION AND KENNEDY STAT,,unknown,unmatched
+LINE 1 - YONGE-UNIVSER,,line_wide,line_keyword
+CASTLE FRANK TO SHERBO,Castle Frank,between_stations,segment_first_station
+CHRISTIE STATION TO PA,Christie,between_stations,segment_first_station
+DUFFERIN STATION (APPR,Dufferin,station,exact
+SPADINA TO ST ANDREW,Spadina,between_stations,segment_first_station
+KENNEDY BD STATION APP,Kennedy,station,exact_no_line_tag
+BESSARIAN STATION,,unknown,unmatched
+GREENWOOD TRACK BUILDI,,unknown,unmatched
+EGLINTON TO UNION STAT,Eglinton,between_stations,segment_first_station
+KENNEDY STATION TO WOO,Kennedy,between_stations,segment_first_station
+OPEN CUT AREAS,,unknown,unmatched
+CASTLE FRANK STATION T,Castle Frank,station,exact
+BIRCHMOUNT EMERGENCY E,,unknown,unmatched
+FINCH TO ST. CLAIR,Finch,between_stations,segment_first_station
+CHRISTIE STATION TO CH,Christie,between_stations,segment_first_station
+YU- YONGE-UNIVERSITY S,,line_wide,line_keyword
+YONGE-UNIVERISTY-SPADI,,unknown,unmatched
+KENNEDY BD STATION [PL,Kennedy,station,exact_no_line_tag
+CHRISTIE STATION - APP,Christie,station,exact
+CASTLE FRANK STATION (,Castle Frank,station,exact
+BROADVIEW AND ST GEORG,,unknown,unmatched
+SHEPPARD TO ST. CLAIR,Sheppard-Yonge,between_stations,segment_first_station
+GREENWOOD GATEHOUSE,,unknown,unmatched
+KEELE TO OSSINGTON,Keele,between_stations,segment_first_station
+VAUGHAN MC STATION- PL,Vaughan Metropolitan Centre,station,exact
+UNION STATION - TO ST,Union,between_stations,segment_first_station
+HILLCREST COMPLEX,,facility,facility_keyword
+KIPLING STATION (DEPAR,Kipling,station,exact
+ST CLAIR WEST,St Clair West,station,exact
+ST CLAIR TO UNION STAT,St Clair,between_stations,segment_first_station
+UNION STATION - BOOTH,Union,station,exact
+FINCH STATION BUS BAY,Finch,station,exact
+YONGE SHP STATION (LEA,Sheppard-Yonge,station,exact
+ST CLAIR STATION (LEAV,St Clair,station,exact
+SINGLE LINE OPERATIONS,,line_wide,line_keyword
+BAYVIEW STATION (APPRO,Bayview,station,exact
+KIPLING STATION PLATFR,Kipling,station,exact
+30 LOCKPORT AVE,,unknown,unmatched
+DUNCAN SHOPS,,facility,facility_keyword
+DANFORTH DIVSION,,unknown,unmatched
+YOUNGE UNIVERSITY LINE,,line_wide,line_keyword
+ST CLAIR STATION TO CO,St Clair,between_stations,segment_first_station
+OSSINGTON TO KEELE STA,Ossington,between_stations,segment_first_station
+LINE 2 BLOOR- DANFORTH,,line_wide,line_keyword
+SHEPPARD STATION TO YO,Sheppard-Yonge,between_stations,segment_first_station
+FINCH STATION P1,Finch,station,exact
+DUNCAN SUBSTATION,,unknown,unmatched
+KENNEDY SRT STATION [A,Kennedy,station,exact_no_line_tag
+VMC STATION PLAT 2,Vaughan Metropolitan Centre,station,exact
+LINE 4 SHEPPARD YONGE,,line_wide,line_keyword
+LYTTON EE,,unknown,unmatched
+PAPE,Pape,station,exact
+FINCH STATION (EXITING,Finch,station,exact
+ST. CLAIR WEST,St Clair West,station,exact
+LAWRENCE TO ST CLAIR,Lawrence,between_stations,segment_first_station
+YONGE/UNIVERSITY,,line_wide,line_keyword
+WARDEN TO KENNEDY STAT,Warden,between_stations,segment_first_station
+YONGE UNIVERSITY / BLO,,line_wide,line_keyword
+OSSINGTON STATION TO S,Ossington,between_stations,segment_first_station
+LAWRENCE WEST TO EGLIN,Lawrence West,between_stations,segment_first_station
+VMC STATION -PLAT 2,Vaughan Metropolitan Centre,station,exact
+MAIN STREET STATION (L,Main Street,station,exact
+KING AND ST CLAIR WEST,,unknown,unmatched
+BLOOR-DANFORTH AND YON,,line_wide,line_keyword
+WARDEN STATION TO KENN,Warden,between_stations,segment_first_station
+SPADINA YUS STATION -,Spadina,station,exact_no_line_tag
+DAVISVILLE TO LAWRENCE,Davisville,between_stations,segment_first_station
+KIPLING STATION-TAIL T,Kipling,station,exact
+ROYAL YORK STATION APP,Royal York,station,exact
+WILSON YARD CARHOUSE,,facility,facility_keyword
+YONGE,Bloor-Yonge,station,exact
+WARDEN STATION - APPRO,Warden,station,exact
+UNION - KING,,unknown,unmatched
+FINCH STATION - EGLINT,Finch,station,exact
+KING COMMERCE,,unknown,unmatched
+YONGE/UNIVERSITY - LIN,,line_wide,line_keyword
+E/E DONLANDS TO W/O BR,,unknown,unmatched
+KENNEDY TO KIPLING,Kennedy,between_stations,segment_first_station
+WOODBINE TO BROADVIEW,Woodbine,between_stations,segment_first_station
+KIPLING STATION P1,Kipling,station,exact
+APPROACHING DUNDAS WES,,unknown,unmatched
+FINCH TO QUEENS PARK S,Finch,between_stations,segment_first_station
+UNION STATION (TOWARD,Union,station,exact
+QUEEN AND YONGE,,unknown,unmatched
+VMC STATION ( PLATFORM,Vaughan Metropolitan Centre,station,exact
+KING STATION TO ST CLA,King,between_stations,segment_first_station
+EA BLOOR DANFORTH OSSI,,line_wide,line_keyword
+YONGE - UNIVERSITY SUB,,line_wide,line_keyword
+KIPLING STATION - APPR,Kipling,station,exact
+NORTH HOSTLER,,facility,facility_keyword
+DAVISVILLE TO N/O BLOO,Davisville,between_stations,segment_first_station
+KENNEDY SRT - LAWRENCE,,line_wide,line_keyword
+CHANGE OVERS,,unknown,unmatched
+BLOOR TO OSGOODE STATI,Bloor-Yonge,between_stations,segment_first_station
+FINCH STATION (PLAT #1,Finch,station,exact
+KIPLING TO KEELE STATI,Kipling,between_stations,segment_first_station
+QUEENS QUAY ELEVATOR,,unknown,unmatched
+BROADVIEW TO YONGE,Broadview,between_stations,segment_first_station
+YORK MILLS STATION - A,York Mills,station,exact
+CHRISTIE STATION ( APP,Christie,station,exact
+QUEEN STATION (ENTERIN,Queen,station,exact
+EARLY CLOSURE - YONGE,,unknown,unmatched
+MAIN STREET STATION -,Main Street,station,exact
+KIPLING TAIL TRACK,,facility,facility_keyword
+COXWELL STATION (ENTER,Coxwell,station,exact
+SHEPPARD STATION TO CO,Sheppard-Yonge,between_stations,segment_first_station
+EGLINTON STATION TO YO,Eglinton,between_stations,segment_first_station
+KEELE STATION APPROACH,Keele,station,exact
+VMC,Vaughan Metropolitan Centre,station,exact
+KIPLING STATION - LEAV,Kipling,station,exact
+DON MILLS STATION (ENT,Don Mills,station,exact
+BESSARION STATION (APP,Bessarion,station,exact
+BLOOR TO LAWRENCE STAT,Bloor-Yonge,between_stations,segment_first_station
+LAWRENCE TO YORK MILLS,Lawrence,between_stations,segment_first_station
+WILSON HOSTLER SOUTHBO,,facility,facility_keyword
+ST GEORGE TO ST ANDREW,St George,between_stations,segment_first_station
+LANSDOWNE TO ROYAL YOR,Lansdowne,between_stations,segment_first_station
+WARDEN STATION(APPROAC,Warden,station,exact
+UNION STATION-YONGE PL,Union,station,exact
+UNION STATION (YONGE L,Union,station,exact
+GREENWOOD AND DANFORTH,,unknown,unmatched
+JANE TO OLD MILL,Jane,between_stations,segment_first_station
+SPADINA STATION TO KIN,Spadina,between_stations,segment_first_station
+WARDEN STATION (DEPART,Warden,station,exact
+VMC STATION PL 1,Vaughan Metropolitan Centre,station,exact
+UNION STATION - UNIVER,Union,station,exact
+DUNDAS WEST STATION (E,Dundas West,station,exact
+TMU STATION (APPROACHI,TMU,station,exact
+YONGE-BLOOR,,unknown,unmatched
+MACDONALD CARTIER EMER,,unknown,unmatched
+HIGH PARK STATION (LEA,High Park,station,exact
+OSGOODE TO COLLEGE,Osgoode,between_stations,segment_first_station
+DON MILLS STATION (PLA,Don Mills,station,exact
+SUBWAY CLOSURE: KIPLIN,,line_wide,line_keyword
+FINCH STATION-PLAT 2,Finch,station,exact
+CHESTER STATION (LEAVI,Chester,station,exact
+WELBECK EMERGENCY EXIT,,unknown,unmatched
+DAVISVILLE STATION (EN,Davisville,station,exact
+YONGE BD TO PAPE STATI,Bloor-Yonge,between_stations,segment_first_station
+GUNN THEATRE,,unknown,unmatched
+LAWRENCE STATION APPRO,Lawrence,station,exact
+LAWRENCE STATION TO YO,Lawrence,between_stations,segment_first_station
+BLOOR HUB,,unknown,unmatched
+EARLY ACCESS CLOSURE S,,unknown,unmatched
+OSSINGTON TO ST GEORGE,Ossington,between_stations,segment_first_station
+FINCH TO DOWNSVIEW,Finch,between_stations,segment_first_station
+SHEPPARD- YONGE STATIO,Sheppard-Yonge,station,exact
+ST GEORGE TO LAWRENCE,St George,between_stations,segment_first_station
+KEELE TO DUNDAS WEST,Keele,between_stations,segment_first_station
+SHEPPARD WEST - FINCH,,unknown,unmatched
+KIPLING STATION TO COX,Kipling,between_stations,segment_first_station
+EGLINTON STATION APPRO,Eglinton,station,exact
+KENNEDY BD STATION PAL,Kennedy,station,exact_no_line_tag
+KIPLING PLATFORM 2,Kipling,station,exact
+SUBWAY OPERATIONS BUIL,,line_wide,line_keyword
+LESLIE STATION (LEAVIN,Leslie,station,exact
+YORK UNIVERSITY,York University,station,exact
+EGLINTON TO SHEPPARD,Eglinton,between_stations,segment_first_station
+ST GEORGE BD STATION -,St George,station,exact_no_line_tag
+SCARBOROUGH TOWN CENTR,,unknown,unmatched
+DAVISVILLE STATION TO,Davisville,between_stations,segment_first_station
+GLENCAIRN STATION (APP,Glencairn,station,exact
+LEONA EMERGENCY EXIT,,unknown,unmatched
+YORK MILLS STATION (EN,York Mills,station,exact
+ST GEORGE BD STATION-B,St George,station,exact_no_line_tag
+QUEEN QUAY STATION,,unknown,unmatched
+KIPLING,Kipling,station,exact
+AVENUE STATION,,unknown,unmatched
+SPADINA STATION YUS,Spadina,station,exact
+ST CLAIR WEST TO DUPON,St Clair West,between_stations,segment_first_station
+OLD MILLS STATION,,unknown,unmatched
+VMC STATION PLAT 1,Vaughan Metropolitan Centre,station,exact
+NORTH YORK STATION,,unknown,unmatched
+MARKDALE EMERGENCY EXI,,unknown,unmatched
+YONGE SHEPPARD STATION,,unknown,unmatched
+YONGE-UNIVERISTY AND B,,unknown,unmatched
+DUNDAS STATION EAST SI,TMU,station,exact
+WILSON STATION APPROAC,Wilson,station,exact
+DUNDAS STATION - EAST,TMU,station,exact
+CEDARVALE YU STATION/L,Cedarvale,station,exact_no_line_tag
+SHEPPARD WEST MIGRATI,,unknown,unmatched
+WELBECK,,unknown,unmatched
+250 BLOOR ST E,,unknown,unmatched
+EARLY CLOSURE,,unknown,unmatched
+KEELE STATION (RT - 76,Keele,station,exact
+LESLIE STATION - APPRO,Leslie,station,exact
+LANSDOWNE STATION APPR,Lansdowne,station,exact
+WARDEN STATION LEAVING,Warden,station,exact
+KENNEDY BD STATION #1,Kennedy,station,exact_no_line_tag
+KEELE STATION - APPROA,Keele,station,exact
+KENNEDY ECLRT STATION,,unknown,unmatched
+BATHURST TO CHRISTIE,Bathurst,between_stations,segment_first_station
+KENNEDY BD STATION TAI,Kennedy,station,exact_no_line_tag
+NORTH HOSTLER - FIRE D,,facility,facility_keyword
+WILSON HUSTLER ONE,,unknown,unmatched
+YORK UNIVERSITY LINE 1,,line_wide,line_keyword
+HIGHWAY 407,Highway 407,station,exact
+BROADVIEW STATION TO S,Broadview,between_stations,segment_first_station
+ST GEORGE - DUPONT STA,,unknown,unmatched
+KENNEDY BD STATION - T,Kennedy,station,exact_no_line_tag
+WARDEN STATION (IN TUN,Warden,station,exact
+DON MILLS STATION PLAT,Don Mills,station,exact
+DUNDAS WEST STATION TO,Dundas West,between_stations,segment_first_station
+UNION STATION- TO ST A,Union,between_stations,segment_first_station
+FINCH STATION(PLATFROM,Finch,station,exact
+YONGE UNIVERSITY/ BLOO,,line_wide,line_keyword
+FINCH PLATFORM 2,Finch,station,exact
+KING TO OSGOODE,King,between_stations,segment_first_station
+BLOOR STATION (UNKNOWN,Bloor-Yonge,station,exact
+CALENDONIA STATION,,unknown,unmatched
+KEELE,Keele,station,exact
+DUNDAS,TMU,station,exact
+ALL OPEN CUT AREA,,unknown,unmatched
+SHEPPARDSTATION,,unknown,unmatched
+ST CLAIR STATION (ENTE,St Clair,station,exact
+DUNDAS STATION/SUMMERH,TMU,station,exact
+IMPERIAL ST (NORTH OF,,unknown,unmatched
+FINCH STATION ( APPROA,Finch,station,exact
+LINE 2: BLOOR-DANFORTH,,line_wide,line_keyword
+YORKDLAE STATION,,unknown,unmatched
+TORO RD EE,,unknown,unmatched
+OSGOODE STATION (ENTER,Osgoode,station,exact
+WELLSELEY STATION,,unknown,unmatched
+N/O FINCH  TO S/O NORT,,unknown,unmatched
+DON  MILLS STATION,Don Mills,station,exact
+ST ANDREW,St Andrew,station,exact
+SUBWAY OPS BLDG,,line_wide,line_keyword
+CELEDONIA STATION,,unknown,unmatched
+ST PATRICK STATION (LE,St Patrick,station,exact
+FINCH STATION PLAT 2,Finch,station,exact
+ENTERING - WARDEN STAT,,unknown,unmatched
+OSSINGTON STATION TOWA,Ossington,station,exact
+ST CLAIR WEST AUTOMATI,,unknown,unmatched
+WILSON STATION (DEPART,Wilson,station,exact
+SHEPPARD TO EGLINTON,Sheppard-Yonge,between_stations,segment_first_station
+GREENWOOD YARD ENTERIN,,facility,facility_keyword
+LAWRENCE WEST CT,,unknown,unmatched
+ROSEDALE STATION (ENTE,Rosedale,station,exact
+N/O COLLEGE TO S/END S,,unknown,unmatched
+COLLEGE TO OSGOODE LIN,College,between_stations,segment_first_station
+BLOOR TO ROSEDALE STAT,Bloor-Yonge,between_stations,segment_first_station
+KING STATION (APPROACH,King,station,exact
+CHURCH EE,,unknown,unmatched
+W/O WARDEN TO E/O KENN,,unknown,unmatched
+MORNINGSIDE AND LAWREN,,unknown,unmatched
+VARIOUS STATIONS - SYS,,line_wide,line_keyword
+SHEPPARD TO EGLINTON L,Sheppard-Yonge,between_stations,segment_first_station
+UNION TOWARDS TO KING,,unknown,unmatched
+FINCH STATION ( PLAT 2,Finch,station,exact
+COLLEGE STATION TO OSG,College,between_stations,segment_first_station
+BAYVIEW SUBSTATION,,unknown,unmatched
+ENTERING END - CASTLE,,unknown,unmatched
+VMC STATION (PLAT 1),Vaughan Metropolitan Centre,station,exact
+OSGOODE STATION TO COL,Osgoode,between_stations,segment_first_station
+FINCH WEST STATION (AP,Finch West,station,exact
+YORKDALE TO WILSON,Yorkdale,between_stations,segment_first_station
+QUEEN TO MUSEUM STATIO,Queen,between_stations,segment_first_station
+COLLEGE STATION LEAVIN,College,station,exact
+KIPLING PLATFORM # 1,Kipling,station,exact
+COXWELL STATION APPROA,Coxwell,station,exact
+RUSSELL SUBSTATION,,unknown,unmatched
+VMC STATION (ENTERING),Vaughan Metropolitan Centre,station,exact
+EGLINTON STATION - FIN,Eglinton,station,exact
+WILSON STATION (LEAVIN,Wilson,station,exact
+LINE 1: YONGE-UNIVERIS,,line_wide,line_keyword
+KING STATION 1,King,station,exact
+GREENWOOD WOOD,,unknown,unmatched
+BLOOR STATION ENTERING,Bloor-Yonge,station,exact
+BAY STATION (CUMBERLAN,Bay,station,exact
+FINCH STATION PL 1,Finch,station,exact
+KIPLING STATION PL 2,Kipling,station,exact
+UNION STATION- UNIVERS,Union,station,exact
+TOROTOTO TRANSIT COMMI,,unknown,unmatched
+TMU STATION- WEST SIDE,TMU,station,exact
+KIPLING TO ISLINTON ST,Kipling,between_stations,segment_first_station
+BLOOR STATION TO ROSED,Bloor-Yonge,between_stations,segment_first_station
+WILSON,Wilson,station,exact
+YONGE- UNIVERSTIY AND,,unknown,unmatched
+VMC STATION (VMC 1),Vaughan Metropolitan Centre,station,exact
+TMU - QUEEN STATION,,unknown,unmatched
+SUBWAY: LINE 1 (YONGE-,,line_wide,line_keyword
+PATTON BULDING,,unknown,unmatched
+LANDOWNE STATION,,unknown,unmatched
+KIPLING STATION TAIL T,Kipling,station,exact
+FINCH (PLATFORM 2),Finch,station,exact
+KENNEDY PLAT 1,Kennedy,station,exact
+WILSON TO YORKDALE,Wilson,between_stations,segment_first_station
+INTERCHANGE WAY EE,,unknown,unmatched
+RUNNYMEDE STATION - EN,Runnymede,station,exact
+DAVISVILLE TRACK & STR,,unknown,unmatched
+EGLINTON AND BLOOR STA,,unknown,unmatched
+WOODBINE STATION - KEN,Woodbine,station,exact
+ST CLAIR & BLOOR,,unknown,unmatched
+VMC STATION (PLAT #2),Vaughan Metropolitan Centre,station,exact
+BATHURST STATION (ENTE,Bathurst,station,exact
+CHESTER STATION - DEPA,Chester,station,exact
+ISLINGTON STATION - AP,Islington,station,exact
+N/O SHEPPARD TO FINCH,,unknown,unmatched
+EARLY ACCESS CLOSURE F,,unknown,unmatched
+KENNEDY BD CROSSOVER,,unknown,unmatched
+STORM TRAINS LINE 2 BL,,line_wide,line_keyword
+BIRCHMOUNT DIVISION,,facility,facility_keyword
+QUEEN STATION - W/S,Queen,station,exact
+LAWRENCE STATION (ENTE,Lawrence,station,exact
+UNION TOWARD ST ANDREW,,unknown,unmatched
+BETWEEN MAIN STREET AN,,unknown,unmatched
+1 ST CLAIR AVENUE EAST,,unknown,unmatched
+YORKDALE STATION TO ST,Yorkdale,between_stations,segment_first_station
+WELLESLEY TO KING STAT,Wellesley,between_stations,segment_first_station
+BLOOR STATION (AUTOMAT,Bloor-Yonge,station,exact
+563 SHERBOURNE (SHERBO,,unknown,unmatched
+WARDEN STATION - LEAVI,Warden,station,exact
+UNION STATION- TO UNIV,Union,between_stations,segment_first_station
+COLLEGE TO SHEPPARD,College,between_stations,segment_first_station
+UNION STATION (TO FINC,Union,between_stations,segment_first_station
+BAY,Bay,station,exact
+SHEPPARD-YONGE RAMPS,,unknown,unmatched
+UNION STATION(UNIVERSI,Union,station,exact
+WOODBINE STATION TO BR,Woodbine,between_stations,segment_first_station
+ST ANDREW - SPADINA ST,,unknown,unmatched
+YONGE- UNIVERSITY LINE,,line_wide,line_keyword
+FINCH STATION-LEAVING,Finch,station,exact
+UNION - TO KING,Union,between_stations,segment_first_station
+KENNEDY PLATFORM #2,Kennedy,station,exact
+JANE STATION (LEAVING),Jane,station,exact
+DONLANDS TO GREENWOOD,Donlands,between_stations,segment_first_station
+LESLIE STATION ( APPRO,Leslie,station,exact
+PIONNER VILLAGE TO YOR,,unknown,unmatched
+LINE 1 - EARLY ACCESS,,line_wide,line_keyword
+KIPLING STATION (PLAT.,Kipling,station,exact
+SHEPPARD LINE 4 LINE M,,line_wide,line_keyword
+WILSON STATION PLATFOR,Wilson,station,exact
+YONGE BD STATION - LEA,Bloor-Yonge,station,exact
+SYSTEM WIDE - PRESTO V,,line_wide,line_keyword
+MOUNT DENNIS DIVISION,,facility,facility_keyword
+FINCH PLATFORM ONE,Finch,station,exact
+GREENWOOD CARHOUSE - T,,facility,facility_keyword
+FINCH TAIL #2,,unknown,unmatched
+JANE STATION TO KIPLIN,Jane,between_stations,segment_first_station
+WOODBINE AND WARDEN,,unknown,unmatched
+KIPLING STATION PLAT 2,Kipling,station,exact
+BROADVIEW  TO GREENWOO,Broadview,between_stations,segment_first_station
+MAIN STREET TO WOODBIN,Main Street,between_stations,segment_first_station
+CHRISTIE STATION - LEA,Christie,station,exact
+KEELE TO ST GEORGE STA,Keele,between_stations,segment_first_station
+KENNEDY STATION - VICT,Kennedy,station,exact
+BAY STATION (LOST AND,Bay,station,exact
+DON MILLS STATION - AP,Don Mills,station,exact
+ST. GEORGE,St George,station,exact
+GREENWOOD STATION ( EN,Greenwood,station,exact
+YUS & BD,,unknown,unmatched
+SINGLE DAY CLOSURE - B,,unknown,unmatched
+RUSSEL HILL EMERGENCY,,unknown,unmatched
+LINE 1 - YONGE UNIVESR,,line_wide,line_keyword
+FINCH PLATFROM 2,,unknown,unmatched
+KIPLING STATION(LEAVIN,Kipling,station,exact
+ISLINGTON STATION ( LE,Islington,station,exact
+BLOOR / DANFORTH - LIN,,line_wide,line_keyword
+YUS-BD,,unknown,unmatched
+HIGH PARK TO LANSDOWNE,High Park,between_stations,segment_first_station
+LINE 1 AND 2 - YONGE U,,line_wide,line_keyword
+KIPLING - PLATFORM 2,Kipling,station,exact
+DONLANDS STATION (LEAV,Donlands,station,exact
+FINCH TAIL #1,,unknown,unmatched
+CASTLE FRANK STATION-,Castle Frank,station,exact
+GREENWOOD STATION (ENT,Greenwood,station,exact
+WARDEN STATION -APPROA,Warden,station,exact
+FINCH WEST STATION(APP,Finch West,station,exact
+ST. GEORGE STATION TO,St George,between_stations,segment_first_station
+LANSDOWNE & OSSIGNTON,,unknown,unmatched
+FINCH STATION (FINCH T,Finch,station,exact
+YONGE UNIVERSTIY SPADI,,unknown,unmatched
+GREENWOOD YARD TRACK B,,facility,facility_keyword
+SPADINA YUS STATION TO,Spadina,between_stations,segment_first_station
+BLOOR - DANFOTH JANE S,,unknown,unmatched
+LEAVING KIPLING STATIO,,unknown,unmatched
+BLOOR-DANFORTH JANE ST,,line_wide,line_keyword
+DAVISVILLE STATION LEA,Davisville,station,exact
+POWER CONTROL - GUNN B,,unknown,unmatched
+LAWRENCE STATION(LEAVI,Lawrence,station,exact
+WEST OF OLD MILL STATI,,unknown,unmatched
+"LINE 1, 2, AND 4",,line_wide,line_keyword
+KENNEDY BD STATION - B,Kennedy,station,exact_no_line_tag
+DAVISVILLE STATION (IN,Davisville,station,exact
+DAVISVILLE STATION ( B,Davisville,station,exact
+S/O HWY 407 TO PIONEER,,unknown,unmatched
+VARIOUS STATION(S),,line_wide,line_keyword
+FINCH STATION (PUBLIC,Finch,station,exact
+ST ANDREW STATION - UN,St Andrew,station,exact
+KENNEDY BD STATION-PLA,Kennedy,station,exact_no_line_tag
+FINCH STATION (PL1),Finch,station,exact
+DAVISVILLE STATION(APP,Davisville,station,exact
+LINE 1 - YONGE UNVERSI,,line_wide,line_keyword
+DUPONT,Dupont,station,exact
+OLD MILL STATION - APP,Old Mill,station,exact
+LINE 1 YUS AND LINE 2,,line_wide,line_keyword
+KEELE STATION ( LEAVIN,Keele,station,exact
+FINCH WEST STATION TO,Finch West,between_stations,segment_first_station
+VMC STATION [PLATFORM,Vaughan Metropolitan Centre,station,exact
+LINE 1 - YONGE UNIVERI,,line_wide,line_keyword
+BLOOR/DANFORTH - LINE,,line_wide,line_keyword
+ISLINGTON STATION( LEA,Islington,station,exact
+FINCH WEST STATION - Y,Finch West,station,exact
+FINCH STATION(PLATFORM,Finch,station,exact
+YORK UNIVERSITY TO FIN,York University,between_stations,segment_first_station
+KENNEDY TO WARDEN,Kennedy,between_stations,segment_first_station
+HIGHWAY 407 TO PIONEER,Highway 407,between_stations,segment_first_station
+LAWRENCE WEST TO SHEPP,Lawrence West,between_stations,segment_first_station
+YONGE UNIVERSITY/BD LI,,line_wide,line_keyword
+EGLINTON STATION - ST,Eglinton,station,exact
+ENTERING VICTORIA PARK,,unknown,unmatched
+KIPLING BD STATION - P,Kipling,station,exact_no_line_tag
+YORKDALE S/O TO S/O CL,,unknown,unmatched
+CHRISTIE STATION TO HI,Christie,between_stations,segment_first_station
+VMC STATION -  PLATFOR,Vaughan Metropolitan Centre,station,exact
+KENNEDY STATION - BUS,Kennedy,station,exact
+W/END OSSINGTON TO W/O,,unknown,unmatched
+SUBWAY CLOSURE: OSSING,,line_wide,line_keyword
+SHEPPARD STATION ( LIN,Sheppard-Yonge,station,exact
+YONGE BD - SPADINA,,unknown,unmatched
+FINCH,Finch,station,exact
+"YONGE UNIVERSITY, LINE",,line_wide,line_keyword
+ROSEDALE STATION - BUS,Rosedale,station,exact
+FINCH STATION #2,Finch,station,exact
+KEELE STATION TO OSSIN,Keele,between_stations,segment_first_station
+RUSSELL HILL EE,,unknown,unmatched
+OLD MILL STATION - LEA,Old Mill,station,exact
+THE POND EMERGENCY EXI,,unknown,unmatched
+85 SPADINA ROAD,,unknown,unmatched
+UNION - TO ST ANDREW,Union,between_stations,segment_first_station
+SUBWAY CLOSURE,,line_wide,line_keyword
+FINCH STATION-PLAT 1,Finch,station,exact
+MILL STREET EE,,unknown,unmatched
+LINE2 - BLOOR-DANFORTH,,line_wide,line_keyword
+GLENCAIRN (LEAVING),Glencairn,station,exact
+LESLIE TO DON MILLS ST,Leslie,between_stations,segment_first_station
+TRANSIT CONTROL COMMIS,,facility,facility_keyword
+ST CLAIR STATION (APPO,St Clair,station,exact
+APPROACHING ST CLAIR W,,unknown,unmatched
+ST CLAIR STATION - FIN,St Clair,station,exact
+KING,King,station,exact
+HIGH PARK AND KEELE ST,,unknown,unmatched
+DUNDAS WEST STATION(AP,Dundas West,station,exact
+YONGE UNIVERVISTY SUBW,,unknown,unmatched
+VMC STATION (PLAT 2),Vaughan Metropolitan Centre,station,exact
+BATHURST STN,Bathurst,station,exact
+OSSINGTON STATION - EN,Ossington,station,exact
+UNION STATION (YONGE),Union,station,exact
+LINE 2- BD SUBWAY LINE,,line_wide,line_keyword
+GREENWOOD YARD -  43 T,,facility,facility_keyword
+UNION STATION ( YONGE,Union,station,exact
+KENNEDY BD STATION  PL,Kennedy,station,exact_no_line_tag
+DAVISVILLE SYO BUILD U,,unknown,unmatched
+UNION AND MOUNT DENNIS,,unknown,unmatched
+UNION STATION UNIVERSI,Union,station,exact
+FINCH PLATFORM 1,Finch,station,exact
+KIPLING STATION  - LEA,Kipling,station,exact
+JANE STATION AND HIGHW,Jane,station,exact
+UNION STATION TO KENNE,Union,between_stations,segment_first_station
+GO PROTOCOL- UNION - K,,unknown,unmatched
+EGLINTON - DAVISVILLE,,unknown,unmatched
+BLOOR/DANFORTH OPEN CU,,line_wide,line_keyword
+YONGE UNIVERSITY - SPA,,line_wide,line_keyword
+HWY 407 TO UNION STATI,,unknown,unmatched
+BAY STATION LOWER,Bay,station,exact
+UNION STATION ( TO ST,Union,between_stations,segment_first_station
+JANE TO OSSIGNTON STAT,Jane,between_stations,segment_first_station
+SUBWAY OPS BLDG - PAIN,,line_wide,line_keyword
+BROADVIEW,Broadview,station,exact
+FINCH TAIL TRACK,,facility,facility_keyword
+SHEPPARD STATION TO NO,Sheppard-Yonge,between_stations,segment_first_station
+BLOOR- DANFORTH LINE 2,,line_wide,line_keyword
+ST CLAIR TO COLLGE,St Clair,between_stations,segment_first_station
+LINE 2 - ST. GEORGE TO,,line_wide,line_keyword
+YONGE - UNIVERSITY- SP,,line_wide,line_keyword
+DAVISVILLE ATC FIRE AL,,unknown,unmatched
+EARLY CLOSURE LINE 1 Y,,line_wide,line_keyword
+LINE 2 BLOOD - DANFORT,,line_wide,line_keyword
+BETWEEN SHERBOURNE AND,,unknown,unmatched
+COLLEGE TO ST. CLAIR S,College,between_stations,segment_first_station
+BD LINE: OSSINGTON TO,,line_wide,line_keyword
+KIPLING STATION - ENTE,Kipling,station,exact
+SPADINA (EAST TO SOUTH,,unknown,unmatched
+LINE 1 - YONGE- UNIVER,,line_wide,line_keyword
+UNION STATION TO VMC,Union,between_stations,segment_first_station
+LANSDOWNE STATION (LEA,Lansdowne,station,exact
+HILLCREST HONI LOT,,unknown,unmatched
+DAVISVILLE STATION-HOL,Davisville,station,exact
+OLD MILL PORTAL TOWARD,,facility,facility_keyword
+OSSINGTON TO JANE,Ossington,between_stations,segment_first_station
+UNION STATION (YONGE P,Union,station,exact
+ROSEDALE-WELLESLEY STA,,unknown,unmatched
+TRACK ACTIVIVITY LOG,,unknown,unmatched
+WILSO STATION,,unknown,unmatched
+MUSEUM TO FINCH STATIO,Museum,between_stations,segment_first_station
+FINCH STATION - 5697 Y,Finch,station,exact
+BLOOR STATION TO EGLIN,Bloor-Yonge,between_stations,segment_first_station
+FINCH TO QUEEN STATION,Finch,between_stations,segment_first_station
+N/O YORK MILLS TO DAVI,,unknown,unmatched
+OSSINGTON STAITON,,unknown,unmatched
+WILSON COMPEX TRAINING,,unknown,unmatched
+S/O SHEPPARD TO DAVISV,,unknown,unmatched
+COLLEGE STATION TOWARD,College,station,exact
+INGLIS BUILDING - 3RD,,facility,facility_keyword
+QUEEN STATION - WEST S,Queen,station,exact
+GREENWOOD - TRACK TRAI,,unknown,unmatched
+ST CALIR STATION,,unknown,unmatched
+SHEPPARD/YONGE STATION,Sheppard-Yonge,station,exact
+SHERBOURNE AND BLOOR,,unknown,unmatched
+LANSDOWN STATION,,unknown,unmatched
+ATC AREA,,unknown,unmatched
+LAWRENCE AND YONGE,,unknown,unmatched
+LINE 2 OPEN CUT AREAS,,line_wide,line_keyword
+YONGE - SHEPPARD (LEAV,,unknown,unmatched
+BLOOR INTERLOCKING,,unknown,unmatched
+COXWELL TO KENNEDY STA,Coxwell,between_stations,segment_first_station
+BLOOR STATION SOUTH,Bloor-Yonge,station,exact
+DON MILLS,Don Mills,station,exact
+BAY STATION BELAIR EXI,Bay,station,exact
+SHEPPARD HUB,,unknown,unmatched
+KEELE STATION TO KIPLI,Keele,between_stations,segment_first_station
+WILSON YARD NORTH HOST,,facility,facility_keyword
+SUBWAY CLOSURE - JANE,,line_wide,line_keyword
+KIPLING - KENNEDY,,unknown,unmatched
+ST GEORGE  STATION TO,St George,between_stations,segment_first_station
+SPADINA YUS STATION- K,Spadina,station,exact_no_line_tag
+BLOOR TO ST ANDREW STA,Bloor-Yonge,between_stations,segment_first_station
+WILSON YARD PLANT BUIL,,facility,facility_keyword
+RAMPS BAY LOWER,,unknown,unmatched
+VAUGHAN MC STATIO,Vaughan Metropolitan Centre,station,exact
+YUS/BD,,unknown,unmatched
+FINCH STATION TO ST GE,Finch,between_stations,segment_first_station
+YORK MILLS STATION [,York Mills,station,exact
+ST CLAIR,St Clair,station,exact
+SUBWAY OPERATIONS BLDG,,line_wide,line_keyword
+LEAVING DON MILLS,,unknown,unmatched
+OLD MILL STATION (LEAV,Old Mill,station,exact
+WILSON DIVISION TRAILE,,facility,facility_keyword
+DON MILLS STAITON,,unknown,unmatched
+QUEEN TO KING STATIONS,Queen,between_stations,segment_first_station
+ST GEORGE TO BLOOR STA,St George,between_stations,segment_first_station
+KING AND BATHURST,,unknown,unmatched
+DAVISVILLE YARD - T&S,,facility,facility_keyword
+DAVISVILLE YARD (APPRO,,facility,facility_keyword
+FICNH STATION,,unknown,unmatched
+SHEPPARD - EGLINTON ST,,unknown,unmatched
+ST CLAIR WEST TO VMC S,St Clair West,between_stations,segment_first_station
+LEAVING SHEPPARD-YONGE,,unknown,unmatched
+YORK MILLS TO LAWRENCE,York Mills,between_stations,segment_first_station
+YORK MILLS CENTRE,,unknown,unmatched
+MCCOWAN YARD - 3 TRACK,,facility,facility_keyword
+YONGE / UNIVERSITY - B,,line_wide,line_keyword
+ELLIS BRIDGE,,unknown,unmatched
+KENNEDY SRT TO MCCOWA,Kennedy,between_stations,segment_first_station
+GREENWOOD PORTAL (EXIT,,facility,facility_keyword
+BLOOR TO COLLEGE,Bloor-Yonge,between_stations,segment_first_station
+YONGE AUTO ENTRANCE,,unknown,unmatched
+SHEPPARD-YONGE TAIL,,unknown,unmatched
+WILSON YARD (SOUTH TAI,,facility,facility_keyword
+ALLEN RD (N OF EGLINTO,,unknown,unmatched
+ZONE 1,,unknown,unmatched
+"UNION, MAIN, KENNEDY S",,unknown,unmatched
+YONGE UNVERSITY SUBWAY,,line_wide,line_keyword
+YONGE-UNIVERSITY / BLO,,line_wide,line_keyword
+KIPLING - ISLIINGTON S,,unknown,unmatched
+MUSEUM STATION TO OSGO,Museum,between_stations,segment_first_station
+DUNDA WEST STATION,,unknown,unmatched
+BLOOR TO UNION,Bloor-Yonge,between_stations,segment_first_station
+ST.CLAIR WEST TO ST.A,St Clair West,between_stations,segment_first_station
+BAYVIEW TO SHEPAPRD/YO,Bayview,between_stations,segment_first_station
+VMC STATION TO SHEPPAR,Vaughan Metropolitan Centre,between_stations,segment_first_station
+"UNION, EXHIBITION, MIM",,unknown,unmatched
+N/O QUEEN TO MARKDALE,,unknown,unmatched
+ST. CLAIR WEST TO KING,St Clair West,between_stations,segment_first_station
+DAVISVILLE YARD - TUNN,,facility,facility_keyword
+JANE STATION TO OLD MI,Jane,between_stations,segment_first_station
+UNION TO MAIN STREET,Union,between_stations,segment_first_station
+UNION STATION (KING),Union,station,exact
+SCARBORUOGH RAPID TRAN,,line_wide,line_keyword
+KING TO EGLINTON STATO,King,between_stations,segment_first_station
+SCARBORUGH RAPID TRANS,,line_wide,line_keyword
+MAIN STREET AND UNION,,unknown,unmatched
+FINCH WEST TO WILSON,Finch West,between_stations,segment_first_station
+SPADINA TO KING STATIO,Spadina,between_stations,segment_first_station
+STC TO MCCOWAN STATION,,unknown,unmatched
+CHESTER TO YONGE STATI,Chester,between_stations,segment_first_station
+ST GEORGE TO SHEPPARD,St George,between_stations,segment_first_station
+LAWRENCE WEST CENTRE,,unknown,unmatched
+YONGE TO COXWELL STATI,Bloor-Yonge,between_stations,segment_first_station
+EGLINTON STATION - MIG,Eglinton,station,exact
+ISLINGTON TO PRINCE ED,Islington,between_stations,segment_first_station
+OLD MILL TO ROYAL YORK,Old Mill,between_stations,segment_first_station
+CHESTER TO WARDEN,Chester,between_stations,segment_first_station
+ST ANDREW TO BLOOR ST,St Andrew,between_stations,segment_first_station
+LAWRENCE EAST - KENNE,,unknown,unmatched
+YONGE BD STATION BOOTH,Bloor-Yonge,station,exact
+YONGE-UNIVERSITY AND,,line_wide,line_keyword
+EGLINTON STATION TO VM,Eglinton,between_stations,segment_first_station
+MCCOWAN CAR HOUSE,,facility,facility_keyword
+WILSON DIVISION - 2ND,,facility,facility_keyword
+YUS AND BD SUBWAY,,line_wide,line_keyword
+BAYVIEW TO BESSARION,Bayview,between_stations,segment_first_station
+WILSON TO ST CLAIR STA,Wilson,between_stations,segment_first_station
+YORK MILLS (APPROACHIN,,unknown,unmatched
+WILSON SUB STATION,,unknown,unmatched
+EGLINTON PSUDO STATION,,unknown,unmatched
+N/B TOWARDS FINCH,,unknown,unmatched
+VMC TO LAWRENCE,Vaughan Metropolitan Centre,between_stations,segment_first_station
+WILSON STATION- HOSTLE,Wilson,station,exact
+DUFFERIN AND BLOOR,,unknown,unmatched
+YONGE STATION TO GREEN,Bloor-Yonge,between_stations,segment_first_station
+MIGRATION POINT EGLINT,,facility,facility_keyword
+LAWRECNE WEST TO FINCH,,unknown,unmatched
+KENNEDY SRT STATION LA,Kennedy,station,exact_no_line_tag
+ST ANDREW STATON,,unknown,unmatched
+CLOSURE FINCH TO ST CL,,unknown,unmatched
+WILSON - ST CLAIR WEST,,unknown,unmatched
+DUNDAS WEST TO KEELE S,Dundas West,between_stations,segment_first_station
+MAIN STREET STATION (E,Main Street,station,exact
+LINE 1 BLOOR TO QUEEN,,line_wide,line_keyword
+WILSON TRACK & STRUCTU,,unknown,unmatched
+QUEEN'S QUAY ELEVATOR,,unknown,unmatched
+ALL OPEN CUTS,,unknown,unmatched
+GREENWOOD COMPLEX - TR,,facility,facility_keyword
+YONGE / UNIVERSITY / S,,line_wide,line_keyword
+DON MLLS STATION,,unknown,unmatched
+KENNEDY SRT STATION -,Kennedy,station,exact_no_line_tag
+SUMMERHILL TO BLOOR,Summerhill,between_stations,segment_first_station
+CHRISTIE - ST GEORGE S,,unknown,unmatched
+LINE 3 - KENNEDY TO MC,,line_wide,line_keyword
+SCARBOROUGH RAPID LINE,,line_wide,line_keyword
+CASTLE FRANK - BROADVI,,unknown,unmatched
+SUMMER HILL STATION,,unknown,unmatched
+LOWER BAY,,unknown,unmatched
+GREENWOOD WYE DEPARTIN,,facility,facility_keyword
+KENNEDY SRT AND LAWREN,,line_wide,line_keyword
+EGLINTON TO FINCH STAT,Eglinton,between_stations,segment_first_station
+WILSON HOLSER,,unknown,unmatched
+OSGOODE STATION POCKET,,facility,facility_keyword
+DANFORTH,,unknown,unmatched
+UNION STATION - KING S,Union,station,exact
+DAVISVILLE BUID-UP,,unknown,unmatched
+BLOOR/YONGE,Bloor-Yonge,station,exact
+QUEEN'S PARK TO ST CLA,Queen's Park,between_stations,segment_first_station
+BD LINE CHANGEOVERS,,line_wide,line_keyword
+S/O EGLINTON TO ST CLA,,unknown,unmatched
+ST ANDREW STATION TO O,St Andrew,between_stations,segment_first_station
+MIDLAND APPROACHING,,unknown,unmatched
+DOWNSVIEW SUB STATION,,unknown,unmatched
+JANE AND DUFFERIN,,unknown,unmatched
+OSSINGTON STATION(APPR,Ossington,station,exact
+KENNEDY SRT STATION (D,Kennedy,station,exact_no_line_tag
+KENNEDY TO LAWREBCE EA,Kennedy,between_stations,segment_first_station
+YORKDALE TO FINCH STAT,Yorkdale,between_stations,segment_first_station
+KIPLING TO COXWELL,Kipling,between_stations,segment_first_station
+YONGE UNIVERSITY LINE/,,line_wide,line_keyword
+UNION - UNIVERSITY,,unknown,unmatched
+FINCH - NORTH YORK CEN,,unknown,unmatched
+YONGE UNIVERISTY SUBWA,,unknown,unmatched
+ALLEN ROAD AND EGLINTO,,unknown,unmatched
+BLOOR TO DAVISVILLE ST,Bloor-Yonge,between_stations,segment_first_station
+MC BRIEN,,unknown,unmatched
+HIGH PARK - KEELE,,unknown,unmatched
+SAFE APP,,unknown,unmatched
+SPADINA AND DUNDAS,,unknown,unmatched
+YORK UNIVERISTY STATIO,,unknown,unmatched
+UNION (TO FINCH),Union,station,exact
+HIGH PARK,High Park,station,exact
+WILSON STATION TO VMC,Wilson,between_stations,segment_first_station
+ST ANDREW TO BLOOR STA,St Andrew,between_stations,segment_first_station
+VAUGHAN MC TO FINCH WE,Vaughan Metropolitan Centre,between_stations,segment_first_station
+UNION TO WILSON,Union,between_stations,segment_first_station
+YONGE UNIVRESITY/BLOOR,,unknown,unmatched
+BLOOR STATION-DUNDAS S,Bloor-Yonge,station,exact
+FINCH STATION TO DUPON,Finch,between_stations,segment_first_station
+WOODBINE - KENNEDY,,unknown,unmatched
+SCARBOROUGH RT,,unknown,unmatched
+DAVISVILLE TO ROSEDALE,Davisville,between_stations,segment_first_station
+SHEPPARD - YONGE (LINE,,line_wide,line_keyword
+SRT YARD,,facility,facility_keyword
+MUSEUM STATION TO FINC,Museum,between_stations,segment_first_station
+UNION TO BLOOR STATION,Union,between_stations,segment_first_station
+UNION STATION-KING,Union,station,exact
+ST GEORGE TO QUEENS PA,St George,between_stations,segment_first_station
+SCARBOROUGH SRT,,line_wide,line_keyword
+ST CLAIR STAITON,,unknown,unmatched
+CLOSURE- VICTORIA PARK,,unknown,unmatched
+BIRCHMOUNT EE,,unknown,unmatched
+DUPONT MIGRATION POINT,,facility,facility_keyword
+WILSON PLANT T&S,,unknown,unmatched
+UNION TO ST. ANDREW ST,Union,between_stations,segment_first_station
+N/O DAVISVILLE STATION,,unknown,unmatched
+SLOW ZONE LAWRENCE EAS,,unknown,unmatched
+EGLINTON STATION TO ST,Eglinton,between_stations,segment_first_station
+BATHURST TO CASTLE FRA,Bathurst,between_stations,segment_first_station
+KIPLING TAIL TRACK 2,,facility,facility_keyword
+SHEPPARD WEST EE (3940,,unknown,unmatched
+WILSON YARD TRACK 3,,facility,facility_keyword
+LEAVING PAPE,,unknown,unmatched
+MCCOWAN PARKING LOT,,unknown,unmatched
+FINCH TOWER,,unknown,unmatched
+SYSTEM - WIDE IN THE O,,line_wide,line_keyword
+KING TO OSGOODE STATIO,King,between_stations,segment_first_station
+GREENWOOD TRACK&STRUCT,,unknown,unmatched
+ISLINTON STATION,,unknown,unmatched
+PLATFORM 2 FINCH,,unknown,unmatched
+LAKESHORE AND YORK,,unknown,unmatched
+YONGE- UNIVERSITY SPAD,,line_wide,line_keyword
+FINCH STATION TO ST. C,Finch,between_stations,segment_first_station
+SHEPPARD STATION - EGL,Sheppard-Yonge,station,exact
+LINE 2 - BD,,line_wide,line_keyword
+ISLINGTON TO KIPLING-,Islington,between_stations,segment_first_station
+WEEKEND CLOSURE- ST AN,,unknown,unmatched
+WEEKEND CLOSURE- ST GE,,unknown,unmatched
+KENNEDY TO WARDEN STAT,Kennedy,between_stations,segment_first_station
+GO PROTOCOL - BARRIE L,,unknown,unmatched
+BLOOR YU / YONGE BD ST,,unknown,unmatched
+ROXBOROUGH AND YONGE,,unknown,unmatched
+SUBWAY CLOSURE: WEEKEN,,line_wide,line_keyword
+WELLBECK EMERGENCY,,unknown,unmatched
+SHEPPARD YONGE,Sheppard-Yonge,station,exact
+ST GEORGE SIGNALS OFFI,,unknown,unmatched
+HIGHWAY 407 STATION TO,Highway 407,between_stations,segment_first_station
+FINCH WEST CENTER TRAC,,unknown,unmatched
+LINE 1 SUBWAY CLOSURE,,line_wide,line_keyword
+ST GEORGE TO PAPE,St George,between_stations,segment_first_station
+EARLY CLOSURE KING TO,,unknown,unmatched
+SUBWAY CLOSURE: WARDEN,,line_wide,line_keyword
+SUBWAY CLOSURE BLOOR-D,,line_wide,line_keyword
+UNION STATION--ST ANDR,Union,station,exact
+KING TO SPADINA,King,between_stations,segment_first_station
+LEONA EE,,unknown,unmatched
+LAWRENCE TO EGLINTON S,Lawrence,between_stations,segment_first_station
+KING STATION TO ST. CL,King,between_stations,segment_first_station
+KENNEDY - MCCOWAN,,unknown,unmatched
+CHANGE OVERS LINE TWO,,line_wide,line_keyword
+UNION STATION (TO ST.A,Union,between_stations,segment_first_station
+YORK MILLS AND EGLINTO,,unknown,unmatched
+YORK MILLS STATION TO,York Mills,between_stations,segment_first_station
+LESLIE STATION(APPROAC,Leslie,station,exact
+COLLEGE AND OSGOODE ST,,unknown,unmatched
+OSGOODE TO COLLEGE STA,Osgoode,between_stations,segment_first_station
+OSSINGTON TO CHESTER,Ossington,between_stations,segment_first_station
+OSSINGTON AND LANSDOWN,,unknown,unmatched
+ST GEORGE BD/YU STATIO,St George,station,exact_no_line_tag
+EGLINTON TO COLLEGE,Eglinton,between_stations,segment_first_station
+YARD SWITCH - BD CHECK,,facility,facility_keyword
+VAUGHAN MC STATION TO,Vaughan Metropolitan Centre,between_stations,segment_first_station
+ST GEORGE AND WOODBINE,,unknown,unmatched
+EGLINTON TO UNION STA,Eglinton,between_stations,segment_first_station
+YONGE STATION TO CHEST,Bloor-Yonge,between_stations,segment_first_station
+FINCH WEST TO VMC STAT,Finch West,between_stations,segment_first_station
+ROYAL YORK STATION(APP,Royal York,station,exact
+EARLY SUBWAY CLOSURE:,,line_wide,line_keyword
+WEEKEND CLOSURE - WOOD,,unknown,unmatched
+ISLINGTON TO KIPLING,Islington,between_stations,segment_first_station
+SOUTH OF LAWRENCE SRT,,line_wide,line_keyword
+EGLINTON TO SHEPPARD-Y,Eglinton,between_stations,segment_first_station
+DUPONT STATION TO EGLI,Dupont,between_stations,segment_first_station
+GREENWOOD STATION CARH,Greenwood,station,exact
+QUEENS QUAY (UNION),,unknown,unmatched
+RUSSEL HILL EE - INTRU,,unknown,unmatched
+KING TO S/O ST ANDREW,King,between_stations,segment_first_station
+HILLCREST GATE,,unknown,unmatched
+OLD MILL STATION TO JA,Old Mill,between_stations,segment_first_station
+VARIOUS LOCATION,,line_wide,line_keyword
+LESLIE STATION (ENTERI,Leslie,station,exact
+GREENWOOD TRACK & STRU,,unknown,unmatched
+WEEKEND CLOSURE SHEPPA,,unknown,unmatched
+ST. CLAIR AND SHEPPARD,,unknown,unmatched
+BLOOR STATION - YONGE,Bloor-Yonge,station,exact
+GREENWOOD SHOPS TRACK,,facility,facility_keyword
+UNION STATION BROOKFIE,Union,station,exact
+1900 YONGE ST- MCBRIEN,,unknown,unmatched
+COLLEGE TO ST.CLAIR ST,College,between_stations,segment_first_station
+YONGE BD STATION (ON R,Bloor-Yonge,station,exact
+SHEPPARD TO YORK MILLS,Sheppard-Yonge,between_stations,segment_first_station
+COLLEGE TO ST CLAIR,College,between_stations,segment_first_station
+MCDONALD CARTIER EMERG,,unknown,unmatched
+LINE 1: YONGE-UNIVERSI,,line_wide,line_keyword
+EGLINTON STN,Eglinton,station,exact
+2233 SHEPPARD WEST,,unknown,unmatched
+SHEPPARD-YONGE AND ST,,unknown,unmatched
+UNION STATION TO ST A,Union,between_stations,segment_first_station
+VMC TO SHEPPARD WEST,Vaughan Metropolitan Centre,between_stations,segment_first_station
+DAVISVILLE OFFICES,,unknown,unmatched
+LINE 1 - YONGE-UNIVER,,line_wide,line_keyword
+SUBWAY LINE 1 YONGE -,,line_wide,line_keyword
+MAIN STREET STAITON,,unknown,unmatched
+KENNDY STATION,,unknown,unmatched
+E/O WARDEN TO W/O VICT,,unknown,unmatched
+FINCH TO UNION,Finch,between_stations,segment_first_station
+ST GEORGE - LAWRENCE W,,unknown,unmatched
+FINCH STN 39 BUS PLATF,Finch,station,exact
+BETWEEN WARDEN STATION,,unknown,unmatched
+FINCH TO WILSON,Finch,between_stations,segment_first_station
+LINE 1 - YONGE-UNIVERI,,line_wide,line_keyword
+YOUNGE-UNIVERSITY-SPAD,,unknown,unmatched
+GREENWOOD WYE (ENTERI,,facility,facility_keyword
+DUPONT TO OSGOODE,Dupont,between_stations,segment_first_station
+QUEENS QUAY ELEAVATOR,,unknown,unmatched
+EGLINTON - SCARBOROUGH,,unknown,unmatched
+BROADVIEW TO SCARBOROU,Broadview,between_stations,segment_first_station
+BLOOR / DANFORTH LINE,,line_wide,line_keyword
+OSSINGTON AND DUFFERIN,,unknown,unmatched
+LAWRENCE WEST CENTER T,,unknown,unmatched
+COXWELL TO GREENWOOD Y,Coxwell,between_stations,segment_first_station
+COXWELL TO KENNEDY,Coxwell,between_stations,segment_first_station
+ISLINGTON AND JANE,,unknown,unmatched
+SUBWAY CLOSURE: WOODBI,,line_wide,line_keyword
+ISLINGTON TO OLD MILL,Islington,between_stations,segment_first_station
+ST CLAIR WEST TO EGLIN,St Clair West,between_stations,segment_first_station
+DUFFERIN STATON,,unknown,unmatched
+ROYAL YORK AND ISLINGT,,unknown,unmatched
+DONLANDS TO GREENWOD Y,Donlands,between_stations,segment_first_station
+LEAVING YONGE/SHEPPARD,,unknown,unmatched
+ISLINGTON TO KEELE,Islington,between_stations,segment_first_station
+ALL STATIONS,,line_wide,line_keyword
+SPADINA TO WILSON STAT,Spadina,between_stations,segment_first_station
+SHEBOURNE STATION,,unknown,unmatched
+KING TO ST CLAIR W,King,between_stations,segment_first_station
+GREENWOOD TRACK/STRUCT,,unknown,unmatched
+GREENWOOD TO DONLANDS,Greenwood,between_stations,segment_first_station
+391 ALLIANCE,,unknown,unmatched
+KING STATION TO UNION,King,between_stations,segment_first_station
+FENMAR AND WESTON,,unknown,unmatched
+DUPLEX AVENUE,,unknown,unmatched
+YUS/BD/SRT,,line_wide,line_keyword
+CHESTER TO CASTLEFRANK,Chester,between_stations,segment_first_station
+BLOOR TO YORK MILLS,Bloor-Yonge,between_stations,segment_first_station
+BLOOR TO DAVISVILLE,Bloor-Yonge,between_stations,segment_first_station
+DAVENPORT BUILDING,,facility,facility_keyword
+CLANTON PARK EMERGENCY,,unknown,unmatched
+MOORE GATE,,unknown,unmatched
+UNION STATION (DOWNSVI,Union,station,exact
+DUNDAS STATION E/S 1,TMU,station,exact
+KENNEDY STATION (PALTF,Kennedy,station,exact
+HIGH PARK STATION (ENT,High Park,station,exact
+WELLESLEY STATION (APP,Wellesley,station,exact
+YONGE UNIVESITY AND BL,,unknown,unmatched
+WILSON TO EGLINTON,Wilson,between_stations,segment_first_station
+LAWRENCE STATION (LEAV,Lawrence,station,exact
+ST ANDREW STATION (LEA,St Andrew,station,exact
+GLENACAIRN STATION (AP,,unknown,unmatched
+BLOOR DANFORTH/YONGE U,,line_wide,line_keyword
+KEELE STATION (CROSSIN,Keele,station,exact
+DUFFERIN TO LANSDOWNE,Dufferin,between_stations,segment_first_station
+OAKVALE SUBSTATION,,unknown,unmatched
+OSSINGTON STATION (EXI,Ossington,station,exact
+KENNEDY PLATFORM 1,Kennedy,station,exact
+DUNDAS STATION (W/S),TMU,station,exact
+MCCOWAN STATION (ENTER,McCowan,station,exact
+ELLESMERE STATION DEPA,Ellesmere,station,exact
+YONGE-UNIVERSITY SUBW,,line_wide,line_keyword
+LEAVING LAWRENCE EAST,,unknown,unmatched
+BROADVIEW TO SHERBOURN,Broadview,between_stations,segment_first_station
+169 DANFORTH AVENUE,,unknown,unmatched
+WARDEN STATION (APPR,Warden,station,exact
+UNION STATION - SALES,Union,station,exact
+SHEPPARD TO BAYVIEW,Sheppard-Yonge,between_stations,segment_first_station
+BLOOR STATON,,unknown,unmatched
+VICTORIA PARK,Victoria Park,station,exact
+MC BRIEN BUILDING,,facility,facility_keyword
+EGLINTON WEST TO ST CL,Cedarvale,between_stations,segment_first_station
+ATC TERRIROTY,,unknown,unmatched
+FINCH TO SHEPPARD WEST,Finch,between_stations,segment_first_station
+LEAVING YONGE-SHEPPARD,,unknown,unmatched
+EGLINTON WEST TO VMC,Cedarvale,between_stations,segment_first_station
+LAWRENCE EAST TO ELLES,Lawrence East,between_stations,segment_first_station
+KING STATION - ST CLAI,King,station,exact
+LAWRENCE  STATION,Lawrence,station,exact
+LINE 2 EARLY ACCESS CL,,line_wide,line_keyword
+WEEKEND CLOSURE: ST GE,,unknown,unmatched
+ST  ANDREW TO UNION,St Andrew,between_stations,segment_first_station
+ISLINGTON TO HIGH PARK,Islington,between_stations,segment_first_station
+YONGE - UNIVERSITY/BLO,,line_wide,line_keyword
+QUEEN STATION WEST SID,Queen,station,exact
+COLLEGE AND WELLESLEY,,unknown,unmatched
+STR. CLAIR WEST STATIO,,unknown,unmatched
+GOLDEN MILE STATION (E,,unknown,unmatched
+AVENUE ECLRT STATION,,unknown,unmatched
+MCDONALD CARTIER EE,,unknown,unmatched
+KIPLING STATION [KIPLI,Kipling,station,exact
+CLANTON PARK,,unknown,unmatched
+KING TO UNION STATIONS,King,between_stations,segment_first_station
+KENENDY STATION,,unknown,unmatched
+SHEPPARD SIGNAL POWER,,unknown,unmatched
+LINE 2 - BLOOR-DANFOTH,,line_wide,line_keyword
+UNION STATION (TO VMC),Union,station,exact
+KIPLING STATION TO HIG,Kipling,between_stations,segment_first_station
+EGLINTON WEST STATION(,Cedarvale,station,exact
+KENNEDY STN TAIL TRACK,,facility,facility_keyword
+N/O FINCH TO S/O NORTH,,unknown,unmatched
+VMC STATION - TAIL 2,Vaughan Metropolitan Centre,station,exact
+DUNDAS APPROACHING,,unknown,unmatched
+LANDSDOWNE STATION,,unknown,unmatched
+ST GEORGE TO SPADINA,St George,between_stations,segment_first_station
+BLOOR STATION (EXITING,Bloor-Yonge,station,exact
+BAY STATION- LOST ARTI,Bay,station,exact
+KIPLING STATION ( TAIL,Kipling,station,exact
+ISLINGTON STATION (CEN,Islington,station,exact
+VARIOUS LOCATIONS LINE,,line_wide,line_keyword
+UNION CENTER TRACK,,unknown,unmatched
+UNION STATION (CENTRE,Union,station,exact
+LAWRENCE WEST TO ST AN,Lawrence West,between_stations,segment_first_station
+DAVISVILLE CARHOUSE 13,,facility,facility_keyword
+ST CLAIR E OF YONGE,,unknown,unmatched
+ST. CLAIR WEST TO ST.,St Clair West,between_stations,segment_first_station
+KENNEDY STATION (APPRO,Kennedy,station,exact
+DUPONT TO ST GEORGE,Dupont,between_stations,segment_first_station
+OSSINGTON ( APPROACHIN,,unknown,unmatched
+GLENCAIRN STATION ( AP,Glencairn,station,exact
+ISLINGTON TO COXWELL S,Islington,between_stations,segment_first_station
+SHEPPARD STATION - APP,Sheppard-Yonge,station,exact
+YORK MILLS TO SHEPPARD,York Mills,between_stations,segment_first_station
+APPRAOCHING KENNEDY BD,,unknown,unmatched
+EGLINTON STATION - PLA,Eglinton,station,exact
+ST GEORGE STATION - OS,St George,station,exact
+LINE1 - YONGE-UNIVERSI,,unknown,unmatched
+DUNCAN WAREHOUSE,,unknown,unmatched
+DUNDAS STATION - ST CL,TMU,station,exact
+LIEN 1 - YONGE-UNIVERS,,unknown,unmatched
+KILPING ( PLATFORM 2),,unknown,unmatched
+ROYAL YORK TO DONLANDS,Royal York,between_stations,segment_first_station
+YONGE AND UNIVERSITY S,,unknown,unmatched
+GUNN BUILDING - ELEVAT,,facility,facility_keyword
+KING STATION (200 FEET,King,station,exact
+KENNEDY BD STATION (KE,Kennedy,station,exact_no_line_tag
+YORK UNIVERISTY TO PIO,,unknown,unmatched
+SHEPPARD  AND YORK MIL,,unknown,unmatched
+KIPLING BD STATION,Kipling,station,exact_no_line_tag
+N/O LAWRENCE WEST STAT,,unknown,unmatched
+STC,,unknown,unmatched
+EGLINTON STATION (CRAS,Eglinton,station,exact
+KING STATION (APOROACH,King,station,exact
+KENNEDY STATION - PASS,Kennedy,station,exact
+WILSON T&S BUILDING,,facility,facility_keyword
+ST. CLAIR TO BLOOR,St Clair,between_stations,segment_first_station
+WILSON STATION(APPROAC,Wilson,station,exact
+JANE TO ST GEORGE STAT,Jane,between_stations,segment_first_station
+ST CLAIR TO ST ANDREW,St Clair,between_stations,segment_first_station
+ISLINGTON STATION TO K,Islington,between_stations,segment_first_station
+WOODBINE TO COXWELL,Woodbine,between_stations,segment_first_station
+VMC PL 1,Vaughan Metropolitan Centre,station,exact
+YONGE UNIVERSITTY - BL,,unknown,unmatched
+HILLCREST GATEHOUSE,,unknown,unmatched
+FINCH STATION - TT,Finch,station,exact
+COLLEGE AND BATHURST,,unknown,unmatched
+EARLY CLOSURE: KIPLING,,unknown,unmatched
+LINE 1 SUBWAY,,line_wide,line_keyword
+DAVISVILLE YARD (29 LA,,facility,facility_keyword
+VMC PLATFORM # 1,Vaughan Metropolitan Centre,station,exact
+LESLIE STATION LEAVING,Leslie,station,exact
+VMC STATION PL2,Vaughan Metropolitan Centre,station,exact
+ISLINGTON STATION - KI,Islington,station,exact
+BLOOR STATION (TOWARDS,Bloor-Yonge,station,exact
+RUNNYMEDE STATION -  A,Runnymede,station,exact
+ST ANDREW TO ST CLAIR,St Andrew,between_stations,segment_first_station
+BAYVIEW STATION - DEPA,Bayview,station,exact
+UNION STATION- KING,Union,station,exact
+ISLINGTON STATION AND,Islington,station,exact
+YOUNG-UNIVERSITY-SPADI,,unknown,unmatched
+JANE TO KEELE STATIONS,Jane,between_stations,segment_first_station
+MALVERN GARAGE,,facility,facility_keyword
+BAY STATION- CUMBERLAN,Bay,station,exact
+GREENWOOD YARD (ENTERI,,facility,facility_keyword
+SHEPPARD SUBSTATION,,unknown,unmatched
+FINCH WEST STATION (EN,Finch West,station,exact
+"BROADVIEW, CASTLE FRAN",,unknown,unmatched
+YORK MILLS STATION(APP,York Mills,station,exact
+SPADINA TO ST GEORGE B,Spadina,between_stations,segment_first_station
+ISLINGTON STATION LEAV,Islington,station,exact
+VMC STATION (PLATFORM),Vaughan Metropolitan Centre,station,exact
+ST PATRICK STATION TO,St Patrick,between_stations,segment_first_station
+VMC STATION ( PLAT 2 ),Vaughan Metropolitan Centre,station,exact
+FINCH STATION (PLAT #2,Finch,station,exact
+OSGOODE TO BLOOR,Osgoode,between_stations,segment_first_station
+KING TO UNION STATION,King,between_stations,segment_first_station
+ARROW GARAGE,,facility,facility_keyword
+FINCH STATION (FINCH P,Finch,station,exact
+MAIN STREET STATION (A,Main Street,station,exact
+QUEEN STATION TO ST AN,Queen,between_stations,segment_first_station
+KING STATION APPROACHI,King,station,exact
+DON MILLS STATION ( LE,Don Mills,station,exact
+BLOOR - DANFORTH,,line_wide,line_keyword
+TORONTO TRANSIT COMMII,,unknown,unmatched
+DUNCAN SHOPS BRAKE SEC,,facility,facility_keyword
+YORK MILLS TO EGLINTON,York Mills,between_stations,segment_first_station
+DAVISVILLE TRACK AND S,,unknown,unmatched
+DAVISVILLE STRUCTURE,,unknown,unmatched
+YORK AND ADELAIDE,,unknown,unmatched
+MASSEY CREEK EE,,unknown,unmatched
+VMC STATION (LEAVING),Vaughan Metropolitan Centre,station,exact
+DON MILLS STATION- PLA,Don Mills,station,exact
+VMC STATION- PLAT 2,Vaughan Metropolitan Centre,station,exact
+FINCH WEST TO PIONEER,Finch West,between_stations,segment_first_station
+UNION STATION (QUEENS,Union,station,exact
+YU LINE,,line_wide,line_keyword
+ISLINGTON STATION (EAS,Islington,station,exact
+DAVISVILLE STATION-BUI,Davisville,station,exact
+LANSDOWNE STATION ( AP,Lansdowne,station,exact
+QUEENS PARK,Queen's Park,station,exact
+FINCH WEST TO VMC,Finch West,between_stations,segment_first_station
+DUNDAS WEST - KIPLING,,unknown,unmatched
+ST ANDREW TO UNION STA,St Andrew,between_stations,segment_first_station
+BRIDGEMAN LOT,,unknown,unmatched
+OSSINGTON STATION-CENT,Ossington,station,exact
+YONGE BD STATION LEAVI,Bloor-Yonge,station,exact
+SPADINA,Spadina,station,exact
+"GREENWOOD YARD, SOUTH",,facility,facility_keyword
+WILSON (DEPARTING),Wilson,station,exact
+SHEPPARD TO COLLEGE ST,Sheppard-Yonge,between_stations,segment_first_station
+FINCH STATION (DEPARTI,Finch,station,exact
+COLLEGE TO SHEPPARD ST,College,between_stations,segment_first_station
+KIPLING STATION LEAVIN,Kipling,station,exact
+DAVISVILLE YARD SPUR T,,facility,facility_keyword
+LAWRENCE STATION- DEPA,Lawrence,station,exact
+KEELE STATION (APPRAOC,Keele,station,exact
+ST CLAIR STATION TO DA,St Clair,between_stations,segment_first_station
+SUMMERHILL STATION (AP,Summerhill,station,exact
+KENNEDY BD STATION (DE,Kennedy,station,exact_no_line_tag
+YONGE 1,,unknown,unmatched
+PAPE STATION (APPROACH,Pape,station,exact
+WILSON STATION (ON THE,Wilson,station,exact
+LAWRENCE STATION (OUTS,Lawrence,station,exact
+YORK MILLS STATION CEN,York Mills,station,exact
+RUNNYMEDE STATION ( AP,Runnymede,station,exact
+KEELE STATION TO DUNDA,Keele,between_stations,segment_first_station
+VMC STATION-PLATFORM 2,Vaughan Metropolitan Centre,station,exact
+KIPLING PLAT #2,Kipling,station,exact
+CLEAR FINCH STATION-PL,,unknown,unmatched
+SHPPARD STATION TO COL,,unknown,unmatched
+PIONEER VILLAGE AND VA,,unknown,unmatched
+SUMMERHILL STATION - A,Summerhill,station,exact
+DON MILLS STATION TO L,Don Mills,between_stations,segment_first_station
+KENNEDY BD STATION ( L,Kennedy,station,exact_no_line_tag
+DONLANDS STATION - APP,Donlands,station,exact
+EARLY SCHEDULE CLOSURE,,unknown,unmatched
+STORM TRAINS LINE 1 YO,,line_wide,line_keyword
+LESLIE STATION - BUS B,Leslie,station,exact
+LINE 1 YONGE-UNIVERIST,,line_wide,line_keyword
+BAYVIEW STATION - APPR,Bayview,station,exact
+ST ANDREW STATION TO F,St Andrew,between_stations,segment_first_station
+SHEPPARD-YONGE TO DON,Sheppard-Yonge,between_stations,segment_first_station
+KENNEDY STATION PLATFO,Kennedy,station,exact
+FINCH STATION  PLATFOR,Finch,station,exact
+BLOOR DANFORTH AND YOU,,line_wide,line_keyword
+GREENWWOD YARD,,facility,facility_keyword
+KEELE YARD (TRACK 2),,facility,facility_keyword
+APPROACHING CHESTER ST,,unknown,unmatched
+UNKNOWN,,unknown,unmatched
+DUNDAS STATION (WEST S,TMU,station,exact
+DUNDAS WEST STATION AP,Dundas West,station,exact
+YONGE-UNIVERSITY EARLY,,line_wide,line_keyword
+QUEEN PARK STATION,,unknown,unmatched
+LANSDOWNE STATION - ST,Lansdowne,station,exact
+DON MILLS STATION- LEA,Don Mills,station,exact
+QUEEN STATION (WEST SI,Queen,station,exact
+CHESTER STATION-APPROA,Chester,station,exact
+FINCH STATION (TAIL 3),Finch,station,exact
+KENNEDY BD STATION( PL,Kennedy,station,exact_no_line_tag
+LINE 2 BLOOR/DANFORTH,,line_wide,line_keyword
+KENNEDY PLATFROM 1,,unknown,unmatched
+CLANTON PARK ESB,,unknown,unmatched
+VICOTIA PARK STATION,,unknown,unmatched
+LINE 2 -  BLOOR DANFOR,,line_wide,line_keyword
+W/O WELLBECK TO E/O BE,,unknown,unmatched
+APPROACHING CHRISTIE,,unknown,unmatched
+COXWELL STATION- APPRO,Coxwell,station,exact
+FINCH STATION [ PLATFO,Finch,station,exact
+LINE 1 YUS - EGLINTON,,line_wide,line_keyword
+BAY STATION (LEAVING),Bay,station,exact
+KIPLING STATION-APPROA,Kipling,station,exact
+KIPLING STATION-PLAT 2,Kipling,station,exact
+APPROACHING KIPLING ST,,unknown,unmatched
+ST GEORGE (YUS) STATIO,St George,station,exact
+LAWRENCE AND ST CLAIR,,unknown,unmatched
+VARIOUS LOCATION(S),,line_wide,line_keyword
+YONGE BLOOR,,unknown,unmatched
+LEAVING SHEPPARD STATI,,unknown,unmatched
+APPROACHING KIPLING,,unknown,unmatched
+E/O KENNEDY STATION TO,,unknown,unmatched
+QUEEN STATION- EAST SI,Queen,station,exact
+UNION STATION (B/W),Union,station,exact
+WOODBINE STATION (DEPA,Woodbine,station,exact
+MAIN TO GREENWOOD STAT,,unknown,unmatched
+KIPLING TAIL TRACK 1,,facility,facility_keyword
+WELLESLEY STATION (DUN,Wellesley,station,exact
+SHEPPARD WEST - LAWREN,,unknown,unmatched
+FINCH STATION( TAIL TR,Finch,station,exact
+GO PROTOCOL - UNION TO,,unknown,unmatched
+E/END BROADVIEW - W/EN,,unknown,unmatched
+34 ASQUITH,,unknown,unmatched
+GREENWOOD STATION APPR,Greenwood,station,exact
+BLOOR YONGE,Bloor-Yonge,station,exact
+APPROACHING WOODBINE S,,unknown,unmatched
+UNION STATION 1,Union,station,exact
+FINCH PLATFORM,Finch,station,exact
+35 WHITE HEATHER BLVD,,unknown,unmatched
+HILLCREST - GUNN BUILD,,unknown,unmatched
+WELLESLEY AND YONGE,,unknown,unmatched
+YONGE BD STATION ( APP,Bloor-Yonge,station,exact
+VMC STATION PLATFORM#2,Vaughan Metropolitan Centre,station,exact
+YOUNGE UNIVERSITY AND,,line_wide,line_keyword
+LAWRENCE WEST- ST ANDR,,unknown,unmatched
+LANSDOWNE STATION (DEP,Lansdowne,station,exact
+ROSEDALE STATION APPRO,Rosedale,station,exact
+GREENWOOD YARD (LEAVIN,,facility,facility_keyword
+LINE 1 YUS / LINE 2 BD,,line_wide,line_keyword
+SHEPPARD-YONGE,Sheppard-Yonge,station,exact
+SUBWAY CLOSURE:EARLY N,,line_wide,line_keyword
+2200 YONGE - EGLINTON,,unknown,unmatched
+MUSEUM STATION',Museum,station,exact
+WILSON SOUTH HOSLER,,unknown,unmatched
+HIGHWAY 407 STATION (A,Highway 407,station,exact
+OSSINGTON AND ST. GEOR,,unknown,unmatched
+BAYVIEW,Bayview,station,exact
+APPROACHING FINCH STAT,,unknown,unmatched
+WELLBECK EMERGENCY EXI,,unknown,unmatched
+ST GEORGE AND YONGE ST,,unknown,unmatched
+JANE AND HWY 407,,unknown,unmatched
+KENNEDY BD STATION P1,Kennedy,station,exact_no_line_tag
+ROYAL YORK AND KEELE,,unknown,unmatched
+ISLINGTON STATION-LEAV,Islington,station,exact
+FINCH STATION -PLATFOR,Finch,station,exact
+APPROACHING OLD MILL S,,unknown,unmatched
+KIPLING STATION  -PLAT,Kipling,station,exact
+DOWNSVIEW PARK / BLOOR,,unknown,unmatched
+FINCH STATION ( TAIL 2,Finch,station,exact
+"HIGHWAY 407, UNION AND",,unknown,unmatched
+PAPE STATION (ENTERING,Pape,station,exact
+BLOOR/DANFORTH LINE 2,,line_wide,line_keyword
+VMC STATION (PLATFORM2,Vaughan Metropolitan Centre,station,exact
+VMC STATION(PLATFORM 1,Vaughan Metropolitan Centre,station,exact
+W/END WOODBINE - W/O C,,unknown,unmatched
+YONGE UNIVESITY LINE 1,,line_wide,line_keyword
+LANSDOWNE TO BATHURST,Lansdowne,between_stations,segment_first_station
+DAVISVILLE BU,,unknown,unmatched
+LINE 1 YONGE UNIVERSTI,,line_wide,line_keyword
+KENNEDY BD STATION - A,Kennedy,station,exact_no_line_tag
+KING STATION COMMERCE,King,station,exact
+WILSON T & S,,unknown,unmatched
+KIPLING STATION (PLAT,Kipling,station,exact
+RIDELLE AVE BRIDGE,,unknown,unmatched
+YONGE BD STATION (APPR,Bloor-Yonge,station,exact
+WARDEN STATION (LEVING,Warden,station,exact
+HARVEY AND DUNCAN SHOP,,facility,facility_keyword
+OPEN CUTS LINE 1,,line_wide,line_keyword
+ISLINGTON TO JANE STAT,Islington,between_stations,segment_first_station
+MUSEUM - OSGOODE,,unknown,unmatched
+UNION LOOP EMERGENCY E,,unknown,unmatched
+KIPLING TO BROADVIEW S,Kipling,between_stations,segment_first_station
+UNION TO ST ANDREW PLA,Union,between_stations,segment_first_station
+COLLEGE STATION (APPRO,College,station,exact
+UNION STATION TO SUMME,Union,between_stations,segment_first_station
+DAVISVILLE YARD (ENTER,,facility,facility_keyword
+FINCH PLAT 1,Finch,station,exact
+ROSEDALE TO WELLESLEY,Rosedale,between_stations,segment_first_station
+WARDEN ( APPROACHING),Warden,station,exact
+BATHURST STATION DEPAR,Bathurst,station,exact
+SCARBOROUGH TOWN CENTE,,unknown,unmatched
+BLOOR- DANFORTH LINE,,line_wide,line_keyword
+MAINLINE STORAGE LOG,,unknown,unmatched
+OSSINGTON STATION TO I,Ossington,between_stations,segment_first_station
+ST ANDREW STATION (ENT,St Andrew,station,exact
+RUNNYMEDE STATION (CUS,Runnymede,station,exact
+N/O ST GEORGE TO N/O L,,unknown,unmatched
+BLOOR-YONGE STATION,Bloor-Yonge,station,exact
+KEELE STATION ( APPROC,Keele,station,exact
+OUTSIDE SPADINA STATIO,,unknown,unmatched
+GLEN CEDAR EMERGENCY A,,unknown,unmatched
+HIGHWAY 407 STATION AN,Highway 407,station,exact
+ST REGIS EE,,unknown,unmatched
+WARDEN STATION (EXITIN,Warden,station,exact
+ST. GEORGE STATION/ SH,St George,station,exact
+FINCH STATION - PLT 2,Finch,station,exact
+TMU STATION W/S,TMU,station,exact
+LANSDOWNE TO OSSINGTON,Lansdowne,between_stations,segment_first_station
+WILSON SUBWAY DIVISON,,line_wide,line_keyword
+YONGE BD STATION - BOO,Bloor-Yonge,station,exact
+KEELE STATION AND HIGH,Keele,station,exact
+LINE1 - YONGE-UNIVSERS,,unknown,unmatched
+HIGH PARK STATION - AP,High Park,station,exact
+OPEN CUTS,,unknown,unmatched
+OSSINGTON STATION (ENT,Ossington,station,exact
+JANE TO ST GEORGE,Jane,between_stations,segment_first_station
+BLOOR TO ST CLAIR STAT,Bloor-Yonge,between_stations,segment_first_station
+KENNEDY BD STATION-  P,Kennedy,station,exact_no_line_tag
+TMU STATION - WS,TMU,station,exact
+DUPONT - SPADINA YUS S,,unknown,unmatched
+BLOOR/DANFORTH SUBWAY,,line_wide,line_keyword
+BESSARION STATION ( EN,Bessarion,station,exact
+MACDONALD CARTIER ESB,,unknown,unmatched
+DUNDAS STATION WS,TMU,station,exact
+SHEPPARD YONGE - DON M,,unknown,unmatched
+DON MILLS STATION(LEAV,Don Mills,station,exact
+SHEPPARD YONGE -DON MI,,unknown,unmatched
+YONGE UNIVESITY,,unknown,unmatched
+SHEPPARD YONGE LINE 4,,line_wide,line_keyword
+PIONEER VILLAGE,Pioneer Village,station,exact
+SYSTEM  WIDE,,line_wide,line_keyword
+VICTORIA PARK - WARDEN,,unknown,unmatched
+YORKDALE TO LAWRENCE W,Yorkdale,between_stations,segment_first_station
+BLOOR STATION TO ST. C,Bloor-Yonge,between_stations,segment_first_station
+CHESTER STATION TO ST.,Chester,between_stations,segment_first_station
+COLLEGE STATION (LEAVI,College,station,exact
+ST GEORGE STATION - BE,St George,station,exact
+WILSON STATION TO SHEP,Wilson,between_stations,segment_first_station
+KENNEDY BD STATION & K,Kennedy,station,exact_no_line_tag
+ST GEORGE,St George,station,exact
+235 QUEENS QUAY WEST,,unknown,unmatched
+WILSON TRACK PLANT BUI,,unknown,unmatched
+TORO (EEB 3) EMERGENCY,,unknown,unmatched
+MOUNT DENNIS STATION T,,unknown,unmatched
+INTERCHANGE (EEB 7) EM,,unknown,unmatched
+UNION TO KENNEDY,Union,between_stations,segment_first_station
+ISLINGTON STATION APPR,Islington,station,exact
+LINE 2 BLOOR DANFROTH,,line_wide,line_keyword
+MACDONALD CARTIER (401,,unknown,unmatched
+PAPE AND DANFORTH,,unknown,unmatched
+UNION STATION (LEAVING,Union,station,exact
+VAUGHAN MC STATION - P,Vaughan Metropolitan Centre,station,exact
+KENNEDY BD TO KIPLING,Kennedy,between_stations,segment_first_station
+LINE 1 EARLY ACCESS CL,,line_wide,line_keyword
+WILSON TRAINING BUILDI,,unknown,unmatched
+EASTBOUND - BETWEEN SH,,unknown,unmatched
+GLENCAIRN,Glencairn,station,exact
+CLOSURE- KEELE TO OSSI,,unknown,unmatched
+ST CLAIR E OF BATHURST,,unknown,unmatched
+DUNDAS STATION (EAST S,TMU,station,exact
+SPADINA TO OSGOODE,Spadina,between_stations,segment_first_station
+HILLCREST - PAINT AND,,unknown,unmatched
+TETRA RADIO ZONE YU/SH,,unknown,unmatched
+LINE1 - YOUNGE-UNIVERS,,unknown,unmatched
+EGLINTON TO KING STATI,Eglinton,between_stations,segment_first_station
+LANSDOWN TO ISLINGTON,,unknown,unmatched
+YONGE/UNIVESITY AND BL,,unknown,unmatched
+BROADVIEW TO ST. GEORG,Broadview,between_stations,segment_first_station
+DUFFERIN TO KIPLING ST,Dufferin,between_stations,segment_first_station
+ST CLAIR TO SHEPPARD S,St Clair,between_stations,segment_first_station
+ST CLAIR TO BLOOR STAT,St Clair,between_stations,segment_first_station
+MCCOWAN STATION NB,McCowan,station,exact
+ST GEORGE/BEDFORD,,unknown,unmatched
+FINCH TO ST CLAIR,Finch,between_stations,segment_first_station
+LEAVING SHEPPARD/YONGE,,unknown,unmatched
+YONGE AND QUEEN,,unknown,unmatched
+BRUNSWICK AND BLOOR,,unknown,unmatched
+B/W BLOOR DANFORTH SUB,,line_wide,line_keyword
+FINCH WEST - SHEPPARD,,unknown,unmatched
+DUNDAS STATION (ENTERI,TMU,station,exact
+BLOOR AND ABERFOYLE CR,,unknown,unmatched
+ROYAL YORK TO ISLINGTO,Royal York,between_stations,segment_first_station
+YONGE / UNIVERSITY - L,,line_wide,line_keyword
+VAUGHAN MC STATION  -,Vaughan Metropolitan Centre,station,exact
+EARLY CLOSURE EGLINTON,,unknown,unmatched
+QUEEN TO FINCH STATION,Queen,between_stations,segment_first_station
+ENGLINTON TO SHEPPARD,,unknown,unmatched
+PRINCE EDWARD SUBSTATI,,unknown,unmatched
+YONGE-DUNDAS SQUARE,,unknown,unmatched
+LANSDOWNE,Lansdowne,station,exact
+LINE 2 (BD),,line_wide,line_keyword
+BLOOR TO MUSUEM STATIO,Bloor-Yonge,between_stations,segment_first_station
+DAVISVILLE - ST. CLAIR,,unknown,unmatched
+ST GEORGE TO BAY STATI,St George,between_stations,segment_first_station
+ST GEORGE AND BROADVIE,,unknown,unmatched
+WILSON SUBWAY YARD,,facility,facility_keyword
+UNION STATION- ST ANDR,Union,station,exact
+SCABOROUGH TOWN CENTRE,,unknown,unmatched
+N/O WILSON TO S/O SHEP,,unknown,unmatched
+ST GEORGE BEDFORD,,unknown,unmatched
+SCARBOROUGH RT LINE,,line_wide,line_keyword
+YONGE/UNIVERSITY/ BLOO,,line_wide,line_keyword
+VAUGHAN METRO CENTRE,,unknown,unmatched
+YONGE/UNIVERSITY-SPADI,,line_wide,line_keyword
+EGLINTON STATION (ENTE,Eglinton,station,exact
+FINCH TO NORTH YORK CT,Finch,between_stations,segment_first_station
+YU & BD,,unknown,unmatched
+SHPPARD STATION,,unknown,unmatched
+BICHMOUNT DIVISION,,facility,facility_keyword
+KENNEDY TO MCCOWAN - L,Kennedy,between_stations,segment_first_station
+EGLINTON - FINCH STATI,,unknown,unmatched
+BEDFORD SUBSTATION,,unknown,unmatched
+SHEPPARD-YONGE (TAIL T,,unknown,unmatched
+SUMMERHILL TO BLOOR ST,Summerhill,between_stations,segment_first_station
+SHEPPARD TAIL TRACK #2,,facility,facility_keyword
+BATHURST AND DUPONT,,unknown,unmatched
+SHEPPARD WEST - WILSON,,unknown,unmatched
+KIPLING STATION - [PLA,Kipling,station,exact
+YOONGE-UNIVERSITY SUBW,,unknown,unmatched
+KILPING STATION,,unknown,unmatched
+VMC STATION TO PIONEER,Vaughan Metropolitan Centre,between_stations,segment_first_station
+SCARBOROUGH RAPID TRA,,unknown,unmatched
+KEELE STATION LEAVING,Keele,station,exact
+LAWERENCE STATION,,unknown,unmatched
+FINCH TAIL,,unknown,unmatched
+LINE 1 AND LINE 2 AND,,line_wide,line_keyword
+"LINE 1, LINE 2 AND LIN",,line_wide,line_keyword
+KIPLING PLATFORM,Kipling,station,exact
+UNION STATION TO  KING,Union,between_stations,segment_first_station
+ST. CLAIR TO FINCH STA,St Clair,between_stations,segment_first_station
+DAVISVILLE BUILDD UP,,unknown,unmatched
+FINCH TO VAUGHAN METRO,Finch,between_stations,segment_first_station
+KING STATION TO ST GEO,King,between_stations,segment_first_station
+YONGE AND STEELES,,unknown,unmatched
+FINCH TO ROSEDALE,Finch,between_stations,segment_first_station
+KING TO SPADINA STATIO,King,between_stations,segment_first_station
+OSSIGNTON STATION,,unknown,unmatched
+OSSINGTION STAITON,,unknown,unmatched
+KENNEDY - WARDEN - MAI,,unknown,unmatched
+SHEPPARD TO BLOOR,Sheppard-Yonge,between_stations,segment_first_station
+EGLINTON STATION TO VA,Eglinton,between_stations,segment_first_station
+ISLINGTON TO KIPLING S,Islington,between_stations,segment_first_station
+YOUNGE UNIVERSITY SPAD,,unknown,unmatched
+ST CLAIR WEST TO SHEPP,St Clair West,between_stations,segment_first_station
+BLOOR TO ST.CLAIR,Bloor-Yonge,between_stations,segment_first_station
+LAWRENCE EAST - KENNED,,unknown,unmatched
+MCBRIEN BUIDING,,unknown,unmatched
+KENNEDY AND SCARBOROUG,,unknown,unmatched
+CLOSURES BUILDING,,facility,facility_keyword
+YUS LINE,,line_wide,line_keyword
+ZONE 2,,unknown,unmatched
+EGLINTON STATION ( MIG,Eglinton,station,exact
+WOODBINE TO ST.GEORGE,Woodbine,between_stations,segment_first_station
+YONGE-SHEPPARD (LINE 4,,line_wide,line_keyword
+BLOOR HAYDEN ENTRANCE,,unknown,unmatched
+TORONTO TRANSIC COMMIS,,unknown,unmatched
+SHEPPARD DISTRUBTION,,unknown,unmatched
+SHEPPARD WEST TO UNION,Sheppard West,between_stations,segment_first_station
+MAINLINE STORAGE,,unknown,unmatched
+MIDLAND TO SCARBOROUGH,Midland,between_stations,segment_first_station
+WARDEN AND KENNEDY,,unknown,unmatched
+N/O SUMMERHILL TO S/O,,unknown,unmatched
+DOWNVIEW PARK STATION,,unknown,unmatched
+MUSEUM TO EGLINTON STA,Museum,between_stations,segment_first_station
+WARDEN AND ST CLAIR,,unknown,unmatched
+UNION STATION(TOWARD K,Union,station,exact
+SHEPPARD-YONGE LINE 4,,line_wide,line_keyword
+GUNN BUILDING - 3RD FL,,facility,facility_keyword
+KING TO COLLEGE,King,between_stations,segment_first_station
+W/O CASTLE FRANK TO GR,,unknown,unmatched
+LAWRENCE WEST TO FINCH,Lawrence West,between_stations,segment_first_station
+SHEPPARD-YONGE AND DON,,unknown,unmatched
+"YORK UNIVERSTITY, DOWN",,unknown,unmatched
+YONGE SHEPPARD SATATIO,,unknown,unmatched
+LAWRENCE STATION TO ST,Lawrence,between_stations,segment_first_station
+LAWRENCE TO ST.CLAIR S,Lawrence,between_stations,segment_first_station
+YONGE-SHEPPARD STATION,,unknown,unmatched
+YONGE/SHEPPARD,,unknown,unmatched
+MAIN TO VICTORIA PARK,,unknown,unmatched
+EATON CENTRE - DUNDAS,,unknown,unmatched
+ST GEORGE TO GREENWOOD,St George,between_stations,segment_first_station
+ST GEORGE STATION TO G,St George,between_stations,segment_first_station
+E13,,unknown,unmatched
+UNION TO SHEPPARD WEST,Union,between_stations,segment_first_station
+BROADVIEW TO KIPLING S,Broadview,between_stations,segment_first_station
+EATON CENTRE,,unknown,unmatched
+VIADUCT,,unknown,unmatched
+KENNEDY TO MAIN STREET,Kennedy,between_stations,segment_first_station
+YUS AND BLOOR DANFORTH,,line_wide,line_keyword
+WILSON STATION TO YORK,Wilson,between_stations,segment_first_station
+WILSON YARD HOSTLER 2,,facility,facility_keyword
+"UNION, KIPLING, ROYAL",,unknown,unmatched
+"UNION, DOWNSVIEW PARK,",,unknown,unmatched
+LANSDOWNE STATION AND,Lansdowne,station,exact
+UNION STATION TO ST CL,Union,between_stations,segment_first_station
+STATION,,unknown,unmatched
+SUBWAY CLOSURE - WILSO,,line_wide,line_keyword
+BETWEEN SHEPPARD AND S,,unknown,unmatched
+SOUTH BOUND SOUTH OF L,,unknown,unmatched
+BLOOR/DANFORTH AND YON,,line_wide,line_keyword
+MUSEUM ( TUNNEL),Museum,station,exact
+ISLINGTON TO LANSDOWN,Islington,between_stations,segment_first_station
+QUEENS QUAY LOOP,,unknown,unmatched
+GLENAYR EE,,unknown,unmatched
+YONGE UNIVERISTY LINE,,line_wide,line_keyword
+KIPLING TO KENNEDY STN,Kipling,between_stations,segment_first_station
+KIPLING SATION,,unknown,unmatched
+YUS/ BD,,unknown,unmatched
+KIPLING STATION - KENN,Kipling,station,exact
+SRT - LINE 3,,line_wide,line_keyword
+QUEENS QUAY STATION (,,unknown,unmatched
+GREENWOOD SHOPS.,,facility,facility_keyword
+CHRISTIE CENTER,,unknown,unmatched
+KIPLING TO HIGH PARK,Kipling,between_stations,segment_first_station
+FINCH TO VMC,Finch,between_stations,segment_first_station
+NORTH HOSTLER (LEAVING,,facility,facility_keyword
+WILSON YARD - WALKWAY,,facility,facility_keyword
+KING STATION TO OSGOOD,King,between_stations,segment_first_station
+KENNEDY TO LAWRENCE SR,Kennedy,between_stations,segment_first_station
+KEELE TO HIGH PARK STA,Keele,between_stations,segment_first_station
+UNIVERSITY AND QUEEN,,line_wide,line_keyword
+APPROCHING OLD MILL ST,,unknown,unmatched
+PIONNER VILLAGE STATIO,,unknown,unmatched
+SPADINA AND ADELAIDE,,unknown,unmatched
+1 TIPPETT ROAD,,unknown,unmatched
+ST CLAIR TO UNION,St Clair,between_stations,segment_first_station
+EGLINTON GARAGE,,facility,facility_keyword
+YONGE-UNIVERSTY AND BL,,unknown,unmatched
+BROADVIEW TO CHESTER S,Broadview,between_stations,segment_first_station
+ST GEORGE STAION - LE,,unknown,unmatched
+UNION STATION - TOWARD,Union,station,exact
+UNION STATION FROM KIN,Union,station,exact
+UNION AND HIGHWAY 407,,unknown,unmatched
+MUSEUM STATION ST. GEO,Museum,station,exact
+YORK MILLS TO ST. CLAI,York Mills,between_stations,segment_first_station
+BLOOR VIA DUCT,,unknown,unmatched
+KENNEDY TO MC COWAN ST,Kennedy,between_stations,segment_first_station
+ST CLAIR - ROSEDALE,,unknown,unmatched
+ST.GEORGE STATION YU,St George,station,exact
+HILLCREST - SUBWAY OPE,,line_wide,line_keyword
+WOODBINE STATION LEAVI,Woodbine,station,exact
+SHEPPARD WEST TO DOWNS,Sheppard West,between_stations,segment_first_station
+BLOOR STATION TO YORK,Bloor-Yonge,between_stations,segment_first_station
+UNION TO ST. ANDREW,Union,between_stations,segment_first_station
+ROSEDALE TO BLOOR,Rosedale,between_stations,segment_first_station
+UNION STATION - FINCH,Union,station,exact
+BLOOR TO EGLINTON STAT,Bloor-Yonge,between_stations,segment_first_station
+DUFFERIN AND DUFFERIN,,unknown,unmatched
+GUNN BUILDING - 2ND FL,,facility,facility_keyword
+GREENWOOD T&S BUILDING,,facility,facility_keyword
+CNE EAST LOOP,,unknown,unmatched
+YONGE & BLOOR STATION,,unknown,unmatched
+BRAODVIEW STATION TO W,,unknown,unmatched
+LAWRENCE,Lawrence,station,exact
+MCCOWAN TO KENNEDY SRT,McCowan,between_stations,segment_first_station
+YONGE AND BLOOR STATIO,Bloor-Yonge,station,exact
+WILSON YARD (TRACK 43),,facility,facility_keyword
+LINE 1 YUS (YORK MILLS,,line_wide,line_keyword
+SHEPPARD WEST SATION,,unknown,unmatched
+LATE OPENING - ST. GEO,,unknown,unmatched
+MIDLAND STATION TO ELL,Midland,between_stations,segment_first_station
+UNION HUB,,unknown,unmatched
+EGLINTON WEST SATION,,unknown,unmatched
+ST GEORGE TO FINCH WES,St George,between_stations,segment_first_station
+UNION AND LESLIE,,unknown,unmatched
+BAY AND BLOOR,,unknown,unmatched
+GREENWOOD PLANT BUILDI,,unknown,unmatched
+UNION TO ST CLAIR WEST,Union,between_stations,segment_first_station
+VAUGHAN MC TO MUSEUM S,Vaughan Metropolitan Centre,between_stations,segment_first_station
+EGLINTON WEST - SHEPPA,,unknown,unmatched
+ST. CLAIR STATION (APP,St Clair,station,exact
+WELLBECK EE,,unknown,unmatched
+CLANTON PORTAL TO EGLI,,facility,facility_keyword
+ST. CLAIR WEST TO SHEP,St Clair West,between_stations,segment_first_station
+ST CLAIR - FINCH STATI,,unknown,unmatched
+ST GEORGE AND BLOOR,,unknown,unmatched
+NORTH YORK CTR TO FINC,North York Centre,between_stations,segment_first_station
+GREEENWOOD YARD,,facility,facility_keyword
+HWY 407 & DOWNSVIEW PA,,unknown,unmatched
+ST GEORGE STATION TO S,St George,between_stations,segment_first_station
+MUSEUM TO ST ANDREW ST,Museum,between_stations,segment_first_station
+YONGE SHEPPARD TO EGLI,,unknown,unmatched
+WEEKEND CLOSURE ISLING,,unknown,unmatched
+LINE 1 YU,,line_wide,line_keyword
+YONGE AND EGLINTON (EG,,unknown,unmatched
+MCBRIAN BUILDING,,facility,facility_keyword
+1900 YONGE STREET,,unknown,unmatched
+GO PROTOCOL - DANFORTH,,unknown,unmatched
+UNION AND DOWNSVIEW,,unknown,unmatched
+KIPLING TO UNION STATI,Kipling,between_stations,segment_first_station
+LAWRENCE SUB STATION,,unknown,unmatched
+DOWNVIEW PARK STN - UN,,unknown,unmatched
+BATHUSRT STATION,,unknown,unmatched
+SPADINA TO UNION STATI,Spadina,between_stations,segment_first_station
+OSSINGTON TO PAPE,Ossington,between_stations,segment_first_station
+SPADINA TO KING,Spadina,between_stations,segment_first_station
+MILL STREET EMERGENCY,,unknown,unmatched
+NORTH YORK CTR TO ST A,North York Centre,between_stations,segment_first_station
+DUFFERIN TO KIPLING,Dufferin,between_stations,segment_first_station
+UNION STATION HUB,Union,station,exact
+DUNDAS TO FINCH,TMU,between_stations,segment_first_station
+BATHUST TO PAPE STATIO,,unknown,unmatched
+UNION STATION - HUB,Union,station,exact
+WILSON YARD HOSTLER #2,,facility,facility_keyword
+S/O TEDDINGTON TO S/O,,unknown,unmatched
+DUNDAS TO FINCH STATIO,TMU,between_stations,segment_first_station
+CHRSTIE TO PAPE STATIO,,unknown,unmatched
+HIGH PARK - KEELE STAT,,unknown,unmatched
+UNION TO BLOOR,Union,between_stations,segment_first_station
+BAY STATION TO PAPE ST,Bay,between_stations,segment_first_station
+EGLINTON TO UNION,Eglinton,between_stations,segment_first_station
+YORK MILLS STATION - C,York Mills,station,exact
+YOUNG UNIVERSITY LINE,,line_wide,line_keyword
+VMC AND FINCH WEST STA,,unknown,unmatched
+LAWRENCE TO EGLINTON,Lawrence,between_stations,segment_first_station
+1900 YONGE MCBRIEN BLD,,unknown,unmatched
+VMC - ST CLAIR,,unknown,unmatched
+KILPING STATION TO JAN,,unknown,unmatched
+WISLON STATION,,unknown,unmatched
+MULTIPLE STATIONS,,unknown,unmatched
+ATC TERRITORY,,unknown,unmatched
+LEAVING ISLINGTON,,unknown,unmatched
+ST CLAIR TO DAVISVILLE,St Clair,between_stations,segment_first_station
+EGLINTON STAION,,unknown,unmatched
+ISLINGTON SUBSTATION,,unknown,unmatched
+WILSON TRAINING CENTER,,unknown,unmatched
+111 SPADINA ROAD,,unknown,unmatched
+BUCHAN ESB,,unknown,unmatched
+MARKDALE EEB,,unknown,unmatched
+YU-ST CLAIR STATION TO,St Clair,between_stations,segment_first_station
+KENNEDY TO COXWELL,Kennedy,between_stations,segment_first_station
+YONGE BD STATION TO CO,Bloor-Yonge,between_stations,segment_first_station
+SCARBOROUGH RAOID TRAN,,unknown,unmatched
+ST. CLAIR TO COLLEGE S,St Clair,between_stations,segment_first_station
+ST GEOGE STATION,,unknown,unmatched
+OSSINGTON STATON,,unknown,unmatched
+QUEENS' QUAY STATION,,unknown,unmatched
+DUPONT TO SPADINA,Dupont,between_stations,segment_first_station
+KIPLING & UNION,,unknown,unmatched
+KIPLING TO OLD MILL,Kipling,between_stations,segment_first_station
+FINCH TO UNION STATION,Finch,between_stations,segment_first_station
+EA SHEPPARD WEST TO ST,,unknown,unmatched
+GREENWOOD SHOPS - 41 T,,facility,facility_keyword
+JANE & RUNNYMEDE STATI,,unknown,unmatched
+"GO PROTOCOL - UNION, D",,unknown,unmatched
+KIPLING TO HIGH PARK S,Kipling,between_stations,segment_first_station
+VAUGHAN MC TO FINCH ST,Vaughan Metropolitan Centre,between_stations,segment_first_station
+N/O DUPONT TO N/END ST,,unknown,unmatched
+N/END SPADINA TO S/END,,unknown,unmatched
+(APPROACHING) KENNEDY,Kennedy,station,exact
+S/E MUSEUM / TO SE SPA,,unknown,unmatched
+WILSON YARD- WILSON GA,,facility,facility_keyword
+EGLINTON YARD,,facility,facility_keyword
+LOST ARTICLES OFFICE -,,unknown,unmatched
+E/O WARDEN TO W/O WARD,,unknown,unmatched
+ST CLAIR - YORK MILLS,,unknown,unmatched
+ST CLAIR AND UNION STA,,unknown,unmatched
+WILSON YARD - 26 TRACK,,facility,facility_keyword
+LAWRENCE - AUTO ENTRAN,,unknown,unmatched
+EGLINTON TO ST CLAIR S,Eglinton,between_stations,segment_first_station
+"KENNEDY, DON MILLS, SC",,unknown,unmatched
+WILFRED EEB,,unknown,unmatched
+LINE 2 BLOOR / DANFORT,,line_wide,line_keyword
+WOODBINE STATION TO CO,Woodbine,between_stations,segment_first_station
+WILSON HOSTLER - 2,,facility,facility_keyword
+SHEPPARD WEST TO ST. C,Sheppard West,between_stations,segment_first_station
+TORONTO TRANIST COMMIS,,unknown,unmatched
+SUMMERHILL STATION TO,Summerhill,between_stations,segment_first_station
+YU & BD LINES,,unknown,unmatched
+ST. GEORGE TO BROADVIE,St George,between_stations,segment_first_station
+HILLCREST COMPLEX - IN,,facility,facility_keyword
+FINCH TO ST CLAIR WEST,Finch,between_stations,segment_first_station
+HILLCREST POWER CONTRO,,unknown,unmatched
+WELBECK EE,,unknown,unmatched
+DAVISVILLE YARD / TRAC,,facility,facility_keyword
+KING TO ST CLAIR WEST,King,between_stations,segment_first_station
+CHRISTIE CENTRE TRACK,,facility,facility_keyword
+ST. CLAIR WEST TO DUPO,St Clair West,between_stations,segment_first_station
+FINCH TO MUSEUM,Finch,between_stations,segment_first_station
+HOSTLER 2 WILSON YARD,,facility,facility_keyword
+ST. CLAIR WEST - KING,,unknown,unmatched
+GLENAYR SUBSTATION,,unknown,unmatched
+SUBWAY CLOSURE EARLY A,,line_wide,line_keyword
+BLOOR DANFORTHLINE,,unknown,unmatched
+OSSINGTON CENTRE,,unknown,unmatched
+YONGE-UNIVERISTY & BLO,,unknown,unmatched
+RONCEVALLES DIVISION,,facility,facility_keyword
+SOUTH OF MIDLAND SRT,,line_wide,line_keyword
+EGLINTON WEST TO BLOOR,Cedarvale,between_stations,segment_first_station
+BLOOR TO KING STATIONS,Bloor-Yonge,between_stations,segment_first_station
+SEHPPARD STATION,,unknown,unmatched
+(APPROACHING),,unknown,unmatched
+SHEPPARD WEST,Sheppard West,station,exact
+PRINCE EDWARD VIADUCT,,unknown,unmatched
+PLANT OPS BLDG,,unknown,unmatched
+BLOOR YONGE LINES,,unknown,unmatched
+40 CARL HALL ROAD UNIT,,unknown,unmatched
+OLD MILL STATION (EXIT,Old Mill,station,exact
+MCCOWAN STATION (APPRO,McCowan,station,exact
+SCARBOROUGH SRT LINE,,line_wide,line_keyword
+WELLSLEY STATION,,unknown,unmatched
+DOWNSVIEW STATION PLAT,Sheppard West,station,exact
+DAVISVILLE STATION - L,Davisville,station,exact
+DONLANDS TO KIPLING ST,Donlands,between_stations,segment_first_station
+SHEPPARD STATION (ENTE,Sheppard-Yonge,station,exact
+KENNEDY SRT TO MCCOWAN,Kennedy,between_stations,segment_first_station
+OSGOODE,Osgoode,station,exact
+ROSEDALE STATION (APP,Rosedale,station,exact
+DUNDAS STATION - W/S,TMU,station,exact
+FINCH STATION BOOTH 2,Finch,station,exact
+ROYAL YORK STATION (EN,Royal York,station,exact
+ATC FAILURE,,unknown,unmatched
+MCCOWAN STATION (DEPAR,McCowan,station,exact
+EGINTON STATION,,unknown,unmatched
+OLD MILL TO ISLINGTON,Old Mill,between_stations,segment_first_station
+SHERBOURNE STATION (AP,Sherbourne,station,exact
+KENNEDY BD STATION (EX,Kennedy,station,exact_no_line_tag
+YONGE STATION (EXITING,Bloor-Yonge,station,exact
+EGLINTON STATION (EXIT,Eglinton,station,exact
+YORKDALE STATION (EXIT,Yorkdale,station,exact
+LEAVING KENNEDY STATIO,,unknown,unmatched
+ENTERING LESLIE STATIO,,unknown,unmatched
+SCARB CENTRE STATION,Scarborough Centre,station,exact
+FULL LINE,,line_wide,line_keyword
+BLOOR STATION (STATION,Bloor-Yonge,station,exact
+HIGH PARK STATION (APP,High Park,station,exact
+ST GEORGE STN,St George,station,exact
+JANE STATION (EXITING),Jane,station,exact
+COXWELL STATION (EXITI,Coxwell,station,exact
+MUSEUM STATION (LEAVIN,Museum,station,exact
+DUNDAS STATION - WEST,TMU,station,exact
+ISLINGTON STATION (EXI,Islington,station,exact
+UNION STATION (APPROAC,Union,station,exact
+BROADVIEW TO YONGE STA,Broadview,between_stations,segment_first_station
+DUPONT STATION ( APPRO,Dupont,station,exact
+ST CLAIR STATION PLEAS,St Clair,station,exact
+LESLIE STATION APROACH,Leslie,station,exact
+DUPONT STATION APPROAC,Dupont,station,exact
+WILSON STATION (EXITIN,Wilson,station,exact
+DOWNSVIEWSTATION,,unknown,unmatched
+YONGE/UNIVERSITY BLOOR,,line_wide,line_keyword
+YONGE/UNIVERISITY-BLOO,,unknown,unmatched
+YONGE/UNIVERSITY & BLO,,line_wide,line_keyword
+YONGE/UINVERSITY & BLO,,unknown,unmatched
+WELLESLEY TO COLLEGE,Wellesley,between_stations,segment_first_station
+YORK MILLS STATION (A,York Mills,station,exact
+WILSON STRUCTURE BUILD,,unknown,unmatched
+YORKDALE TO DUPONT STA,Yorkdale,between_stations,segment_first_station
+CLANTON PARK PORTAL,,facility,facility_keyword
+DANFORTH AND COXWELL,,unknown,unmatched
+DOWNSVIEW PARK TO VMC,Downsview Park,between_stations,segment_first_station
+WILSON CAPITAL SHOP,,facility,facility_keyword
+GLENCAIRN TO ST GEORGE,Glencairn,between_stations,segment_first_station
+YONGE - UNIVERSITY BLO,,line_wide,line_keyword
+UNION TO ST GEORGE,Union,between_stations,segment_first_station
+TYSSE LINE,,line_wide,line_keyword
+YONGE-UNIVRESITY LINE,,line_wide,line_keyword

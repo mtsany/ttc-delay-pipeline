@@ -33,3 +33,13 @@ seeds:
         line_code: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
         line_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
         is_subway_line: boolean
+    subway_stations:
+      +column_types:
+        station_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        lines: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+    station_lookup:
+      +column_types:
+        station_raw: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        station_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        location_type: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        match_method: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"

@@ -15,8 +15,17 @@ models:
         description: Date + time of the incident (local time).
         data_tests: [not_null]
       - name: station_name
-        description: Station text after light clean-up (see normalize_station macro).
+        description: >
+          Official station name from the station_lookup seed (e.g. "Bloor-Yonge"), or the
+          cleaned source text for yards, whole lines and unmatched spellings.
         data_tests: [not_null]
+      - name: location_type
+        description: station, between_stations, facility, line_wide or unknown.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["station", "between_stations", "facility", "line_wide", "unknown"]
       - name: delay_code
         data_tests: [not_null]
       - name: min_delay

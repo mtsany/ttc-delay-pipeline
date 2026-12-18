@@ -47,7 +47,7 @@ downloaded version and finds new rows itself (incremental loading).
 - [x] All files 2014–2024 have the same 10 columns and types. 2017–2021 are split into **monthly sheets** (60 sheets in total, names like `Jan18`, `March '20`), so the loader reads every sheet.
 - [x] since 2025: `Min Delay == 0` in 66% of rows and `Vehicle == 0` in 40%. Treat 0-minute rows as incidents with no delay (keep them, but flag them).
 - [ ] Same counts for 2014–2024.
-- [x] Station: 2,245 raw spellings, or 2,170 after light clean-up; the top 80 cover 94% of rows. Alias mapping is future work.
+- [x] Station: 2,245 raw spellings mapped to the 75 stations by `ttc-build-station-lookup` (rules + aliases, see `reference/stations.py`). Incidents: 93.1% at a station, 4.5% whole line, 1.4% yard/facility, 0.7% between stations, 0.3% unmatched. Merging platform spellings moves Bloor-Yonge to #2 and St George to #3 by delay minutes.
 - [x] The City's code-descriptions file is double-encoded: 36 dashes appear as `â€“`. Repaired in the `delay_codes` seed (re-decoded as UTF-8).
 - [x] Codes: 10,411 rows (3.8%) use 99 codes not in the TTC list (e.g. `SUL`, `MRO`, `MRTO`). Kept and flagged. One 2017 row has no code at all (labelled `NO CODE`).
 - [x] since 2025: 66 exact duplicate rows (ignoring `_id`). Dedupe in staging.

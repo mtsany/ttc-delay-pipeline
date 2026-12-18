@@ -5,7 +5,9 @@
   1. latest   - keep only the newest download of each file. The since-2025 file
                 is republished monthly; older versions stay in raw for audit.
   2. deduped  - drop exact duplicate rows (269 in the full history).
-  3. final    - cast types and standardize free-text fields.
+  3. final    - cast types and standardize free-text fields. Station names
+                come from the station_lookup seed (built by ttc-build-station-lookup);
+                spellings not in it fall back to light clean-up and 'unknown'.
 #}
 
 with source as (
@@ -46,8 +48,10 @@ final as (
         {{ parse_local_datetime('date', 'time') }}                    as delay_at,
         upper(trim(day))                                              as reported_day,
 
-        station                                                       as station_raw,
-        {{ normalize_station('station') }}                            as station_name,
+        d.station                                                     as station_raw,
+        coalesce(nullif(sl.station_name, ''),
+                 {{ normalize_station('d.station') }})                as station_name,
+        coalesce(sl.location_type, 'unknown')                         as location_type,
 
         -- One 2017 row has no code; keep it under an explicit placeholder.
         coalesce(nullif(upper(trim(code)), ''), 'NO CODE')            as delay_code,
@@ -71,7 +75,9 @@ final as (
         _sheet,
         _row_number
 
-    from deduped
+    from deduped d
+    left join {{ ref('station_lookup') }} sl
+        on sl.station_raw = d.station
 
 )
 

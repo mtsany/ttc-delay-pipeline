@@ -195,12 +195,20 @@ delay minutes than other winter days. These are correlations, not causes:
 heavy-snow days are few (61), and the numbers don't adjust for the
 upward trend in delays since 2019.
 
-### Known limitations
+### Station names
 
-- Station names are only lightly cleaned (case, spacing, the "STATION"
-  suffix): 2,170 distinct names remain, though the top 80 cover 94% of
-  incidents. Next step: a station alias seed, e.g. "SCARB CTR" →
-  "SCARBOROUGH CENTRE".
+The Station column has ~2,200 spellings for 75 stations: platform tags
+(`ST GEORGE YUS`), renamed stations (`DUNDAS` → TMU, `EGLINTON WEST` →
+Cedarvale), names cut off at 22 characters, plus yards, whole lines and
+stretches between stations. `ttc-build-station-lookup` maps every spelling
+with explicit rules and aliases. It doesn't use fuzzy matching, because that
+confuses near-twins like Dundas / Dundas West. It writes the
+`station_lookup` seed, which dbt joins in staging.
+
+**Coverage:** 93.1% of incidents are at one of the 75 stations, 6.6% at a yard,
+a whole line or between two stations, and 0.3% unmatched (607 rare spellings).
+A dbt test warns if unmatched incidents rise above 1%, which means new
+spellings have appeared and the lookup should be rebuilt.
 
 See [`docs/data_notes.md`](docs/data_notes.md) for what the data looks like
 and the cleaning it needs.

@@ -6,6 +6,7 @@ select
     d.delay_at,
     extract(hour from d.delay_at) as delay_hour,
     {{ dbt.hash('d.station_name') }} as station_key,
+    d.location_type,
     d.line_code,
     d.delay_code,
     d.bound,
