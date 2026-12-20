@@ -36,6 +36,8 @@ select
     w.temp_mean_c,
     w.precipitation_mm,
     w.snowfall_cm,
+    w.snowfall_prev_day_cm,
+    w.snow_timing,
     w.is_extreme_cold,
     w.is_extreme_heat
 from {{ ref('dim_date') }} d

@@ -65,6 +65,16 @@ models:
     columns:
       - name: date_day
         data_tests: [unique, not_null]
+      - name: snowfall_prev_day_cm
+        description: Snowfall on the previous calendar day, in cm.
+      - name: snow_timing
+        description: >
+          'Heavy snow day' (5 cm or more today), 'Day after heavy snow'
+          (5 cm or more yesterday, less today), 'No heavy snow' or 'Unknown'.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Heavy snow day', 'Day after heavy snow', 'No heavy snow', 'Unknown']
 
   - name: rpt_incidents
     description: >
