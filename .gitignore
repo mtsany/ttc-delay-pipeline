@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
-data/
+/data/
 dbt/target/
 dbt/logs/
 dbt/target_bigquery/

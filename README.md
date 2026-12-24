@@ -9,7 +9,7 @@ every version, loads them into a warehouse, and models them for analysis.
 **Status:** All stages are done. The pipeline runs daily in Airflow, and a weekly
 job keeps BigQuery and the dashboard up to date.
 
-**[Live dashboard (Looker Studio) →](https://lookerstudio.google.com/reporting/ca8dfb83-2fce-4714-a34c-c82ec26113e9)**
+**[Station map →](https://mtsany.github.io/ttc-delay-pipeline/)** · **[Dashboard (Looker Studio) →](https://lookerstudio.google.com/reporting/ca8dfb83-2fce-4714-a34c-c82ec26113e9)**
 
 | Stage | What | Status |
 |---|---|---|
@@ -21,6 +21,7 @@ job keeps BigQuery and the dashboard up to date.
 | 5b | Orchestrate: Airflow 3.4 in Docker, daily schedule | ✅ |
 | 6a | Cloud: the same dbt models run on BigQuery (free sandbox) | ✅ |
 | 6b | Dashboard: Looker Studio on BigQuery, refreshed weekly by Airflow | ✅ |
+| 7 | Station map: interactive web map of delays by station (MapLibre, GitHub Pages) | ✅ |
 
 ## Quick start
 
@@ -215,6 +216,47 @@ uv run dbt build --target bigquery       # build staging / marts / seeds in BigQ
   the newest one, so only that goes to BigQuery.
 - **Expiry.** Sandbox tables expire 60 days after they are created. The weekly
   Airflow job recreates them before that happens (see above).
+
+## Station map (Stage 7)
+
+An interactive map for finding the most problematic stations, built for
+someone in TTC operations: [mtsany.github.io/ttc-delay-pipeline](https://mtsany.github.io/ttc-delay-pipeline/).
+
+- **On the map:** every station as a circle. Size shows the chosen measure
+  (delay minutes, incidents, or minutes per delay) and colour shows its rank.
+- **Filters:** year range, line, and cause group (the TTC's own categories from
+  the delay code's first letter: customers & other, security, infrastructure,
+  train equipment, operations).
+- **Ranking:** the 12 worst stations for the current filters.
+- **Station panel:** monthly trend, delays by hour of day, cause mix, top 5 causes.
+- **Shareable views:** the filters live in the URL, e.g. `#m=per&from=2024&station=Kennedy`.
+
+```
+fct_subway_delays ─> agg_station_month / _hour / _cause   (dbt)
+                  ─> ttc-export-web ─> web/data/*.json    (about 230 KB gzipped)
+                  ─> web/ (static page) ─> GitHub Pages   (on push)
+```
+
+- **No server.** The export step pre-aggregates everything into arrays
+  aligned by month, cause group and year, so the browser can total any
+  filter combination instantly. The site is plain files, free to host.
+- **Station locations** come from the TTC's GTFS schedule feed
+  (`ttc-extract-gtfs`, then `ttc-build-station-locations`), matched to the
+  75 official names with the same alias table as the delay data. Line 3
+  closed in 2023 and is no longer in the feed, so its five stations use
+  fixed coordinates (noted in the code).
+- **MapLibre GL JS** with CARTO's dark basemap: vector tiles drawn on the GPU.
+
+To refresh the map's data after new delays come in:
+
+```bash
+cd dbt && uv run dbt build && cd ..
+uv run ttc-export-web            # rewrites web/data/
+git add web/data && git commit -m "Refresh station map data" && git push
+```
+
+To preview locally: `cd web && uv run python -m http.server 8000`, then open
+http://localhost:8000.
 
 ## First findings (Jan 2014 – Oct 2026)
 

@@ -37,6 +37,11 @@ seeds:
       +column_types:
         station_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
         lines: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+    subway_station_locations:
+      +column_types:
+        station_name: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"
+        latitude: "{{ 'float64' if target.type == 'bigquery' else 'double' }}"
+        longitude: "{{ 'float64' if target.type == 'bigquery' else 'double' }}"
     station_lookup:
       +column_types:
         station_raw: "{{ 'string' if target.type == 'bigquery' else 'varchar' }}"

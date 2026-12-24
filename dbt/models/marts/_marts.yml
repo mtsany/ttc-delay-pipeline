@@ -38,6 +38,13 @@ models:
     columns:
       - name: delay_code
         data_tests: [unique, not_null]
+      - name: cause_group
+        description: The TTC's category, from the code's first letter.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Train equipment', 'Infrastructure', 'Security', 'Operations', 'Customers & other', 'Unclassified']
 
   - name: dim_line
     columns:
@@ -86,3 +93,34 @@ models:
     columns:
       - name: delay_id
         data_tests: [unique, not_null]
+
+  - name: agg_station_month
+    description: >
+      Delays per subway station, month and cause group (the 75 passenger
+      stations only). Feeds the station map.
+    columns:
+      - name: station_name
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('subway_stations'), field: station_name}
+      - name: month_start
+        data_tests: [not_null]
+      - name: cause_group
+        data_tests: [not_null]
+
+  - name: agg_station_hour
+    description: Delays per subway station, year and hour of day. Feeds the station map.
+    columns:
+      - name: station_name
+        data_tests: [not_null]
+      - name: delay_hour
+        data_tests: [not_null]
+
+  - name: agg_station_cause
+    description: Delays per subway station, year and delay code. Feeds the station map.
+    columns:
+      - name: station_name
+        data_tests: [not_null]
+      - name: delay_code
+        data_tests: [not_null]

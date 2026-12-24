@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TTC Subway Delays by Station</title>
+  <meta name="description" content="Which TTC subway stations have the most delays, why, and when. Built from the City of Toronto's open data, 2014 to today.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="panel">
+    <header>
+      <h1>TTC Subway Delays <span>by station</span></h1>
+      <p class="sub">Every delay the TTC recorded at its subway stations, <span id="data-range">2014 to today</span>.</p>
+    </header>
+
+    <section class="control">
+      <h2>Measure</h2>
+      <div class="seg" id="metric">
+        <button data-value="minutes" class="on">Delay minutes</button>
+        <button data-value="incidents">Incidents</button>
+        <button data-value="per">Min / delay</button>
+      </div>
+      <p class="hint" id="metric-hint"></p>
+    </section>
+
+    <section class="control">
+      <h2>Period</h2>
+      <div class="period">
+        <select id="from" aria-label="From year"></select>
+        <span>to</span>
+        <select id="to" aria-label="To year"></select>
+      </div>
+    </section>
+
+    <section class="control">
+      <h2>Line</h2>
+      <div class="seg lines" id="line">
+        <button data-value="all" class="on">All</button>
+        <button data-value="1"><i class="dot l1"></i>1</button>
+        <button data-value="2"><i class="dot l2"></i>2</button>
+        <button data-value="3"><i class="dot l3"></i>3</button>
+        <button data-value="4"><i class="dot l4"></i>4</button>
+      </div>
+    </section>
+
+    <section class="control">
+      <h2>Cause</h2>
+      <div id="groups" class="chips"></div>
+    </section>
+
+    <section class="ranking">
+      <h2>Most problematic stations</h2>
+      <ol id="rank"></ol>
+    </section>
+
+    <footer>
+      Data: <a href="https://open.toronto.ca/dataset/ttc-subway-delay-data/">TTC Subway Delay Data</a>
+      and <a href="https://open.toronto.ca/dataset/ttc-routes-and-schedules/">TTC Routes and Schedules</a>,
+      City of Toronto (Open Government Licence – Toronto).
+      Built with <a href="https://github.com/mtsany/ttc-delay-pipeline">ttc-delay-pipeline</a>.
+      <span id="generated"></span>
+    </footer>
+  </aside>
+
+  <main id="map"></main>
+
+  <div id="legend">
+    <div class="legend-title" id="legend-title">Delay minutes</div>
+    <div class="ramp"></div>
+    <div class="ramp-labels"><span>lowest</span><span>highest</span></div>
+    <div class="legend-note">Size shows the value; colour shows the station's rank.</div>
+  </div>
+
+  <aside id="detail" hidden>
+    <button id="close" aria-label="Close">×</button>
+    <h2 id="d-name"></h2>
+    <div id="d-lines"></div>
+    <p id="d-rank" class="rank-line"></p>
+    <div class="kpis">
+      <div><b id="d-min"></b><span>delay minutes</span></div>
+      <div><b id="d-inc"></b><span>incidents</span></div>
+      <div><b id="d-per"></b><span>min per delay</span></div>
+    </div>
+    <h3>Delay minutes by month</h3>
+    <div id="d-trend" class="chart"></div>
+    <h3>By hour of day</h3>
+    <div id="d-hours" class="chart"></div>
+    <h3>By cause group</h3>
+    <div id="d-groups"></div>
+    <h3>Top causes</h3>
+    <ol id="d-causes"></ol>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
