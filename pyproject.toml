@@ -24,6 +24,7 @@ ttc-load-subway = "ttc_delay_pipeline.load.subway:main"
 ttc-extract-weather = "ttc_delay_pipeline.extract.weather:main"
 ttc-load-weather = "ttc_delay_pipeline.load.weather:main"
 ttc-publish-bigquery = "ttc_delay_pipeline.publish.bigquery:main"
+ttc-plan-bigquery = "ttc_delay_pipeline.publish.plan:main"
 ttc-build-station-lookup = "ttc_delay_pipeline.reference.stations:main"
 
 [build-system]

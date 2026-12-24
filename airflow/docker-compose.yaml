@@ -25,12 +25,21 @@ x-airflow-common:
     AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET:-ttc_local_jwt_secret}
     AIRFLOW__API_AUTH__JWT_ISSUER: airflow
     AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
+    # Weekly BigQuery job: your own gcloud login, mounted read-only below.
+    GOOGLE_APPLICATION_CREDENTIALS: /opt/gcloud/application_default_credentials.json
+    TTC_GCP_PROJECT: ${TTC_GCP_PROJECT:-ttc-delay-pipeline}
+    GOOGLE_CLOUD_PROJECT: ${TTC_GCP_PROJECT:-ttc-delay-pipeline}  # stops google-auth's "no project ID" warning
+    TTC_BQ_LOCATION: ${TTC_BQ_LOCATION:-US}
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
     - ./config:/opt/airflow/config
     - ./plugins:/opt/airflow/plugins
     - ..:/opt/project                 # the repo: code, dbt project and data/
+    # Folder holding application_default_credentials.json, created by
+    # `gcloud auth application-default login`. On Windows that is
+    # %APPDATA%\gcloud; on macOS/Linux set GCLOUD_CONFIG_DIR=~/.config/gcloud.
+    - ${GCLOUD_CONFIG_DIR:-${APPDATA}/gcloud}:/opt/gcloud:ro
   user: "${AIRFLOW_UID:-50000}:0"
   depends_on:
     &airflow-common-depends-on

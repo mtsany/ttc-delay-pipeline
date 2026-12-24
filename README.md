@@ -6,7 +6,10 @@ A batch data pipeline for the TTC's public subway delay records (2014 to today,
 published monthly by the City of Toronto). It downloads the raw files, keeps
 every version, loads them into a warehouse, and models them for analysis.
 
-**Status:** Stages 1–5 are done, and Stage 6 (BigQuery) is in progress. The pipeline runs daily in Airflow.
+**Status:** All stages are done. The pipeline runs daily in Airflow, and a weekly
+job keeps BigQuery and the dashboard up to date.
+
+**[Live dashboard (Looker Studio) →](https://lookerstudio.google.com/reporting/ca8dfb83-2fce-4714-a34c-c82ec26113e9)**
 
 | Stage | What | Status |
 |---|---|---|
@@ -17,7 +20,7 @@ every version, loads them into a warehouse, and models them for analysis.
 | 5a | CI: GitHub Actions runs lint, tests and a dbt parse on every push | ✅ |
 | 5b | Orchestrate: Airflow 3.4 in Docker, daily schedule | ✅ |
 | 6a | Cloud: the same dbt models run on BigQuery (free sandbox) | ✅ |
-| 6b | Dashboard: Looker Studio on BigQuery | ⏳ |
+| 6b | Dashboard: Looker Studio on BigQuery, refreshed weekly by Airflow | ✅ |
 
 ## Quick start
 
@@ -127,6 +130,8 @@ days with zero incidents, so per-day averages by weather type are fair.
 extract_subway ─┐
                 ├─> load_subway ─> load_weather ─> dbt_build      daily at 7:00 Toronto time
 extract_weather ┘
+
+plan ─> publish ─> dbt_build_bigquery                              Sundays at 8:00
 ```
 
 ```bash
@@ -136,7 +141,8 @@ docker compose down            # stop
 ```
 
 In the UI, unpause `ttc_delay_pipeline` (new DAGs start paused), then press
-▶ to trigger a run.
+▶ to trigger a run. Do the same for `ttc_bigquery_weekly` once the login
+below is set up.
 
 - **Trimmed official setup.** Based on Airflow 3.4.0's docker-compose, using
   LocalExecutor instead of Celery: 5 containers instead of 8, which suits one
@@ -152,6 +158,35 @@ In the UI, unpause `ttc_delay_pipeline` (new DAGs start paused), then press
   run one at a time because DuckDB allows a single writer.
 - **No retry on `dbt_build`.** A failed data test means bad data, which a
   retry won't fix. The run fails visibly instead.
+
+### Weekly BigQuery job
+
+`ttc_bigquery_weekly` copies the raw tables to BigQuery and rebuilds the dbt
+models there, which the dashboard reads. Its first task, `plan`
+(`ttc-plan-bigquery`), decides how much work is needed:
+
+| Plan | When | What runs |
+|---|---|---|
+| `skip` | no new data, nothing expires within 14 days | nothing (tasks show as skipped) |
+| `update` | new raw data since the last upload | upload changed tables, `dbt build` |
+| `full` | a table is missing or expires within 14 days | delete and recreate every table (`--recreate`, `--full-refresh`) |
+
+The `full` plan exists because sandbox tables are deleted 60 days after they
+are *created*: replacing a table's rows doesn't reset that clock, but
+recreating it does. So the dashboard never goes blank, even in months with
+no new data.
+
+**Login.** The containers use your own Google login, mounted read-only:
+
+```bash
+gcloud auth application-default login                       # once, on your machine
+gcloud auth application-default set-quota-project ttc-delay-pipeline
+cd airflow && docker compose up -d                           # picks up the new mount
+```
+
+On Windows the credentials file is in `%APPDATA%\gcloud`, which
+`docker-compose.yaml` mounts by default. On macOS/Linux, set
+`GCLOUD_CONFIG_DIR=~/.config/gcloud` first. No key file is created or committed.
 
 ## BigQuery (Stage 6)
 
@@ -175,8 +210,11 @@ uv run dbt build --target bigquery       # build staging / marts / seeds in BigQ
 - **Saving storage.** The sandbox's storage cap is lifetime, and deleting data
   doesn't free it up. So each table stores a fingerprint (row count + last
   load time), and an unchanged table is never uploaded again.
-- **Expiry.** Sandbox tables expire after 60 days; rebuilding weekly keeps
-  them fresh.
+- **Only the newest version of each file is uploaded.** Locally, raw keeps
+  every monthly version of the since-2025 file for audit. The models only use
+  the newest one, so only that goes to BigQuery.
+- **Expiry.** Sandbox tables expire 60 days after they are created. The weekly
+  Airflow job recreates them before that happens (see above).
 
 ## First findings (Jan 2014 – Oct 2026)
 

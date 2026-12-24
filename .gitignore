@@ -6,6 +6,8 @@ __pycache__/
 data/
 dbt/target/
 dbt/logs/
+dbt/target_bigquery/
+dbt/logs_bigquery/
 dbt/dbt_packages/
 dbt/.user.yml
 airflow/logs/
